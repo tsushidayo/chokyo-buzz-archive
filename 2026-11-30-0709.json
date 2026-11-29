@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-29T22:09:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127154696527966618",
+      "url": "https://x.com/nino_honmono/status/2127154696527966618",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 11479,
+      "rts": 589,
+      "replies": 1371,
+      "views": 93022,
+      "time": "2026-11-29T21:36:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127154705831018684",
+      "url": "https://x.com/root_nico_2/status/2127154705831018684",
+      "handle": "root_nico_2",
+      "text": "☀️朝活配信☀️\n\n月曜日の朝だから全力で応援したい！🎉\n\n起きたらおいでね。\n\n【朝活】月曜の朝だから話したい！【るぅと／すとぷり】 https://www.youtube.com/live/qTh_tuUSTX4?si=IiOKZ98VWVxdgjvw",
+      "likes": 1290,
+      "rts": 448,
+      "replies": 288,
+      "views": 17333,
+      "time": "2026-11-29T21:36:17Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127067583748919304",
+      "url": "https://x.com/illmaaaaaa/status/2127067583748919304",
+      "handle": "illmaaaaaa",
+      "text": "収録killlllllll\nハヤシライスnowwwwwww",
+      "likes": 2431,
+      "rts": 308,
+      "replies": 243,
+      "views": 20230,
+      "time": "2026-11-29T15:50:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2126843585530360129",
+      "url": "https://x.com/biyoudemo/status/2126843585530360129",
+      "handle": "biyoudemo",
+      "text": "本人も大満足な仕上がり",
+      "likes": 90492,
+      "rts": 3727,
+      "replies": 68,
+      "views": 1083458,
+      "time": "2026-11-29T01:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2126836438222409871",
+      "url": "https://x.com/lDOLnado/status/2126836438222409871",
+      "handle": "lDOLnado",
+      "text": "昔の金持ちって学校作ったり美術館作ったり気前良いのに今の金持ちって残らないものに金使いすぎやろーダサいー",
+      "likes": 57764,
+      "rts": 2998,
+      "replies": 79,
+      "views": 2402255,
+      "time": "2026-11-29T00:31:36Z",
+      "query": "エンタメ"
+    }
+  ]
+}
