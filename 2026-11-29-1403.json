@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-29T05:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2126903803706573186",
+      "url": "https://x.com/kazamairohach/status/2126903803706573186",
+      "handle": "kazamairohach",
+      "text": "ｳﾏﾝ！ねるまえらじおの予約投稿日付ミスっててされてなかったんで今公開しました！！！",
+      "likes": 661,
+      "rts": 109,
+      "replies": 64,
+      "views": 16104,
+      "time": "2026-11-29T04:59:17Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2126903479818223994",
+      "url": "https://x.com/GoldenSixTONES/status/2126903479818223994",
+      "handle": "GoldenSixTONES",
+      "text": "⋰放送まであと6時間⋱\n今夜の #GOスト チラ見せ💎\n\nアツアツの熱湯風呂で大暴走💦\n\n『サイズの晩餐』は今夜7時58分からの\n#GoldenSixTONES 2時間スペシャルで放送👘",
+      "likes": 2004,
+      "rts": 347,
+      "replies": 5,
+      "views": 18375,
+      "time": "2026-11-29T04:58:00Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2126903369268871493",
+      "url": "https://x.com/genjibu_sdr/status/2126903369268871493",
+      "handle": "genjibu_sdr",
+      "text": "ハッシュタグ考案会議①\n\n【①の結果】\n現状の候補をリプライに記載。\n\nアーカイブ\nhttps://www.instagram.com/reel/DgUBLgylSzd/",
+      "likes": 1660,
+      "rts": 262,
+      "replies": 1,
+      "views": 33580,
+      "time": "2026-11-29T04:57:33Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2126902129659170926",
+      "url": "https://x.com/ShibuyaHAL/status/2126902129659170926",
+      "handle": "ShibuyaHAL",
+      "text": "まずい",
+      "likes": 466,
+      "rts": 46,
+      "replies": 8,
+      "views": 14799,
+      "time": "2026-11-29T04:52:38Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2126898847565885669",
+      "url": "https://x.com/chima_machita23/status/2126898847565885669",
+      "handle": "chima_machita23",
+      "text": "🐹【配信告知】🐹\n本日14:00から！\n前回の銀だこ味に続き「ごはんですよ！」味のカップヌードルを食べてみます！！\nなにやら一番期待値高めらしい…？\n\n▼待機場所\n【異世界合体！？】ごはんですよ！×シーフードヌードルを食べてみる…ッ！【にじさんじ/町田ちま】\nhttps://www.youtube.com/live/koZB6XQR81A?si=oSfj6yXB1PrBW-vF",
+      "likes": 385,
+      "rts": 56,
+      "replies": 7,
+      "views": 11929,
+      "time": "2026-11-29T04:39:35Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2126898845493928406",
+      "url": "https://x.com/Tr0uT_2434/status/2126898845493928406",
+      "handle": "Tr0uT_2434",
+      "text": "【料理雑談】角煮混ぜそばを作る漢達。【渚トラウト/四季凪アキラ/一橋綾人/九里詠太/にじさんじ】 https://www.youtube.com/live/MuxldDAN0-A?si=esAhnGNO1qJVK-h3 @YouTubeより\n\n14:00からはッッッッッッ！！！！\n\nあまりにも一橋綾人のサムネイル、角煮というえーちゃん要素、全てを\"請負う\"まぜそばアキラさんのような懐\n\n腹ぺこシェフ",
+      "likes": 1572,
+      "rts": 415,
+      "replies": 29,
+      "views": 28180,
+      "time": "2026-11-29T04:39:35Z",
+      "query": "VTuber"
+    }
+  ]
+}
