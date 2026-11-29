@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-29T19:07:17.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2127111802270204395",
+      "url": "https://x.com/inugamikorone/status/2127111802270204395",
+      "handle": "inugamikorone",
+      "text": "ゼルダ色々見て回ったりコッコ探してたら黄金チュラ2匹見つけちゃった..🫨💘\nデグの盾も買い直しました🫶🫶🫶\n\nゼルダどこ行っても綺麗で楽しくて最高やね🥹\n明日は早起きなので寝なきゃーっ\n次の配信は12月1日🎄🦷",
+      "likes": 462,
+      "rts": 45,
+      "replies": 38,
+      "views": 17012,
+      "time": "2026-11-29T18:45:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127109080431079512",
+      "url": "https://x.com/Eclair08/status/2127109080431079512",
+      "handle": "Eclair08",
+      "text": "ごめん忘れてたじゃす\nおめでとう",
+      "likes": 2061,
+      "rts": 142,
+      "replies": 1,
+      "views": 27243,
+      "time": "2026-11-29T18:34:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127100464546423219",
+      "url": "https://x.com/hinatazaka46/status/2127100464546423219",
+      "handle": "hinatazaka46",
+      "text": "2027年1月20日(水)発売、\n19th Single「アーカイブ」の\nフォーメーションを公開いたしました✨\n\nぜひご覧ください☀\nhttps://www.hinatazaka46.com/s/official/diary/formation/list\n\n#日向坂46_アーカイブ\n#日向坂46",
+      "likes": 2443,
+      "rts": 840,
+      "replies": 31,
+      "views": 85248,
+      "time": "2026-11-29T18:00:45Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127108966794907684",
+      "url": "https://x.com/mizuyuno_/status/2127108966794907684",
+      "handle": "mizuyuno_",
+      "text": "私が練習してたの汲んでくれたしんじ&あの追い詰められた場面で加藤さんに託してくれたもこう先生(めっちゃくちゃ謝ってくれた)みんなを信頼しての結果なので何も悔いなし！！\n本当に2人共ありがとう！！😭😭🙏",
+      "likes": 733,
+      "rts": 20,
+      "replies": 1,
+      "views": 16029,
+      "time": "2026-11-29T18:34:32Z",
+      "query": "エンタメ"
+    }
+  ]
+}
