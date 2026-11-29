@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "1d",
+  "collectedAt": "2026-11-29T15:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127003891711811726",
+      "url": "https://x.com/YahooNewsTopics/status/2127003891711811726",
+      "handle": "YahooNewsTopics",
+      "text": "【内閣不支持率が支持率を逆転 毎日】\nhttps://news.yahoo.co.jp/pickup/6604454",
+      "likes": 29589,
+      "rts": 6242,
+      "replies": 885,
+      "views": 1835900,
+      "time": "2026-11-29T11:37:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126950288447996065",
+      "url": "https://x.com/YahooNewsTopics/status/2126950288447996065",
+      "handle": "YahooNewsTopics",
+      "text": "【鈴木宗男氏側 スナックに政治資金】\nhttps://news.yahoo.co.jp/pickup/6604428",
+      "likes": 6938,
+      "rts": 2699,
+      "replies": 526,
+      "views": 886089,
+      "time": "2026-11-29T08:04:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127038117500854514",
+      "url": "https://x.com/YahooNewsTopics/status/2127038117500854514",
+      "handle": "YahooNewsTopics",
+      "text": "【政府 国内間通信監視へ検討本格化】\nhttps://news.yahoo.co.jp/pickup/6604474",
+      "likes": 315,
+      "rts": 199,
+      "replies": 55,
+      "views": 80026,
+      "time": "2026-11-29T13:53:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126931015923020085",
+      "url": "https://x.com/livedoornews/status/2126931015923020085",
+      "handle": "livedoornews",
+      "text": "【速報】競馬・ジャパンカップ、オンブズマンが制す！\n1位入線 8　オンブズマン\n2位入線 9　カランダガン\n3位入線 16　ダノンデサイル",
+      "likes": 2096,
+      "rts": 531,
+      "replies": 30,
+      "views": 279970,
+      "time": "2026-11-29T06:47:25Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126646546179768416",
+      "url": "https://x.com/47news_official/status/2126646546179768416",
+      "handle": "47news_official",
+      "text": "【速報】台北市長選、国民党が勝利\nhttps://www.47news.jp/15301459.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+      "likes": 1554,
+      "rts": 340,
+      "replies": 59,
+      "views": 739649,
+      "time": "2026-11-28T11:57:02Z",
+      "query": "ニュース"
+    }
+  ]
+}
