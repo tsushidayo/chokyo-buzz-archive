@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-29T06:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2126617661446705342",
+      "url": "https://x.com/bunshun_online/status/2126617661446705342",
+      "handle": "bunshun_online",
+      "text": "高市首相が脱法スキームで企業献金を受け取っていた〈大阪の建設会社グループから総額3000万円〉\n\n記事はこちら↓\nhttps://bunshun.jp/articles/-/94128?utm_source=twitter.com&utm_medium=social&utm_campaign=onlinePublished\n#文春オンライン",
+      "likes": 11554,
+      "rts": 4610,
+      "replies": 338,
+      "views": 565557,
+      "time": "2026-11-28T10:02:15Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126643678584373515",
+      "url": "https://x.com/Izumi_Sunagawa/status/2126643678584373515",
+      "handle": "Izumi_Sunagawa",
+      "text": "結局、3人目を産んだら1,000万支給は外国人にも適用。\n\nバカじゃねえの？\n\nこんなもん金欲しいが為に日本に産みに来る外国人が増えるだけだろうが。\n\n日本の人口増やすんじゃなく、日本人の人口増やす政策しろよアホンダラ！",
+      "likes": 34570,
+      "rts": 7102,
+      "replies": 287,
+      "views": 281630,
+      "time": "2026-11-28T11:45:38Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126515564420174154",
+      "url": "https://x.com/Takiki2828/status/2126515564420174154",
+      "handle": "Takiki2828",
+      "text": "うまぴょい警察VSウマ娘Ｘ人応援派\n\n#ウマ娘",
+      "likes": 15681,
+      "rts": 2152,
+      "replies": 65,
+      "views": 294712,
+      "time": "2026-11-28T03:16:33Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126828605129077219",
+      "url": "https://x.com/donki_donki/status/2126828605129077219",
+      "handle": "donki_donki",
+      "text": "ドンキへの本音、どうぞ。\n #いいにくいことをいう日",
+      "likes": 2415,
+      "rts": 170,
+      "replies": 1100,
+      "views": 723377,
+      "time": "2026-11-29T00:00:28Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126869935532179928",
+      "url": "https://x.com/mtor_info/status/2126869935532179928",
+      "handle": "mtor_info",
+      "text": "今年のめておら流行語ってなんですか？",
+      "likes": 5232,
+      "rts": 1220,
+      "replies": 1120,
+      "views": 72691,
+      "time": "2026-11-29T02:44:42Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126834388512161992",
+      "url": "https://x.com/motowappawwwwww/status/2126834388512161992",
+      "handle": "motowappawwwwww",
+      "text": "ごめん、これは天才とさせてくれWWWWWWWWWWWWWWWWW\n#喰種好きと突き合いたい",
+      "likes": 6623,
+      "rts": 734,
+      "replies": 10,
+      "views": 345317,
+      "time": "2026-11-29T00:23:27Z",
+      "query": "ニュース"
+    }
+  ]
+}
