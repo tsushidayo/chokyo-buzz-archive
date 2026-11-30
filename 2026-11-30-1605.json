@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "猫",
+  "genres": [
+    "猫"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-30T07:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 24007,
+      "rts": 486,
+      "replies": 958,
+      "views": 730188,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "猫"
+    },
+    {
+      "id": "2125881826610999637",
+      "url": "https://x.com/gyochans/status/2125881826610999637",
+      "handle": "gyochans",
+      "text": "甘みうまみは 民にとどかず",
+      "likes": 68502,
+      "rts": 13618,
+      "replies": 156,
+      "views": 1898687,
+      "time": "2026-11-26T09:18:19Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127292031072628750",
+      "url": "https://x.com/YukihanaWamy/status/2127292031072628750",
+      "handle": "YukihanaWamy",
+      "text": "大事なお友達がライブ開催おめでとう！って泣いてる顔面写真送ってきて笑ったけどちょっと泣いちゃった",
+      "likes": 2391,
+      "rts": 507,
+      "replies": 296,
+      "views": 22745,
+      "time": "2026-11-30T06:41:58Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127200304055922993",
+      "url": "https://x.com/PERUCO_LALAFELL/status/2127200304055922993",
+      "handle": "PERUCO_LALAFELL",
+      "text": "嗚呼… #FFXIV",
+      "likes": 5680,
+      "rts": 2135,
+      "replies": 25,
+      "views": 181964,
+      "time": "2026-11-30T00:37:28Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127233697896419461",
+      "url": "https://x.com/babareoyomeko/status/2127233697896419461",
+      "handle": "babareoyomeko",
+      "text": "ルッキズムに苦しんだ話【12】",
+      "likes": 6700,
+      "rts": 117,
+      "replies": 11,
+      "views": 356512,
+      "time": "2026-11-30T02:50:10Z",
+      "query": "猫"
+    },
+    {
+      "id": "2126757581209411986",
+      "url": "https://x.com/k_snow_uta_k/status/2126757581209411986",
+      "handle": "k_snow_uta_k",
+      "text": "来年2月から新築の3LDKに引っ越すんだが、元談抜きで家賃タダでいいし、食事補助アリ(ラーメンとチャーハン)で誰かうちの猫と遊んで寝てくれる、面倒見てくれる人募集してぇよ\n好きに家使っていいからよ",
+      "likes": 4282,
+      "rts": 127,
+      "replies": 47,
+      "views": 983459,
+      "time": "2026-11-28T19:18:15Z",
+      "query": "猫"
+    }
+  ]
+}
