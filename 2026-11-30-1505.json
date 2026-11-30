@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-30T06:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2126956039337849122",
+      "url": "https://x.com/macha3142/status/2126956039337849122",
+      "handle": "macha3142",
+      "text": "日本アニメを見て日本語を話せるようになった中国人さんの話はよく聞く。翻って、中国ドラマを見て中国語を話せるようになった日本人の話は聞かない。ドラマ視聴は、中国語学習には向かないのか。",
+      "likes": 711,
+      "rts": 37,
+      "replies": 81,
+      "views": 63595,
+      "time": "2026-11-29T08:26:51Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2126633212650881281",
+      "url": "https://x.com/smile_kun422/status/2126633212650881281",
+      "handle": "smile_kun422",
+      "text": "アニメの作画崩壊が\nめちゃくちゃ過ぎて面白いw🤣",
+      "likes": 7545,
+      "rts": 398,
+      "replies": 84,
+      "views": 3388810,
+      "time": "2026-11-28T11:04:03Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2124427668720631846",
+      "url": "https://x.com/TBS_VIVANT/status/2124427668720631846",
+      "handle": "TBS_VIVANT",
+      "text": "#VIVANT 1分アニメまとめ🎭🏜\n\n第1シーズンの1話から10話までを\nアニメにしてまとめてみました📲\n\n映画『VIVANT』12.4 IN THEATER\n#VIVANTep25",
+      "likes": 26764,
+      "rts": 3577,
+      "replies": 106,
+      "views": 1691649,
+      "time": "2026-11-22T09:00:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2125490317923340408",
+      "url": "https://x.com/akutan_bot/status/2125490317923340408",
+      "handle": "akutan_bot",
+      "text": "あまりにも完成度が高すぎて\nアニメが原作だと勘違いする人が続出した神作",
+      "likes": 43059,
+      "rts": 4482,
+      "replies": 129,
+      "views": 3911786,
+      "time": "2026-11-25T07:22:36Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2125221447127949339",
+      "url": "https://x.com/sironakagasuita/status/2125221447127949339",
+      "handle": "sironakagasuita",
+      "text": "この画像でなんのアニメか分かる人すごい！！",
+      "likes": 3627,
+      "rts": 395,
+      "replies": 572,
+      "views": 1283870,
+      "time": "2026-11-24T13:34:12Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2126617105454055548",
+      "url": "https://x.com/anime_nanashi/status/2126617105454055548",
+      "handle": "anime_nanashi",
+      "text": "アイキャッチが美しいアニメ",
+      "likes": 4783,
+      "rts": 466,
+      "replies": 11,
+      "views": 72788,
+      "time": "2026-11-28T10:00:03Z",
+      "query": "アニメ"
+    }
+  ]
+}
