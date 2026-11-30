@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-30T02:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127211250631504078",
+      "url": "https://x.com/UN_NERV/status/2127211250631504078",
+      "handle": "UN_NERV",
+      "text": "【NHKニュース速報 10:20】\n北朝鮮キム・ジョンウン総書記が中国訪問へ\n１０月に続き　中国国営メディアが報道",
+      "likes": 219,
+      "rts": 91,
+      "replies": 0,
+      "views": 85549,
+      "time": "2026-11-30T01:20:58Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127206262043730222",
+      "url": "https://x.com/gamespark/status/2127206262043730222",
+      "handle": "gamespark",
+      "text": "美少女アンドロイドのお腹と胸元の“中身”が見られる…高評価ADV続編『D1AL-ogue+』センシティブ扱いの修理アニメ公開―12月1日には重大発表も\nhttps://www.gamespark.jp/article/2026/11/30/175443.html?utm_source=twitter&utm_medium=social&utm_content=tweet\n\n画像は以前、Steamニュースで公開されていたもの。最新のアニメーションについて、Xではセンシティブ扱いになってしまうようです。",
+      "likes": 248,
+      "rts": 39,
+      "replies": 0,
+      "views": 12647,
+      "time": "2026-11-30T01:01:09Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126857335482257726",
+      "url": "https://x.com/jtr2_romance/status/2126857335482257726",
+      "handle": "jtr2_romance",
+      "text": "このニュース、トレンドから消えたってほんとですか？！\n貼りにきた\n\nhttps://bunshun.jp/articles/-/94128?utm_source=twitter.com&utm_medium=social&utm_campaign=onlinePublished",
+      "likes": 31202,
+      "rts": 11278,
+      "replies": 86,
+      "views": 214658,
+      "time": "2026-11-29T01:54:38Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127130764278116799",
+      "url": "https://x.com/gnomotoke/status/2127130764278116799",
+      "handle": "gnomotoke",
+      "text": "【広島】国内FA行使の床田寛樹が球団史上初の宣言残留へ　19日に中日と初交渉も恩義と愛着あるカープで戦う　「生まれ変わる」チームの先頭に立つ左腕エース（スポーツ報知）-Yahoo!ニュース https://news.yahoo.co.jp/articles/81f11393d46ae55431854f4d21ed543b9c94dce1\n\n国内FA権を行使した広島・床田寛樹投手が残留を決断したことが29日、分かった。",
+      "likes": 6808,
+      "rts": 1021,
+      "replies": 171,
+      "views": 653453,
+      "time": "2026-11-29T20:01:09Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127039892488102178",
+      "url": "https://x.com/Sankei_news/status/2127039892488102178",
+      "handle": "Sankei_news",
+      "text": "三軒茶屋駅の男性死亡　逃走の男が出頭、逮捕「亡くなったとニュースで知り交番に来た」\nhttps://www.sankei.com/article/20261129-GBJTXXXZFRMI7KTSE46NRITBMI/\n\n逮捕されたのは福岡市中央区の32歳の男。出頭時に「口論になり殴って逃げた。相手が亡くなったとニュースで知り、交番に来た」と述べたという。",
+      "likes": 2017,
+      "rts": 290,
+      "replies": 82,
+      "views": 823311,
+      "time": "2026-11-29T14:00:03Z",
+      "query": "ニュース"
+    }
+  ]
+}
