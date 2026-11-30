@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "話題",
+  "genres": [
+    "話題"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-11-30T22:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 34988,
+      "rts": 803,
+      "replies": 1400,
+      "views": 1283894,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "話題"
+    },
+    {
+      "id": "2127345012526747905",
+      "url": "https://x.com/Doraken066/status/2127345012526747905",
+      "handle": "Doraken066",
+      "text": "ドラゴンズな訳ねーだろwww\n#ネプリーグ",
+      "likes": 27096,
+      "rts": 1025,
+      "replies": 95,
+      "views": 7831668,
+      "time": "2026-11-30T10:12:29Z",
+      "query": "話題"
+    },
+    {
+      "id": "2127327391680962958",
+      "url": "https://x.com/midori_san27/status/2127327391680962958",
+      "handle": "midori_san27",
+      "text": "https://pointerpointer.com/\n\nタッチしたところを指差してくれる画像を出してくれる謎サイトの精度高くて1人で爆笑してる",
+      "likes": 30472,
+      "rts": 4289,
+      "replies": 101,
+      "views": 1998411,
+      "time": "2026-11-30T09:02:28Z",
+      "query": "話題"
+    },
+    {
+      "id": "2127213751145501032",
+      "url": "https://x.com/nenemapp/status/2127213751145501032",
+      "handle": "nenemapp",
+      "text": "彼女の美容をからかってしまった方",
+      "likes": 27923,
+      "rts": 784,
+      "replies": 329,
+      "views": 7361467,
+      "time": "2026-11-30T01:30:54Z",
+      "query": "話題"
+    },
+    {
+      "id": "2127273153030451529",
+      "url": "https://x.com/livedoornews/status/2127273153030451529",
+      "handle": "livedoornews",
+      "text": "【告白】秋篠宮さま、61歳の誕生日 悠仁さまから「チャーハン」の写真が届くと明かす\nhttps://news.livedoor.com/article/detail/32934300/\n\n秋篠宮さまは長男・悠仁さまについて、大学2年生になりつくばで過ごす時間が増え、自炊したチャーハンなどの写真が送られてくると「いつか作ってね」と返信していると明かされた。",
+      "likes": 63844,
+      "rts": 4003,
+      "replies": 145,
+      "views": 4373663,
+      "time": "2026-11-30T05:26:57Z",
+      "query": "話題"
+    }
+  ]
+}
