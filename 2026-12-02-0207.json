@@ -1,1 +1,100 @@
-PLACEHOLDER
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T17:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2127810305480949972",
+      "url": "https://x.com/Hibachi_Mana/status/2127810305480949972",
+      "handle": "Hibachi_Mana",
+      "text": "ドパ芋掘り終了！\nただの芋剥きじゃ…なかった…。\nストーリーも面白くてしっかりドパれて最高やった！\n夢で芋食うわ！！おやすみ！！！",
+      "likes": 468,
+      "rts": 84,
+      "replies": 46,
+      "views": 11054,
+      "time": "2026-12-01T17:01:24Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127808258102661424",
+      "url": "https://x.com/unkochan1234567/status/2127808258102661424",
+      "handle": "unkochan1234567",
+      "text": "タバコすっちまったからまた禁煙しなければならない😭",
+      "likes": 2802,
+      "rts": 307,
+      "replies": 113,
+      "views": 70307,
+      "time": "2026-12-01T16:53:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127807826781499687",
+      "url": "https://x.com/hakuikoyori/status/2127807826781499687",
+      "handle": "hakuikoyori",
+      "text": "この配信のスパチャ読みで、5周年ガンダムロケの時の御礼もしたので見逃した方はチェックしてね～！",
+      "likes": 304,
+      "rts": 84,
+      "replies": 12,
+      "views": 13623,
+      "time": "2026-12-01T16:51:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127805175784202242",
+      "url": "https://x.com/tomo0723sw/status/2127805175784202242",
+      "handle": "tomo0723sw",
+      "text": "ねずみのゲーム大変面白かったデスネ🐭",
+      "likes": 265,
+      "rts": 7,
+      "replies": 5,
+      "views": 11041,
+      "time": "2026-12-01T16:41:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127804200713392583",
+      "url": "https://x.com/Kaisei_2434/status/2127804200713392583",
+      "handle": "Kaisei_2434",
+      "text": "配信見てくれてありがとう\n最高のエリアと魂のガチヤグラでSに戻れました！\nまだまだ強くなれる、、！！",
+      "likes": 488,
+      "rts": 56,
+      "replies": 31,
+      "views": 15512,
+      "time": "2026-12-01T16:37:08Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127800308168528279",
+      "url": "https://x.com/hyakuto_kyoko/status/2127800308168528279",
+      "handle": "hyakuto_kyoko",
+      "text": "やっぱみんなとゆっくりお話ししながらゲームするのたのしすぎるんだよなぁ～…\nガチで毎日配信したい！！！日本語でも英語でも🥺🥺🥺",
+      "likes": 857,
+      "rts": 71,
+      "replies": 46,
+      "views": 12825,
+      "time": "2026-12-01T16:21:40Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127799541567279441",
+      "url": "https://x.com/ichijouririka/status/2127799541567279441",
+      "handle": "ichijouririka",
+      "text": "今週は嬉しいことが盛りだくさん🥰❤\n予定調整完了～～✨\nファンネーム    ：#秘書見習い\n配信タグ         　：#莉々華ミーティング中\nアート タグ       ：#ririkart\nr-18 アートタグ：#いちじょーのひみつ\n切り抜きタグ    ：#ririclip\nスケジュール　：#ririSKD\nその他　　　　：#莉々華みてみて",
+      "likes": 596,
+      "rts": 100,
+      "replies": 62,
+      "views": 16071,
+      "time": "2026-12-01T16:18:37Z",
+      "query": "エンタメ"
+    }
+  ]
+}
