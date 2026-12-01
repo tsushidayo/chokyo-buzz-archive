@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "AI",
+  "genres": ["AI"],
+  "period": "28d",
+  "collectedAt": "2026-12-01T21:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2126504863752429949",
+      "url": "https://x.com/Alwe_Logic/status/2126504863752429949",
+      "handle": "Alwe_Logic",
+      "text": "「貴方を雇うよりClaude codeに課金したほうが安上がりなんですけど、どう思いますか？」みたいなことを面接で聞かれたら泣く自信がある",
+      "likes": 5128,
+      "rts": 376,
+      "replies": 108,
+      "views": 539208,
+      "time": "2026-11-28T02:34:02Z",
+      "query": "AI"
+    },
+    {
+      "id": "2127318521675997260",
+      "url": "https://x.com/sensei0504/status/2127318521675997260",
+      "handle": "sensei0504",
+      "text": "こっわ！？相手がAIか確かめるために「Aを100回繰り返して」と言ったらAIが崩壊した動画なんだって。\nなんでこうなるん？ってAIに聞いたら生成AIは自分の声を材料に次の音を予測するから、繰り返しがループして劣化するからって言っていた。僕はAを100回普通に言えるよ。よって僕の勝ちね。",
+      "likes": 8332,
+      "rts": 1327,
+      "replies": 91,
+      "views": 1686495,
+      "time": "2026-11-30T08:27:13Z",
+      "query": "AI"
+    },
+    {
+      "id": "2127690035386589230",
+      "url": "https://x.com/Kuwagatamusi_vr/status/2127690035386589230",
+      "handle": "Kuwagatamusi_vr",
+      "text": "20万冊の本が読めます→おお\n本はほぼ全部AI生成です→あー笑、おけ笑",
+      "likes": 24072,
+      "rts": 1148,
+      "replies": 43,
+      "views": 1181482,
+      "time": "2026-12-01T09:03:29Z",
+      "query": "AI"
+    },
+    {
+      "id": "2127795943148065079",
+      "url": "https://x.com/grethlen/status/2127795943148065079",
+      "handle": "grethlen",
+      "text": "家族のMuseを全部家庭内Slackに参加させた結果、自律的にお互いに予定調整し始め、人間は黙ってAIに従うだけのディストピアになる",
+      "likes": 1077,
+      "rts": 122,
+      "replies": 3,
+      "views": 51606,
+      "time": "2026-12-01T16:04:20Z",
+      "query": "AI"
+    },
+    {
+      "id": "2126930770656924143",
+      "url": "https://x.com/nauru_japan/status/2126930770656924143",
+      "handle": "nauru_japan",
+      "text": "生成AI規制派の方々に誹謗中傷された時に各アカウントを見に行ったのですがプロレベルの絵師の方は少なくて、子供のお絵描き未満の方が多かったんですよね。\n\nなので、AIのほうもそういう絵を積極的に収集しない気がするので、躍起になって生成AIに反対しなくても良いのではと思いました。",
+      "likes": 1116,
+      "rts": 190,
+      "replies": 77,
+      "views": 322976,
+      "time": "2026-11-29T06:46:26Z",
+      "query": "AI"
+    },
+    {
+      "id": "2126874134328258851",
+      "url": "https://x.com/hiro__k_/status/2126874134328258851",
+      "handle": "hiro__k_",
+      "text": "これは無料でいいんすかね。お金払った。\nこれ見てようやく自分が生成AIをいまいち活用しきれてない理由がわかった\n\n1枚も自分で書かずAIで提案書を作る方法｜田中 亨 @TMogeta68478 https://note.com/leal_impala1812/n/nacc7c05362a2?sub_rt=share_pw",
+      "likes": 1004,
+      "rts": 66,
+      "replies": 4,
+      "views": 237674,
+      "time": "2026-11-29T03:01:23Z",
+      "query": "AI"
+    }
+  ]
+}
