@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T09:07:02.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35645,
+      "rts": 820,
+      "replies": 1405,
+      "views": 1336666,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127615665083465730",
+      "url": "https://x.com/SpidolmanPedol/status/2127615665083465730",
+      "handle": "SpidolmanPedol",
+      "text": "auneで8人と会った11月の収支、計算したら普通に赤字だった😭😭😭",
+      "likes": 9459,
+      "rts": 86,
+      "replies": 11,
+      "views": 22388,
+      "time": "2026-12-01T04:07:58Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127682683652432205",
+      "url": "https://x.com/MINAMI373HAMABE/status/2127682683652432205",
+      "handle": "MINAMI373HAMABE",
+      "text": "ありがとうございます🦬\nゴジラさんキングギドラさんとお写真を撮っていただきました🦬",
+      "likes": 2206,
+      "rts": 304,
+      "replies": 55,
+      "views": 31690,
+      "time": "2026-12-01T08:34:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127599819514396780",
+      "url": "https://x.com/BLEACH_mh_JP/status/2127599819514396780",
+      "handle": "BLEACH_mh_JP",
+      "text": "◤ NEW CHARACTER ◢\n\n[クリスマス（2026）]日番谷冬獅郎\nCV. #朴璞美\n\n#BLEACH #ミラハイ",
+      "likes": 4496,
+      "rts": 1246,
+      "replies": 23,
+      "views": 173093,
+      "time": "2026-12-01T03:05:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
