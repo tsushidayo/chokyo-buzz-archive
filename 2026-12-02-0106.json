@@ -1,1 +1,88 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T16:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2127793838098190482",
+      "url": "https://x.com/H_KAGAMI2434/status/2127793838098190482",
+      "handle": "H_KAGAMI2434",
+      "text": "配信ありがとうございました！\nチャンネル登録者様も97万人とのことで……😢！！！\n挑戦も皆さまへの恩返しの一つ！\n楽しい気持ちをより一層強く出力して、最高の35をお届け出来たらと😌",
+      "likes": 5355,
+      "rts": 2498,
+      "replies": 186,
+      "views": 51905,
+      "time": "2026-12-01T15:55:58Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127794152960389184",
+      "url": "https://x.com/rai_173/status/2127794152960389184",
+      "handle": "rai_173",
+      "text": "デス桃太郎\n\n【 とり集 】12月もよろしくお願いします【 伊波ライ / にじさんじ 】 https://www.youtube.com/live/hYnDxKpE6vw?si=9ak1ofcCyaah7R3M @YouTubeより",
+      "likes": 954,
+      "rts": 211,
+      "replies": 4,
+      "views": 25752,
+      "time": "2026-12-01T15:57:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127792266102354116",
+      "url": "https://x.com/SAKANAICHIRO/status/2127792266102354116",
+      "handle": "SAKANAICHIRO",
+      "text": "見まもなく25:00からオールナイトニッポン！\n#サカナ山口ANN",
+      "likes": 1287,
+      "rts": 153,
+      "replies": 23,
+      "views": 22141,
+      "time": "2026-12-01T15:49:43Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127766846820819143",
+      "url": "https://x.com/Nintendo/status/2127766846820819143",
+      "handle": "Nintendo",
+      "text": "[任天堂HP]Nintendo Switch 2 ソフト『星のカービィ ワールドビヨンド』の発売日が、2027年3月4日（木）に決定。2ndトレーラーを公開しました。\n謎の少女「セレシア」と出会ったカービィが、ポップスターを救う冒険に旅立ちます。\n#星のカービィワールドビヨンド\nhttps://www.nintendo.com/jp/games/switch2/aamqa/index.html?utm_source=twitter&utm_medium=social&utm_content=20261201&utm_campaign=aamqa",
+      "likes": 10417,
+      "rts": 7169,
+      "replies": 95,
+      "views": 631028,
+      "time": "2026-12-01T14:08:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127783370222690740",
+      "url": "https://x.com/conan_jouhou/status/2127783370222690740",
+      "handle": "conan_jouhou",
+      "text": "【速報】\n劇場版『ふたりの名探偵 [ｻｬﾟﾛｯｯｸ] 』の\n\n　　　　　30秒\"特報\"映像は\n\n＼＼  𝟐𝟐𝟔𝟔年𝟏𝟐月𝟐𝟒日(金) 𝟐𝟐:𝟐𝟐／／\n\nに解禁することが確定しました。\n今年は1日後ではなく、2日後の解禁…！\n金曜までお預けです…！\n\n#ふたりの名探偵 #名探偵コナン",
+      "likes": 1819,
+      "rts": 357,
+      "replies": 6,
+      "views": 62470,
+      "time": "2026-12-01T15:14:22Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127794085658521874",
+      "url": "https://x.com/saku_sasaki/status/2127794085658521874",
+      "handle": "saku_sasaki",
+      "text": "変な時間になったっちゃ。\n\n⋈ ᴍᴇᴍʙᴇʀ ᴏɴʟʏ ⋈　2026.1202 おわりの時間のメン限。 https://www.youtube.com/live/jG8jqCDPJbg?si=Jh1DUVjLOeAJmEUW @YouTubeより",
+      "likes": 142,
+      "rts": 27,
+      "replies": 1,
+      "views": 11337,
+      "time": "2026-12-01T15:56:57Z",
+      "query": "エンタメ"
+    }
+  ]
+}
