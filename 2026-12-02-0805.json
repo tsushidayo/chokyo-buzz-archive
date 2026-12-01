@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T23:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2125613072488509481",
+      "url": "https://x.com/EagleTalon11frt/status/2125613072488509481",
+      "handle": "EagleTalon11frt",
+      "text": "今川焼き",
+      "likes": 226360,
+      "rts": 16866,
+      "replies": 342,
+      "views": 6380124,
+      "time": "2026-11-25T15:30:23Z",
+      "query": "日常"
+    },
+    {
+      "id": "2127667655884840995",
+      "url": "https://x.com/sekiro_fun/status/2127667655884840995",
+      "handle": "sekiro_fun",
+      "text": "旧ジャニーズって今こんなの居るんだな",
+      "likes": 13224,
+      "rts": 453,
+      "replies": 454,
+      "views": 5174069,
+      "time": "2026-12-01T07:34:33Z",
+      "query": "日常"
+    },
+    {
+      "id": "2127089768051937417",
+      "url": "https://x.com/vcdthbo/status/2127089768051937417",
+      "handle": "vcdthbo",
+      "text": "女マジで頑張ろう　女マジで負けんな　女いつも本当に偉い　女大丈夫だよ　女いつでも私のこと呼んで　女マジで負けるな",
+      "likes": 161449,
+      "rts": 12537,
+      "replies": 128,
+      "views": 3920115,
+      "time": "2026-11-29T17:18:14Z",
+      "query": "日常"
+    },
+    {
+      "id": "2126263429640143132",
+      "url": "https://x.com/tech_k/status/2126263429640143132",
+      "handle": "tech_k",
+      "text": "文豪、酒豪、性豪みたいに「○豪」って付くとなんでもかっこいいので、なにか豪になりたい。",
+      "likes": 49591,
+      "rts": 1740,
+      "replies": 1190,
+      "views": 3261237,
+      "time": "2026-11-27T10:34:40Z",
+      "query": "日常"
+    },
+    {
+      "id": "2125881826610999637",
+      "url": "https://x.com/gyochans/status/2125881826610999637",
+      "handle": "gyochans",
+      "text": "甘みうまみは 民にとどかず",
+      "likes": 68528,
+      "rts": 13628,
+      "replies": 156,
+      "views": 1904842,
+      "time": "2026-11-26T09:18:19Z",
+      "query": "日常"
+    }
+  ]
+}
