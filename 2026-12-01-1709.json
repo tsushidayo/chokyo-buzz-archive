@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T08:09:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127674577019126171",
+      "url": "https://x.com/spalik_jp/status/2127674577019126171",
+      "handle": "spalik_jp",
+      "text": "メンテナンスのお知らせ\n\n 以下の日時に、メンテナンスを実施します。\n\n 実施日時：12/3（木）12:00～12/3（木）15:59\n\n▼主な対応内容\n・ゲームデータの更新 \n・不具合の修正\n\n【ゲーム内お知らせ誤掲載に関するお詫び】\n11/27〜11/29の間、誤ったメンテナンス予告がゲーム内にて掲載されておりました。\nお詫びにつきましては、12/3（木）のメンテナンス終了後に配布いたします。\n皆様にはご迷惑・ご心配をおかけし、申し訳ございませんでした。\n\nメンテナンス中は、ゲームをご利用いただけません。\n ※詳細はゲーム内のお知らせをご確認ください。\n\n ご理解とご協力をお願いいたします。",
+      "likes": 512,
+      "rts": 88,
+      "replies": 0,
+      "views": 20485,
+      "time": "2026-12-01T08:02:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127674213901422611",
+      "url": "https://x.com/spalik_jp/status/2127674213901422611",
+      "handle": "spalik_jp",
+      "text": "📅開催期間延長のお知らせ\n\n次回イベント開始時期調整に伴って、現在開催中の「はじまりのキャンバス」ピックアップスターオファーの開催期間を延長いたします。\n\n📝対象スターオファー\n・【はじまりのキャンバス】ネオ ピックアップスターオファー\n・【はじまりのキャンバス】ディディ ピックアップスターオファー\n\n📅開催期間\n変更前：12/3(木) 15:59まで\n変更後：12/4(金) 15:59まで\n\n新規楽曲付きの★3メモリーが獲得できるこの機会を、ぜひお見逃しなく🪄💫\n\n#スパリク #ディズニー",
+      "likes": 958,
+      "rts": 196,
+      "replies": 0,
+      "views": 28281,
+      "time": "2026-12-01T08:00:37Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127674110365122708",
+      "url": "https://x.com/iLiFE_official/status/2127674110365122708",
+      "handle": "iLiFE_official",
+      "text": "【無料配信決定】\n明日の小熊まむ生誕祭2026を\nYouTubeにて全編無料生配信しちゃいます🐻\n\nまむちーの事みんなでお祝いしようね🧡\n\n▽配信ページ\nhttps://www.youtube.com/live/qNeAwkni48I\n\n#iLiFE #小熊まむ生誕祭2026",
+      "likes": 1860,
+      "rts": 314,
+      "replies": 23,
+      "views": 22304,
+      "time": "2026-12-01T08:00:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127674059450364022",
+      "url": "https://x.com/TBS_VIVANT/status/2127674059450364022",
+      "handle": "TBS_VIVANT",
+      "text": "映画『VIVANT』12.4 IN THEATER\n\n#VIVANT #VIVANTep25",
+      "likes": 1048,
+      "rts": 146,
+      "replies": 3,
+      "views": 13571,
+      "time": "2026-12-01T08:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127674070682792325",
+      "url": "https://x.com/BEFIRSTofficial/status/2127674070682792325",
+      "handle": "BEFIRSTofficial",
+      "text": "[You're My \"BESTY\" #76] #ユアマイ\n本日12/1(火)20:00 プレミア公開\n\n5th Anniversary DOME TOUR 2027\nOFFICIAL MERCHANDISE！\nhttps://www.youtube.com/watch?v=iiA8qjRihzU&feature=youtu.be\n\n#BF_DomeTour2027\n#YoureMyBESTY #YMB\n#BEFIRST #BESTY",
+      "likes": 2655,
+      "rts": 857,
+      "replies": 8,
+      "views": 25016,
+      "time": "2026-12-01T08:00:03Z",
+      "query": "エンタメ"
+    }
+  ]
+}
