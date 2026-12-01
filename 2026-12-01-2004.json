@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T11:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2127631886424121566",
+      "url": "https://x.com/YahooNewsTopics/status/2127631886424121566",
+      "handle": "YahooNewsTopics",
+      "text": "2026年の「新語・流行語大賞」年間大賞は 「りくりゅう」に決定しました。 14時から行われている発表・表彰式の様子を中継しています。\n#Yahooニュース #流行語大賞 #新語・流行語大賞\nhttps://news.yahoo.co.jp/pages/20261201a",
+      "likes": 3307,
+      "rts": 828,
+      "replies": 460,
+      "views": 1303805,
+      "time": "2026-12-01T05:12:25Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127616325694693491",
+      "url": "https://x.com/Sankei_news/status/2127616325694693491",
+      "handle": "Sankei_news",
+      "text": "「死刑になれば母親に会える」馬喰町駅で逮捕の中国籍男　「抵抗されない」と女性狙う\nhttps://www.sankei.com/article/20261201-Q5PTODLMKFMOVGQLJRMY37YL64/\n\n殺人未遂容疑で現行犯逮捕された中国籍の男が「人を殺して死刑になれば母親に会えると思った」と供述していることが1日、警視庁への取材で分かった。女性と面識はないとみられる。",
+      "likes": 5718,
+      "rts": 2066,
+      "replies": 1129,
+      "views": 2225711,
+      "time": "2026-12-01T04:10:35Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127593931139596320",
+      "url": "https://x.com/Sankei_news/status/2127593931139596320",
+      "handle": "Sankei_news",
+      "text": "共産党への個人献金が過去最高15億円　地方含め80億円か　8千万円の土地遺贈の党員も\nhttps://www.sankei.com/article/20261201-CRNBDNJ4TNE5PKX53SGB6DGNHQ/?outputType=asynd\n\n機関紙「しんぶん赤旗」の発行を継続するために呼びかけた「赤旗10億円募金」が影響した。党勢が低迷する中、党員や支持者の負担が重くなっていることをうかがわせる。",
+      "likes": 5463,
+      "rts": 2256,
+      "replies": 541,
+      "views": 575293,
+      "time": "2026-12-01T02:41:36Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127436890358051293",
+      "url": "https://x.com/mjbonnzinn/status/2127436890358051293",
+      "handle": "mjbonnzinn",
+      "text": "中国人が人押して殺したニュース中国人ってことにみんな執着しすぎてて怖いわ",
+      "likes": 7507,
+      "rts": 332,
+      "replies": 589,
+      "views": 758408,
+      "time": "2026-11-30T16:17:35Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127651848362574247",
+      "url": "https://x.com/ShinjukuSokai/status/2127651848362574247",
+      "handle": "ShinjukuSokai",
+      "text": "磯でこんなの釣れるんだ。\n釣りしないからあんまりわからないけど、これってどれくらいすごい？\nワンピースで例えてみてほしい。\n\n154㎝のヒラマサ釣る 30分の格闘\n#Yahooニュース\nhttps://news.yahoo.co.jp/pickup/6604665",
+      "likes": 388,
+      "rts": 6,
+      "replies": 44,
+      "views": 160110,
+      "time": "2026-12-01T06:31:45Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127672117881905572",
+      "url": "https://x.com/GrwaNnKqMn5nG68/status/2127672117881905572",
+      "handle": "GrwaNnKqMn5nG68",
+      "text": "なぜ死刑ではないのか？\n日本に生かしておく意味は\nないだろ。\n日本には、極刑があるのだから、\n二度とこういう連中が入ってこない為に\n死刑だろ。\n\n宝飾店強殺 中国籍の男に無期懲役\n#Yahooニュース\nhttps://news.yahoo.co.jp/pickup/6604688",
+      "likes": 1414,
+      "rts": 322,
+      "replies": 23,
+      "views": 12031,
+      "time": "2026-12-01T07:52:17Z",
+      "query": "ニュース"
+    }
+  ]
+}
