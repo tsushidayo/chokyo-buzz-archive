@@ -1,0 +1,100 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T10:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2127628868915998848",
+      "url": "https://x.com/livedoornews/status/2127628868915998848",
+      "handle": "livedoornews",
+      "text": "【発表】年間大賞は「りくりゅう」2026年の新語・流行語大賞\nhttps://news.livedoor.com/article/detail/32947689/\n▼TOP10に選ばれた用語\n・あかり、信じてるからな\n・AI暴走\n・言語化\n・酷暑日\n・消費税1%\n・好きすぎて滅!\n・ちいかわ(現象)\n・ナフサ\n・ボンボンドロップシール(ボンドロ)\n・りくりゅう\n\n(Photo by Tang Xinyu/VCG via Getty Images)",
+      "likes": 5258,
+      "rts": 2239,
+      "replies": 653,
+      "views": 2303625,
+      "time": "2026-12-01T05:00:26Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127669884519956624",
+      "url": "https://x.com/mullrs2/status/2127669884519956624",
+      "handle": "mullrs2",
+      "text": "倍率7.5の公募落ちて母親からのLINE今これ",
+      "likes": 4004,
+      "rts": 69,
+      "replies": 30,
+      "views": 388835,
+      "time": "2026-12-01T07:43:25Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127641890455728390",
+      "url": "https://x.com/sar_0/status/2127641890455728390",
+      "handle": "sar_0",
+      "text": "うちの職場によく現れる野良猫\n最近よく頭ごっつんしてくる理由　気になって調べたら\n「大好き　信頼している」\nだって！！　可愛過ぎませんか！？",
+      "likes": 8430,
+      "rts": 545,
+      "replies": 21,
+      "views": 152873,
+      "time": "2026-12-01T05:52:11Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127583772371833053",
+      "url": "https://x.com/yyyry_ikeda/status/2127583772371833053",
+      "handle": "yyyry_ikeda",
+      "text": "のび〜るおもちのポチ袋を作りました。",
+      "likes": 12181,
+      "rts": 665,
+      "replies": 17,
+      "views": 284297,
+      "time": "2026-12-01T02:01:14Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127682683652432205",
+      "url": "https://x.com/MINAMI373HAMABE/status/2127682683652432205",
+      "handle": "MINAMI373HAMABE",
+      "text": "ありがとうございます🦬\nゴジラさんキングギドラさんとお写真を撮っていただきました🦬",
+      "likes": 5148,
+      "rts": 605,
+      "replies": 83,
+      "views": 78628,
+      "time": "2026-12-01T08:34:16Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127693500699562416",
+      "url": "https://x.com/usamirito_power/status/2127693500699562416",
+      "handle": "usamirito_power",
+      "text": "こちら参加させて頂くぞ！！！\n最悪の場合ばれないように目隠し外す",
+      "likes": 4400,
+      "rts": 885,
+      "replies": 68,
+      "views": 70928,
+      "time": "2026-12-01T09:17:15Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127676084196135321",
+      "url": "https://x.com/N30E17/status/2127676084196135321",
+      "handle": "N30E17",
+      "text": "実はジャルジャル本人が逆輸入でモノマネをしてるというね",
+      "likes": 5156,
+      "rts": 361,
+      "replies": 1,
+      "views": 78855,
+      "time": "2026-12-01T08:08:03Z",
+      "query": "ニュース"
+    }
+  ]
+}
