@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-01T13:11:58.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2127699978508484673",
+      "url": "https://x.com/YahooNewsTopics/status/2127699978508484673",
+      "handle": "YahooNewsTopics",
+      "text": "【第3子以降に1千万円案 首相は難色】\nhttps://news.yahoo.co.jp/pickup/6604704",
+      "likes": 2065,
+      "rts": 306,
+      "replies": 263,
+      "views": 819652,
+      "time": "2026-12-01T09:43:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127628868915998848",
+      "url": "https://x.com/livedoornews/status/2127628868915998848",
+      "handle": "livedoornews",
+      "text": "【発表】年間大賞は「りくりゅう」2026年の新語・流行語大賞\nhttps://news.livedoor.com/article/detail/32947689/\n▼TOP10に選ばれた用語\n・あかり、信じてるからな\n・AI暴走\n・言語化\n・酷暑日\n・消費税1%\n・好きすぎて滅!\n・ちいかわ(現象)\n・ナフサ\n・ボンボンドロップシール(ボンドロ)\n・りくりゅう\n\n(Photo by Tang Xinyu/VCG via Getty Images)",
+      "likes": 6173,
+      "rts": 2533,
+      "replies": 755,
+      "views": 3377004,
+      "time": "2026-12-01T05:00:26Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127749077966389526",
+      "url": "https://x.com/nogizaka46/status/2127749077966389526",
+      "handle": "nogizaka46",
+      "text": "【ニュース更新】 43rdシングルに収録する6期生楽曲「一度好きになった人」Music Video公開！\nhttps://www.nogizaka46.com/s/n46/news/detail/102459",
+      "likes": 1841,
+      "rts": 421,
+      "replies": 2,
+      "views": 40774,
+      "time": "2026-12-01T12:58:06Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127738271690293570",
+      "url": "https://x.com/denfaminicogame/status/2127738271690293570",
+      "handle": "denfaminicogame",
+      "text": "【最大4人協力】ひとりが運転手、ひとりがナビになる協力型ドライブホラーゲーム『Dead Ride』発表\nhttps://news.denfaminicogamer.jp/news/2612012k\n\n舞台は謎の怪物が蔓延る不気味な夜の森。ガソスタや山小屋で物資を集め、ナビが進路を伝えて運転手は車を飛ばし、夜の森から脱出を目指せ",
+      "likes": 1220,
+      "rts": 288,
+      "replies": 2,
+      "views": 101657,
+      "time": "2026-12-01T12:15:10Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127747496990704086",
+      "url": "https://x.com/milk_info/status/2127747496990704086",
+      "handle": "milk_info",
+      "text": "／\n「好きすぎて滅！」流行語トップテン受賞🎊\n＼\n現代用語の基礎知識 選「2026 T&D保険グループ新語・流行語大賞」にて、\nM!LKの楽曲名「好きすぎて滅！」がトップテンに選出されました✨\n\nみ！るきーずの皆様をはじめ、多くの方々が親しんでくださったおかげです！\n本当にありがとうございます❣\ufe0f\n\n#好きすぎて滅\n#MILK",
+      "likes": 12387,
+      "rts": 2105,
+      "replies": 33,
+      "views": 110302,
+      "time": "2026-12-01T12:51:49Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2127750423172063510",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2127750423172063510",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "はぁ〜〜〜〜〜〜仕事終わった〜〜〜〜〜",
+      "likes": 5350,
+      "rts": 420,
+      "replies": 495,
+      "views": 46237,
+      "time": "2026-12-01T13:03:27Z",
+      "query": "ニュース"
+    }
+  ]
+}
