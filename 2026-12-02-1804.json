@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2128051752281026976",
+      "url": "https://x.com/Lienel_official/status/2128051752281026976",
+      "handle": "Lienel_official",
+      "text": "TBS「第68回 輝く！日本レコード大賞」\n表彰式に参加いたしました🏆✨\n\n🪖#Lienel「 新人賞」受賞\n🪖#EBiDAN「特別賞」受賞\n\nたくさんの応援、本当にありがとうございます💐\n\n12月30日(水)17:30〜生放送！\n年末の特別なステージを\nぜひリアルタイムでご覧ください！\n\n@TBS_awards\n#TBS #日本レコード大賞 #レコ大",
+      "likes": 1764,
+      "rts": 490,
+      "replies": 0,
+      "views": 11900,
+      "time": "2026-12-02T09:00:49Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128051734505550216",
+      "url": "https://x.com/twst_jp/status/2128051734505550216",
+      "handle": "twst_jp",
+      "text": "【イベント告知】\n12月4日16:00より、期間限定イベント「復刻 Lost in the Book with Tim Burton's The Nightmare Before Christmas ～初めてのクリスマス～」を開催予定です。\n本イベントのストーリーは1～5章の2部構成です。\n\n詳細はゲーム内お知らせをご覧ください。\n#ツイステ #ディズニー",
+      "likes": 1762,
+      "rts": 594,
+      "replies": 1,
+      "views": 40785,
+      "time": "2026-12-02T09:00:45Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128051724804087823",
+      "url": "https://x.com/Aegroupofficial/status/2128051724804087823",
+      "handle": "Aegroupofficial",
+      "text": "✈️ 𝗔ぇ! 𝗰𝗿𝗼𝘂𝗽 𝗟𝗜𝗩𝗘 𝗧𝗢𝗨𝗥 𝟐𝟎𝟐𝟔 𝗥𝘂𝗻𝘄𝗮𝘆\u00a0\n─────────────────\n\n通常盤に収録されるツアードキュメント\n「Documentary of Aぇ! group LIVE TOUR 2026 Runway」のダイジェスト映像を公開‼️\n\n🎥https://www.youtube.com/watch?v=dBBIaqpbVos&feature=youtu.be\n\n💿特設サイトはこちら\nhttps://t.co/RqjQfljSy3\n\n#AぇツアーRunway\n#Aぇǃgroup",
+      "likes": 2645,
+      "rts": 832,
+      "replies": 0,
+      "views": 23257,
+      "time": "2026-12-02T09:00:43Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128051706592481376",
+      "url": "https://x.com/hikakin/status/2128051706592481376",
+      "handle": "hikakin",
+      "text": "#ONICHA シリーズ累計販売本数 3,000万本突破🔥本当にありがとうございます✨ONICHAを応援してくれている皆様に喜んで頂けるようなワクワクする企画を考えてますので、お楽しみに😎♪ @onicha_jp",
+      "likes": 335,
+      "rts": 39,
+      "replies": 8,
+      "views": 19238,
+      "time": "2026-12-02T09:00:38Z",
+      "query": "エンタメ"
+    }
+  ]
+}
