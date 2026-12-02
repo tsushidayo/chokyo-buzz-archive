@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T18:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128163275909349582",
+      "url": "https://x.com/AUTOMATONJapan/status/2128163275909349582",
+      "handle": "AUTOMATONJapan",
+      "text": "アイアンマンのゲーム『Marvel's Iron Man』、ついに12月4日正式発表へ。メカメカしいスーツ装着映像チラ見せ\nhttps://automaton-media.com/articles/newsjp/20261203-482256/",
+      "likes": 2932,
+      "rts": 645,
+      "replies": 11,
+      "views": 147841,
+      "time": "2026-12-02T16:23:58Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2127733749265916169",
+      "url": "https://x.com/vyaPudzd1E54661/status/2127733749265916169",
+      "handle": "vyaPudzd1E54661",
+      "text": "【誕生日、当てます】\n誕生日を質問に答えるだけで当てるゲームを公開しました。 366分の1、当てられるか試してみてください。\n\nhttps://nkworks-games.com/tanjoubi/\n\n#誕生日当てます #gamedev #ブラウザゲーム",
+      "likes": 65311,
+      "rts": 7211,
+      "replies": 327,
+      "views": 26166235,
+      "time": "2026-12-01T11:57:11Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2128082983991361658",
+      "url": "https://x.com/retokani/status/2128082983991361658",
+      "handle": "retokani",
+      "text": "今日で実況18周年！\n成人しました！\n\n人生の大半がゲーム実況者やってます。皆さんのおかげです、ありがとうございます。\nとりあえず20才でお酒飲めるようになるまで頑張ろうかね。\n\n🙇🏻🦀🧸🧸🐦",
+      "likes": 53328,
+      "rts": 6485,
+      "replies": 560,
+      "views": 742348,
+      "time": "2026-12-02T11:04:55Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2128143575351431208",
+      "url": "https://x.com/p_p_p_p_p/status/2128143575351431208",
+      "handle": "p_p_p_p_p",
+      "text": "本日『ステップシアター』発売されました！\nずっと作ってきたゲームが世に出たのがとても嬉しいです！！\n\n物語を楽しみながら遊べる音楽・リズムゲームとなってます！\nSwitch、Switch2、Steamで遊べるので、よかったら遊んでみてください～！\n\n#ステップシアター\n#STEPTHEATER",
+      "likes": 6019,
+      "rts": 1432,
+      "replies": 53,
+      "views": 101522,
+      "time": "2026-12-02T15:05:42Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2127921997439262730",
+      "url": "https://x.com/gamugamugames/status/2127921997439262730",
+      "handle": "gamugamugames",
+      "text": "毎日12時間以上バグを直したりして、プレスリリースもたくさん送って、ソロで作ったオンラインゲームを出しました。\n初日にもらったレビューです。\n何も言い返せない。人を集められなかったのは自分の力不足です。\nそれでも1.7時間遊んでくれて、ありがとうございました。\nなんかどっと疲れちゃったな。",
+      "likes": 12846,
+      "rts": 716,
+      "replies": 93,
+      "views": 2820250,
+      "time": "2026-12-02T00:25:13Z",
+      "query": "ゲーム"
+    }
+  ]
+}
