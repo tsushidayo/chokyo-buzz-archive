@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "スポーツ",
+  "genres": [
+    "スポーツ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T16:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2128156822137880738",
+      "url": "https://x.com/Tigers_Atsuya69/status/2128156822137880738",
+      "handle": "Tigers_Atsuya69",
+      "text": "［広島］\nFA制度導入34年目  ついに歴史が動いた\n\n太田光捕手が広島入りを決断！　\n広島は解禁初日に新井監督直接出馬で球団初のＦＡ選手獲得　今季ＦＡ宣言１０選手の去就が決定 https://news.yahoo.co.jp/articles/ffea9eefe9387e0c36caf1ce710b44505e847cce",
+      "likes": 781,
+      "rts": 295,
+      "replies": 10,
+      "views": 37853,
+      "time": "2026-12-02T15:58:20Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128154186345017435",
+      "url": "https://x.com/gnomotoke/status/2128154186345017435",
+      "handle": "gnomotoke",
+      "text": "楽天からFAの太田光、広島移籍決断！　高校時代を過ごした地でのプレー選ぶ　広島は球団初のFA獲得選手（スポニチアネックス）-Yahoo!ニュース https://news.yahoo.co.jp/articles/c1a5ba006c8759777af8fdcfecd113530d920124\n\n楽天から国内FA権を行使した太田光捕手（30）が広島への移籍を決断したことが2日、分かった。きょう3日に正式発表される。",
+      "likes": 465,
+      "rts": 225,
+      "replies": 7,
+      "views": 22336,
+      "time": "2026-12-02T15:47:51Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128154823879274946",
+      "url": "https://x.com/Aomiso97/status/2128154823879274946",
+      "handle": "Aomiso97",
+      "text": "【記事全文】楽天からFAの太田光、広島移籍決断！　高校時代を過ごした地でのプレー選ぶ　広島は球団初のFA獲得選手 - スポニチ Sponichi Annex 野球 https://www.sponichi.co.jp/baseball/news/2026/12/03/articles/20261202s00001173432000c.html",
+      "likes": 387,
+      "rts": 104,
+      "replies": 0,
+      "views": 13415,
+      "time": "2026-12-02T15:50:23Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128157254394507403",
+      "url": "https://x.com/nishispo_hawks/status/2128157254394507403",
+      "handle": "nishispo_hawks",
+      "text": "巨人を自由契約の助っ人右腕獲得へ　\n\nスチュワート投手との再契約も合意間近\n\n▼記事はこちらから▼ #sbhawks \nhttps://nishispo.nishinippon.co.jp/article/1062395",
+      "likes": 201,
+      "rts": 100,
+      "replies": 6,
+      "views": 11449,
+      "time": "2026-12-02T16:00:03Z",
+      "query": "スポーツ"
+    }
+  ]
+}
