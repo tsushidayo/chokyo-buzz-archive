@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T22:18:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2128249467224932721",
+      "url": "https://x.com/nino_honmono/status/2128249467224932721",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 7515,
+      "rts": 406,
+      "replies": 1002,
+      "views": 62952,
+      "time": "2026-12-02T22:06:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128248529835692432",
+      "url": "https://x.com/k_r_r_l_l_/status/2128248529835692432",
+      "handle": "k_r_r_l_l_",
+      "text": "雪だるまになっちゃった",
+      "likes": 1607,
+      "rts": 318,
+      "replies": 12,
+      "views": 11699,
+      "time": "2026-12-02T22:02:45Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128248131603378488",
+      "url": "https://x.com/starglow_bmsg/status/2128248131603378488",
+      "handle": "starglow_bmsg",
+      "text": "〖 お知らせ🔔〗\n\n￣￣￣￣￣￣￣￣￣￣\n2027年3月5日(金)全国公開\n映画『不可抗力の I LOVE YOU』\nRUI 出演決定✨\n＿＿＿＿＿＿＿＿＿＿\n\n🔗公式サイト\nhttps://movies.shochiku.co.jp/fukalove-movie/\n\n🎬特報映像\nhttps://www.youtube.com/watch?v=JGk_WIt8sQw&feature=youtu.be\n\n#映画不可抗力のILOVEYOU #ふからぶ\n@fukalove_movie\n#RUI #STARGLOW",
+      "likes": 2112,
+      "rts": 560,
+      "replies": 30,
+      "views": 21625,
+      "time": "2026-12-02T22:01:10Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128232759252390381",
+      "url": "https://x.com/mokudai_kazuto/status/2128232759252390381",
+      "handle": "mokudai_kazuto",
+      "text": "📺出演情報\n\n2027年1月期 木曜劇場\n『#この世は戦う価値がある』出演決定!!\n\n紀理が勤めていた会社の後輩社員・畑中俊介を演じさせて頂きます!!\n \n≪放送日時≫\n2027年１月７日（木）スタート\n毎週（木）22:00〜放送\n\nよろしくお願いします!!\n\n#PR #この価値 @konokachi_cx \n#杢代和人\n(mg)",
+      "likes": 5316,
+      "rts": 732,
+      "replies": 8,
+      "views": 42774,
+      "time": "2026-12-02T21:00:05Z",
+      "query": "エンタメ"
+    }
+  ]
+}
