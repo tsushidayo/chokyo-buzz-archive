@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T05:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2127976468361949643",
+      "url": "https://x.com/gnomotoke/status/2127976468361949643",
+      "handle": "gnomotoke",
+      "text": "カイル・マラー、中日残留が決定…『ロックアウト』突入で早期所属先確定を優先、NPBの複数球団が興味もドラゴンズが他球団を振り切る（中日スポーツ）-Yahoo!ニュース https://news.yahoo.co.jp/articles/9d4a49022e3fc23e06abd670e9ce4dc7e7871462\n\n米国復帰を目指して移籍先を模索していた中日カイル・マラー投手（29）の竜残留が2日、決まった。",
+      "likes": 5650,
+      "rts": 1351,
+      "replies": 157,
+      "views": 244493,
+      "time": "2026-12-02T04:01:40Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127991153178161531",
+      "url": "https://x.com/KEYTOLIT_UM/status/2127991153178161531",
+      "handle": "KEYTOLIT_UM",
+      "text": "\\🌼 CDデビューまであと𝟕日 🌼／\n\n12.9 RELEASE 💿\nデビューシングル\n『KEY TERUYA2 〜キテルヤツ〜』\n予約受付中！⸝⋆⸝⋆\nhttps://keytolit.lnk.to/keyteruya2\n\n#KEYTOLIT_キテルヤツ",
+      "likes": 2772,
+      "rts": 945,
+      "replies": 3,
+      "views": 20501,
+      "time": "2026-12-02T05:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127980083961094319",
+      "url": "https://x.com/Eiichiro_Staff/status/2127980083961094319",
+      "handle": "Eiichiro_Staff",
+      "text": "見せてやる…!!!\n神の支配!!!",
+      "likes": 3235,
+      "rts": 640,
+      "replies": 0,
+      "views": 143126,
+      "time": "2026-12-02T04:16:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127981179110658555",
+      "url": "https://x.com/NikkanNaruohama/status/2127981179110658555",
+      "handle": "NikkanNaruohama",
+      "text": "高橋遥人選手！\nなんとなんと６倍アップの１億8000万円でサインしました✨️✨️\nバズーカやらクラッカーやらを使って写真撮影。\nご本人にもたくさん協力いただきましたが「今日は何でもやりますよ」と笑顔でした😇\n#阪神タイガース",
+      "likes": 2109,
+      "rts": 405,
+      "replies": 6,
+      "views": 47484,
+      "time": "2026-12-02T04:20:23Z",
+      "query": "エンタメ"
+    }
+  ]
+}
