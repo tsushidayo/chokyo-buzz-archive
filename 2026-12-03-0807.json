@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T23:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35603,
+      "rts": 800,
+      "replies": 1407,
+      "views": 1404892,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127706437279457677",
+      "url": "https://x.com/guchiyan26/status/2127706437279457677",
+      "handle": "guchiyan26",
+      "text": "なんでそんな言い方すんの？って人ばっかだな\n強い言葉きらいなんだよ疲れるから",
+      "likes": 122683,
+      "rts": 7856,
+      "replies": 134,
+      "views": 4397736,
+      "time": "2026-12-01T10:08:40Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127377786906235310",
+      "url": "https://x.com/Prairie20210108/status/2127377786906235310",
+      "handle": "Prairie20210108",
+      "text": "ｳﾞｶﾞｰﾝ",
+      "likes": 42652,
+      "rts": 5357,
+      "replies": 126,
+      "views": 1045728,
+      "time": "2026-11-30T12:22:43Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128078310630732278",
+      "url": "https://x.com/deko_wolf/status/2128078310630732278",
+      "handle": "deko_wolf",
+      "text": "最高の買い物した",
+      "likes": 52778,
+      "rts": 6974,
+      "replies": 172,
+      "views": 1724405,
+      "time": "2026-12-02T10:46:21Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2125403423696896133",
+      "url": "https://x.com/miminaga6767/status/2125403423696896133",
+      "handle": "miminaga6767",
+      "text": "好きなタイミングで止めてお嬢様に飲み物を提供しよう!！ \n#東方Project  #レミリア・スカーレット",
+      "likes": 54420,
+      "rts": 4748,
+      "replies": 384,
+      "views": 3414829,
+      "time": "2026-11-25T01:37:18Z",
+      "query": "エンタメ"
+    }
+  ]
+}
