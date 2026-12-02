@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T12:10:37.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128097707319582891",
+      "url": "https://x.com/fns_kayousai/status/2128097707319582891",
+      "handle": "fns_kayousai",
+      "text": "⟡˙⋆──𝙻ϕ𝙼 ──⋆˙⟡\n      #FNS歌謡祭\n⟡˙⋆──𝙻ϕ𝙼 ──⋆˙⟡\n\nここからはコラボ企画\n🩹 #FNS歌結 🩹\n\nTHE ALFEE × #ふぉ〜ゆ〜 \n🎶#星空のディスタンス / THE ALFEE\n\nふぉ〜ゆ〜 のライバル！？\n大先輩 #THEALFEE さんとのコラボ！\n世代を超えた夢の共演に注目👀🎸‼️",
+      "likes": 1300,
+      "rts": 671,
+      "replies": 6,
+      "views": 45518,
+      "time": "2026-12-02T12:03:26Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128096856781783168",
+      "url": "https://x.com/fns_kayousai/status/2128096856781783168",
+      "handle": "fns_kayousai",
+      "text": "✧･ﾟ: *✧･ﾟ:* 🍼💗💙❤️🤍💛\n　　 #FNS歌謡祭\n💛🤍❤️💙💗🍼 *:･ﾟ✧*:･ﾟ✧\n\nこのあとは\nM!LK の皆さんが登場です🐮\n\n🎶 #爆裂愛してる を\n披露していただきます🫶️💓\n\n今夜は #FNS歌謡祭 特別\n武部聡志音楽団の生演奏バージョンで\nお届けします☺️\n\nお楽しみに🪐\n\n#MilkLove",
+      "likes": 5899,
+      "rts": 1905,
+      "replies": 21,
+      "views": 90783,
+      "time": "2026-12-02T12:00:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128096088783458595",
+      "url": "https://x.com/fns_kayousai/status/2128096088783458595",
+      "handle": "fns_kayousai",
+      "text": "🩹 #FNS歌結 🩹\nDA PUMP の皆さん\n#川尻蓮 さん・ #豆原一成 さん\nありがとうございました🕺\n\n#FNS歌謡祭 でしか見られないコラボに\n大興奮でした😳✨\n\n興奮冷めやらぬうちに\n公式タグ🏷️ #FNS歌謡祭 をつけて\nたくさん感想を投稿を🔥\n\n🩹 #FNS歌結 🩹 はまだまだ続きます▷▶︎\n\n#DAPUMP\n#JO1",
+      "likes": 3643,
+      "rts": 1572,
+      "replies": 58,
+      "views": 81732,
+      "time": "2026-12-02T11:57:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128095584875925960",
+      "url": "https://x.com/fns_kayousai/status/2128095584875925960",
+      "handle": "fns_kayousai",
+      "text": "🩹 #FNS歌結 🩹\n\n#島袋寛子 さん\n#LiSA さん\nありがとうございました🍞🍓\n\nそれぞれの\n歌声の魅力が爆発💥🎤\n楽しそうでかわいくて\n見ている方も笑顔になっちゃいました☺️\n\n感想はハッシュタグ\n#FNS歌謡祭\nでお待ちしております☀️\n\n#SPEED",
+      "likes": 986,
+      "rts": 288,
+      "replies": 17,
+      "views": 55803,
+      "time": "2026-12-02T11:55:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128097835149402378",
+      "url": "https://x.com/akaihaato/status/2128097835149402378",
+      "handle": "akaihaato",
+      "text": "冷蔵庫の中身みせて？\n\n※冷蔵庫みせろ",
+      "likes": 714,
+      "rts": 132,
+      "replies": 19,
+      "views": 13520,
+      "time": "2026-12-02T12:03:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128081701129834640",
+      "url": "https://x.com/inugamikorone/status/2128081701129834640",
+      "handle": "inugamikorone",
+      "text": "今日はパの作ったおかゆを食べて過ごしますin実家\n熱は出てない！やったー🐶👐",
+      "likes": 3510,
+      "rts": 313,
+      "replies": 260,
+      "views": 56982,
+      "time": "2026-12-02T10:59:50Z",
+      "query": "エンタメ"
+    }
+  ]
+}
