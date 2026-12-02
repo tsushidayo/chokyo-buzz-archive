@@ -1,0 +1,62 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-02T01:07:30.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2127752555388342558",
+      "url": "https://x.com/sakanaawawaw/status/2127752555388342558",
+      "handle": "sakanaawawaw",
+      "text": "#報道ステーション\n馬喰横山の突き落とし事件について\nしれっと「転落」のデータを出して、突き落としを転落に話のすり替え💢\nモーニングショーといい、テレビ朝日はそんなに中国様にとって都合が悪いですか？",
+      "likes": 46656,
+      "rts": 9291,
+      "replies": 591,
+      "views": 841580,
+      "time": "2026-12-01T13:11:55Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127879228725334293",
+      "url": "https://x.com/kakoeshi/status/2127879228725334293",
+      "handle": "kakoeshi",
+      "text": "スペインが移民に占拠された広場を取り戻すタイムラプス映像。\n不要なものが排除されるのは清々しい。",
+      "likes": 4558,
+      "rts": 917,
+      "replies": 61,
+      "views": 121884,
+      "time": "2026-12-01T21:35:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127930758618611769",
+      "url": "https://x.com/number_i_offic/status/2127930758618611769",
+      "handle": "number_i_offic",
+      "text": "✦✦✦ Number_i LIVE TOUR No.III ✦✦✦\n\nドームツアー2会場目！！✨\n\n#Niらいぶ_大阪\n京セラドーム大阪\n開演18:30\n\n会場付近は大変混み合います。\nお時間に余裕をもってお越しください。\n\nライブグッズ&CD会場販売 11:00〜\n▶︎https://tobe-store.jp/blogs/information/108\n\n- - -\n\n✦✦✦ Number_i LIVE TOUR No.III ✦✦✦\n\n2nd venue of the dome tour!!✨\n\nKYOCERA DOME OSAKA\nThe show starts at 18:30 JST\n\nPlease plan to arrive early, as the area near the venue is expected to be very crowded.\n\nMerchandise & CD sales at the venue start at 11:00 JST\nhttps://t.co/dJOWUTeO46\n\n#No3TOUR_大阪\n#Number_i",
+      "likes": 2648,
+      "rts": 837,
+      "replies": 30,
+      "views": 19958,
+      "time": "2026-12-02T01:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127923539349213608",
+      "url": "https://x.com/number_i_offic/status/2127923539349213608",
+      "handle": "number_i_offic",
+      "text": "📣タイムテーブル決定！\n\n📺12月2日(水)\nフジテレビ系列 ｢2026 FNS 歌謡祭 第1夜｣\n\n#Number_i は22時頃〜登場予定！\n「NUMBERS PT.2」を披露いたします🎤\n\n※生放送により変更になる可能性があります\nぜひご覧ください！\n\n#Number_i_FNS歌謡祭\n#Ni_NUMBERSPT2\n---\n📣 Timetable Announced!\n📺 Wed, Dec 2 | \"2026 FNS Music Festival Night 1\" on Fuji TV\nCatch #Number_i around 22:00 JST performing \"NUMBERS PT.2\"🎤\n\n*Schedule is subject to change due to live broadcast.\nDon't miss it!\n\n#FNS歌謡祭\n@fns_kayousai",
+      "likes": 5053,
+      "rts": 1586,
+      "replies": 89,
+      "views": 41337,
+      "time": "2026-12-02T00:31:21Z",
+      "query": "エンタメ"
+    }
+  ]
+}
