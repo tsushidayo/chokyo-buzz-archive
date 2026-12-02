@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ライフ",
+  "genres": [
+    "ライフ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T19:25:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2127706437279457677",
+      "url": "https://x.com/guchiyan26/status/2127706437279457677",
+      "handle": "guchiyan26",
+      "text": "なんでそんな言い方すんの？って人ばっかだな\n強い言葉きらいなんだよ疲れるから",
+      "likes": 117395,
+      "rts": 7561,
+      "replies": 130,
+      "views": 4084525,
+      "time": "2026-12-01T10:08:40Z",
+      "query": "ライフ"
+    },
+    {
+      "id": "2127583467911176593",
+      "url": "https://x.com/Gekikawa_Dbts/status/2127583467911176593",
+      "handle": "Gekikawa_Dbts",
+      "text": "子猫のゲップ出し",
+      "likes": 73866,
+      "rts": 7628,
+      "replies": 53,
+      "views": 1136527,
+      "time": "2026-12-01T02:00:01Z",
+      "query": "ライフ"
+    },
+    {
+      "id": "2126846014548300275",
+      "url": "https://x.com/ohb8_k/status/2126846014548300275",
+      "handle": "ohb8_k",
+      "text": "仕事終わって疲れて帰ってきたら、\n猫が待ち佾びてた。最高可愛い大好き",
+      "likes": 141637,
+      "rts": 9665,
+      "replies": 164,
+      "views": 3060323,
+      "time": "2026-11-29T01:09:39Z",
+      "query": "ライフ"
+    },
+    {
+      "id": "2128027348851462406",
+      "url": "https://x.com/VodkaChaso/status/2128027348851462406",
+      "handle": "VodkaChaso",
+      "text": "安静にSayよ",
+      "likes": 49798,
+      "rts": 3667,
+      "replies": 32,
+      "views": 1942722,
+      "time": "2026-12-02T07:23:51Z",
+      "query": "ライフ"
+    },
+    {
+      "id": "2128082983991361658",
+      "url": "https://x.com/retokani/status/2128082983991361658",
+      "handle": "retokani",
+      "text": "今日で実況18周年！\n成人しました！\n\n人生の大半がゲーム実況者やってます。皆さんのおかげです、ありがとうございます。\nとりあえず20才でお酒飲めるようになるまで頑張ろうかね。\n\n🙇‍♂️🦀🧸🧸🐦",
+      "likes": 54086,
+      "rts": 6556,
+      "replies": 562,
+      "views": 756756,
+      "time": "2026-12-02T11:04:55Z",
+      "query": "ライフ"
+    }
+  ]
+}
