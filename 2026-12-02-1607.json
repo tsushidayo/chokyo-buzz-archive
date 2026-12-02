@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T07:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2128021928271045111",
+      "url": "https://x.com/Poke_Champ_jp/status/2128021928271045111",
+      "handle": "Poke_Champ_jp",
+      "text": "【お知らせ】\n延長しておりました『Pokémon Champions』のメンテナンスにつきまして、さきほど16:00にメンテナンスが完了いたしました。\nみなさまにはご迷惑をおかけいたしましたことを、お詫び申し上げます。",
+      "likes": 617,
+      "rts": 228,
+      "replies": 12,
+      "views": 24298,
+      "time": "2026-12-02T07:02:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128021812277551220",
+      "url": "https://x.com/Pokemon_cojp/status/2128021812277551220",
+      "handle": "Pokemon_cojp",
+      "text": "本日から『Pokémon Champions』をさらに楽しめる「ビギナーズパック」がゲーム内のプレミアムショップに登場！\nボックスの拡張やチケットを使って、より快適にバトルを楽しもう！\nhttps://news.pokemon-home.com/ja/page/888.html #ポケモンチャンピオンズ #ポケチャン",
+      "likes": 261,
+      "rts": 80,
+      "replies": 2,
+      "views": 38675,
+      "time": "2026-12-02T07:01:51Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128020641395712123",
+      "url": "https://x.com/hinatazaka46/status/2128020641395712123",
+      "handle": "hinatazaka46",
+      "text": "【ブログ更新☀️ 大田美月】 結んだ約束\nhttps://www.hinatazaka46.com/s/official/diary/detail/72023?ima=0000 #日向坂46 #大田美月",
+      "likes": 656,
+      "rts": 127,
+      "replies": 3,
+      "views": 14541,
+      "time": "2026-12-02T06:57:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128019475387879930",
+      "url": "https://x.com/FRUITS_ZIPPER/status/2128019475387879930",
+      "handle": "FRUITS_ZIPPER",
+      "text": "【ふるっぱー小話】\n\n待機中にずっとニコニコで周りの人に\n話しかける楽しそうなかれんをみたSWEET STEADYのみんな💐\n\nすいすて「かれんたんおしゃべりさんでかわいい」\n\nその後も周りのスタッフさんに今日もニコニコでいいねと\nたくさん褒められていました👶🏻💗\n\n#FRUITSZIPPER #ふるっぱー \n#フルーツジッパー",
+      "likes": 616,
+      "rts": 65,
+      "replies": 7,
+      "views": 10621,
+      "time": "2026-12-02T06:52:34Z",
+      "query": "エンタメ"
+    }
+  ]
+}
