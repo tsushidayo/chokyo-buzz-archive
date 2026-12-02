@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-02T14:09:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128127781191958894",
+      "url": "https://x.com/poke_times/status/2128127781191958894",
+      "handle": "poke_times",
+      "text": "／\nマホぽよって呼んで！\nニンゲンのマブがつけてくれた名前だし～\n＼\n#ぽこあポケモンエキスパンションパス",
+      "likes": 3082,
+      "rts": 1833,
+      "replies": 1,
+      "views": 74389,
+      "time": "2026-12-02T14:02:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128127698853675237",
+      "url": "https://x.com/poke_times/status/2128127698853675237",
+      "handle": "poke_times",
+      "text": "街で出会う\nちょっぴりかわったすがたのポケモン\n\n˗ˏˋ 💗マホイップ（めちゃもり）ˎˊ˗\n\n他のポケモンたちからは「マホぽよ」と呼ばれているマホイップ。\nみんなにオシャレのコツを教えてくれるみたいです。\n#ぽこあポケモンエキスパンションパス",
+      "likes": 3681,
+      "rts": 2875,
+      "replies": 6,
+      "views": 92659,
+      "time": "2026-12-02T14:02:36Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128128080648511872",
+      "url": "https://x.com/poke_times/status/2128128080648511872",
+      "handle": "poke_times",
+      "text": "˗ˏˋ 映え写真でアガっちゃお！ ˎˊ˗\n\n「映え写真」はアクセサリーや背景にこだわったイケてる写真のこと✨\n\n📷アクセをつけて\n📷ステージを飾りつけ\n📷フレームやステッカーも！\n\n#ぽこあポケモンエキスパンションパス",
+      "likes": 628,
+      "rts": 314,
+      "replies": 0,
+      "views": 43256,
+      "time": "2026-12-02T14:04:07Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128078310630732278",
+      "url": "https://x.com/deko_wolf/status/2128078310630732278",
+      "handle": "deko_wolf",
+      "text": "最高の買い物した",
+      "likes": 10257,
+      "rts": 1678,
+      "replies": 48,
+      "views": 340110,
+      "time": "2026-12-02T10:46:21Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128127965829734507",
+      "url": "https://x.com/sen_sen_sen_sen/status/2128127965829734507",
+      "handle": "sen_sen_sen_sen",
+      "text": "🎵歌いたい夜🎵\nhttps://twitcasting.tv/sen_sen_sen_sen/?m843631513&src=movie",
+      "likes": 544,
+      "rts": 163,
+      "replies": 124,
+      "views": 13271,
+      "time": "2026-12-02T14:03:40Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128122466077925419",
+      "url": "https://x.com/sumire_kaga/status/2128122466077925419",
+      "handle": "sumire_kaga",
+      "text": "ご視聴ありがとう今日もたのしい一日でしあ！\nこの後夜っぽいの投稿しようと思いましたが逆に朝っぽいの行きます",
+      "likes": 966,
+      "rts": 70,
+      "replies": 68,
+      "views": 26102,
+      "time": "2026-12-02T13:41:49Z",
+      "query": "エンタメ"
+    }
+  ]
+}
