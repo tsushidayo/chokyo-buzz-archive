@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T10:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128399996995436551",
+      "url": "https://x.com/sumire_kaga/status/2128399996995436551",
+      "handle": "sumire_kaga",
+      "text": "おはよん",
+      "likes": 3045,
+      "rts": 108,
+      "replies": 304,
+      "views": 224103,
+      "time": "2026-12-03T08:04:37Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128401141822320847",
+      "url": "https://x.com/kirin_no_obake/status/2128401141822320847",
+      "handle": "kirin_no_obake",
+      "text": "ｽﾌﾟｷと俳句",
+      "likes": 2004,
+      "rts": 315,
+      "replies": 6,
+      "views": 20147,
+      "time": "2026-12-03T08:09:10Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128421527582613602",
+      "url": "https://x.com/Vau1113/status/2128421527582613602",
+      "handle": "Vau1113",
+      "text": "りぬが大好きな人達の喧嘩wwwwww\n\n#TikTok https://www.tiktok.com/@vau1113/video/7715007343783677185?_r=1&_t=ZS-9Buobiw7HVc",
+      "likes": 1158,
+      "rts": 602,
+      "replies": 262,
+      "views": 12818,
+      "time": "2026-12-03T09:30:10Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128429120065601624",
+      "url": "https://x.com/nijisanji_app/status/2128429120065601624",
+      "handle": "nijisanji_app",
+      "text": "【#にじたうん 10ちょうめ 販売開始！】\n\n12/3(木)19:00より、にじストアにて『にじたうん 10ちょうめ』の販売を開始しました！\n\n販売ページはこちら▼\nhttps://shop.nijisanji.jp/TAG_758",
+      "likes": 1654,
+      "rts": 296,
+      "replies": 0,
+      "views": 63483,
+      "time": "2026-12-03T10:00:21Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128429068647305315",
+      "url": "https://x.com/Pokemon_cojp/status/2128429068647305315",
+      "handle": "Pokemon_cojp",
+      "text": "明日のアニポケでは、ロイがゴーストポケモンたちと暮らす少女・ユメコと出会うよ！\nロイとユメコはおともだちになれるのかな？\n予告映像もチェックしてね。\nhttps://www.youtube.com/watch?v=a-JzT-fpL2s&feature=youtu.be #アニポケ #ロイ #ムウマ #ヨマワル",
+      "likes": 339,
+      "rts": 94,
+      "replies": 1,
+      "views": 39356,
+      "time": "2026-12-03T10:00:08Z",
+      "query": "日常"
+    }
+  ]
+}
