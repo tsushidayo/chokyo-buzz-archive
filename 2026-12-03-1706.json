@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T08:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128293137378431351",
+      "url": "https://x.com/famima_now/status/2128293137378431351",
+      "handle": "famima_now",
+      "text": "🏮✨ 5日間限定のお祭りだ ✨🏮\n\n鶏つくね串の\n無料クーポンが当たる！\n\n1️⃣ @famima_now をフォロー\n2️⃣ #ファミマの鶏つくね串当たる をつけて引用ポスト\n3️⃣画像をTAP！",
+      "likes": 12048,
+      "rts": 13601,
+      "replies": 1647,
+      "views": 1171666,
+      "time": "2026-12-03T01:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128341809910915141",
+      "url": "https://x.com/TAIGA_KYOMO33/status/2128341809910915141",
+      "handle": "TAIGA_KYOMO33",
+      "text": "20時頃からインスタライブしようかと考えております\n\n予定空けなね",
+      "likes": 66891,
+      "rts": 8056,
+      "replies": 1341,
+      "views": 676939,
+      "time": "2026-12-03T04:13:24Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128359887596114155",
+      "url": "https://x.com/higashiyamapark/status/2128359887596114155",
+      "handle": "higashiyamapark",
+      "text": "【新着のお知らせ】\nホッキョクグマの「フブキ」が転出します\n\n#ホッキョクグマ の「#フブキ」が転出しますので、お知らせします。\n\nhttps://www.higashiyama.city.nagoya.jp/news/2026/12/post-1590.html\n\n#東山動植物園 #動植物園 #名古屋",
+      "likes": 3505,
+      "rts": 956,
+      "replies": 105,
+      "views": 172595,
+      "time": "2026-12-03T05:25:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128274314948690378",
+      "url": "https://x.com/tsuna_nekota/status/2128274314948690378",
+      "handle": "tsuna_nekota",
+      "text": "おはよう~今日もがんばろう",
+      "likes": 12900,
+      "rts": 680,
+      "replies": 313,
+      "views": 115205,
+      "time": "2026-12-02T23:45:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128395531278069988",
+      "url": "https://x.com/shirakamifubuki/status/2128395531278069988",
+      "handle": "shirakamifubuki",
+      "text": "今日は21時か22時(*｀ω´)b",
+      "likes": 1184,
+      "rts": 166,
+      "replies": 166,
+      "views": 34393,
+      "time": "2026-12-03T07:46:52Z",
+      "query": "エンタメ"
+    }
+  ]
+}
