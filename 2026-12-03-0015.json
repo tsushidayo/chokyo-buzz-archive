@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "一般",
+  "genres": [
+    "一般"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T00:15:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128275521247322474",
+      "url": "https://x.com/kanae_iroiro/status/2128275521247322474",
+      "handle": "kanae_iroiro",
+      "text": "さすがに事実じゃないことでチームが文句言われるのは違うと思うので一応のポストでした",
+      "likes": 2523,
+      "rts": 311,
+      "replies": 106,
+      "views": 29873,
+      "time": "2026-12-02T23:50:00Z",
+      "query": "一般"
+    },
+    {
+      "id": "2128274882484125743",
+      "url": "https://x.com/kanae_iroiro/status/2128274882484125743",
+      "handle": "kanae_iroiro",
+      "text": "個人的には何人いようが別にいいんじゃない？とは思うけど\n\nうちは個人コーチ欲しい人は紹介するよ〜\n自分で見つけれる人は頼みたい場合は自由にしてね〜\nって感じだ",
+      "likes": 2734,
+      "rts": 319,
+      "replies": 30,
+      "views": 31663,
+      "time": "2026-12-02T23:47:28Z",
+      "query": "一般"
+    },
+    {
+      "id": "2128274413258936368",
+      "url": "https://x.com/kanae_iroiro/status/2128274413258936368",
+      "handle": "kanae_iroiro",
+      "text": "結構強めの言葉を見かけたけど、そもそも事実じゃないっていうね",
+      "likes": 2888,
+      "rts": 305,
+      "replies": 74,
+      "views": 33503,
+      "time": "2026-12-02T23:45:36Z",
+      "query": "一般"
+    },
+    {
+      "id": "2128273732246675842",
+      "url": "https://x.com/Kanae_2434/status/2128273732246675842",
+      "handle": "Kanae_2434",
+      "text": "ちなみにチームに個人コーチ6人いるみたいに言われてるのを見かけました\n\n※いません",
+      "likes": 3591,
+      "rts": 530,
+      "replies": 82,
+      "views": 68497,
+      "time": "2026-12-02T23:42:53Z",
+      "query": "一般"
+    },
+    {
+      "id": "2128272874561802312",
+      "url": "https://x.com/Kanae_2434/status/2128272874561802312",
+      "handle": "Kanae_2434",
+      "text": "おはよう〜〜！",
+      "likes": 3224,
+      "rts": 350,
+      "replies": 382,
+      "views": 46720,
+      "time": "2026-12-02T23:39:29Z",
+      "query": "一般"
+    }
+  ]
+}
