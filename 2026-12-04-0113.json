@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T16:13:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128504532154110004",
+      "url": "https://x.com/conan_movie/status/2128504532154110004",
+      "handle": "conan_movie",
+      "text": "#ふたりの名探偵 (シャーロック)\n🪄 特 報 映 像 解 禁🕰 🪄\n\n❯❯❯ 𝟗𝟭𝟭𝟟 ❥⋯▶ 𝟘𝟮𝟘𝟟 ❯❯❯\n━ 新しい扉が開かれる―！━\n\n30年の軌跡を辿ったその先で\nコナンがたたずむのは､あの場所…！？\n\n#劇場版名探偵コナン 30周年記念作品\n𝟘𝟮𝟘𝟟.𝟮𝟬.𝟭𝟲 𝐅𝐑𝐈 𝐑𝐨𝐚𝐝 𝐒𝐡𝐨𝐰🏰⸝⋆",
+      "likes": 41236,
+      "rts": 15934,
+      "replies": 203,
+      "views": 1110869,
+      "time": "2026-12-03T15:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35582,
+      "rts": 802,
+      "replies": 1407,
+      "views": 1420822,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128432320034320732",
+      "url": "https://x.com/Albizia_jewelry/status/2128432320034320732",
+      "handle": "Albizia_jewelry",
+      "text": "たくさんいるぞーーー！\n#めちゃくちゃな政治に抗議1203",
+      "likes": 7542,
+      "rts": 2850,
+      "replies": 32,
+      "views": 60718,
+      "time": "2026-12-03T10:13:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128521413363642531",
+      "url": "https://x.com/inugamikorone/status/2128521413363642531",
+      "handle": "inugamikorone",
+      "text": "⏰07:00⏰\n\n明日の朝は… #クリスマスむかえ隊 ！！\nクリスマスが待ち遠しい3人で朝枠です🎄✨\n起きれるのかな('､３3_ヽ)_ｽﾖｪ\n\n▶️ https://www.youtube.com/live/b1d-exVRwNk",
+      "likes": 636,
+      "rts": 191,
+      "replies": 68,
+      "views": 17133,
+      "time": "2026-12-03T16:07:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128521223454019863",
+      "url": "https://x.com/milk_info/status/2128521223454019863",
+      "handle": "milk_info",
+      "text": "M!LK #吉田仁人 の #レコメン！\n今夜も遅くまでお聴きいただきありがとうございます！\n\nゲストにはONE N' ONLY（@onenonly_tokyo\n）からEIKUさん、TETTAさんにお越しいただきました！\n\n#radiko タイムフリーはこちら📻\n⏰22時台\nhttps://radiko.jp/share/?sid=QRR&t=20261203220000\n⏰23時台\nhttps://radiko.jp/share/?sid=QRR&t=20261203230000 \n⏰24時台\nhttps://t.co/iqXERsn5B3\n\n来週のレコメン！も、お楽しみに！\n\n#ワンエン\n#文化放送 #MILK\n@reco_thursday",
+      "likes": 2681,
+      "rts": 451,
+      "replies": 7,
+      "views": 35512,
+      "time": "2026-12-03T16:06:20Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128520888744300986",
+      "url": "https://x.com/watarai_hibari/status/2128520888744300986",
+      "handle": "watarai_hibari",
+      "text": "配信感謝ぁああああ！！！\nヴォルタスプラこれ神です\nまたやるべ",
+      "likes": 1282,
+      "rts": 311,
+      "replies": 83,
+      "views": 19392,
+      "time": "2026-12-03T16:05:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
