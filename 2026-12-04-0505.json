@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T20:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128569406762651874",
+      "url": "https://x.com/reissuerecords/status/2128569406762651874",
+      "handle": "reissuerecords",
+      "text": "━━━━━━━━━━━━\n 米津玄師「IRIS OUT」\n Billboard JAPAN\n 2026 年間チャート 8冠💥\n━━━━━━━━━━━━\n米津玄師コメント\n\n「ライブに作曲に撮影に最近とかく日々が目まぐるしく、しゃかりき体を動かしているうちに気がついたら今年も暮れていてビビります。いまさら自分の功績を振り返り気を良くする趣味も暇もありませんが、こうしてひとつ営みが賞やトロフィーとして形に残ると、なによりわたしに関わってくれた全ての人たちに申し訳が立ちます。今年もありがとうございました。来年も良い曲が作れるよう頑張ります。」\n\nhttps://t.co/Ffim1JHJsg\n\n#米津玄師 #IRISOUT #チェンソーマン",
+      "likes": 1584,
+      "rts": 321,
+      "replies": 62,
+      "views": 18898,
+      "time": "2026-12-03T19:17:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128558577808036007",
+      "url": "https://x.com/natsuiromatsuri/status/2128558577808036007",
+      "handle": "natsuiromatsuri",
+      "text": "ホロライブが好きだ\n\n君は？",
+      "likes": 1832,
+      "rts": 124,
+      "replies": 176,
+      "views": 27444,
+      "time": "2026-12-03T18:34:46Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128551397927141396",
+      "url": "https://x.com/rindochihaya/status/2128551397927141396",
+      "handle": "rindochihaya",
+      "text": "ちょっとまってくれ、これの自動翻訳やばい？？？？？？？？！？！！！？！！！！",
+      "likes": 2858,
+      "rts": 144,
+      "replies": 65,
+      "views": 67765,
+      "time": "2026-12-03T18:06:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128487936220082460",
+      "url": "https://x.com/otani_emiri/status/2128487936220082460",
+      "handle": "otani_emiri",
+      "text": "✍🏻大谷映美里 155cm 骨格ウェーブ\n\n好きなのあった？♡",
+      "likes": 19639,
+      "rts": 1322,
+      "replies": 137,
+      "views": 441957,
+      "time": "2026-12-03T13:54:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128469857226383670",
+      "url": "https://x.com/_tooth_harutugu/status/2128469857226383670",
+      "handle": "_tooth_harutugu",
+      "text": "開幕から盛大にネタバレを喰らわせてくる野田クリスタルさん\n #M1グランプリ",
+      "likes": 4409,
+      "rts": 151,
+      "replies": 16,
+      "views": 526872,
+      "time": "2026-12-03T12:42:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128444653041307995",
+      "url": "https://x.com/akkkkiy/status/2128444653041307995",
+      "handle": "akkkkiy",
+      "text": "らぴらぴとアウトレットに撮影に来てたんだけど、めるめるとしおん(笑)とばったり会ったんだけどだるWWWWWWWWW\n\nせっかくだからラーメンきた",
+      "likes": 13966,
+      "rts": 2486,
+      "replies": 468,
+      "views": 182251,
+      "time": "2026-12-03T11:02:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
