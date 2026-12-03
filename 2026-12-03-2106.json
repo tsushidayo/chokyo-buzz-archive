@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T12:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2128431828881272970",
+      "url": "https://x.com/HiiragiTsurugi/status/2128431828881272970",
+      "handle": "HiiragiTsurugi",
+      "text": "熱で38.7です。\n本当にありがとうございました",
+      "likes": 15958,
+      "rts": 733,
+      "replies": 85,
+      "views": 382336,
+      "time": "2026-12-03T10:11:07Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128445722903433697",
+      "url": "https://x.com/unkochan1234567/status/2128445722903433697",
+      "handle": "unkochan1234567",
+      "text": "インフルエンザだったわ！！\n今日はおやすみ！\nゾフルーザ！",
+      "likes": 15479,
+      "rts": 1243,
+      "replies": 272,
+      "views": 461560,
+      "time": "2026-12-03T11:06:19Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128458114391568632",
+      "url": "https://x.com/Shikinagi_2434/status/2128458114391568632",
+      "handle": "Shikinagi_2434",
+      "text": "ガソリンスタンドの静電気除去パッド、触れば触る程いいと思っているので、いつも実家の猫くらい撫でてる",
+      "likes": 2649,
+      "rts": 407,
+      "replies": 37,
+      "views": 31214,
+      "time": "2026-12-03T11:55:33Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128436082383729034",
+      "url": "https://x.com/boketezizou/status/2128436082383729034",
+      "handle": "boketezizou",
+      "text": "『東京湾に沈めるぞ』の\n別の都道府県版を教えてください。",
+      "likes": 747,
+      "rts": 67,
+      "replies": 428,
+      "views": 97314,
+      "time": "2026-12-03T10:28:01Z",
+      "query": "日常"
+    }
+  ]
+}
