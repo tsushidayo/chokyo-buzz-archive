@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T03:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128318398123909383",
+      "url": "https://x.com/akagi_wen/status/2128318398123909383",
+      "handle": "akagi_wen",
+      "text": "おはよう☀\nギリ午前！",
+      "likes": 1949,
+      "rts": 176,
+      "replies": 118,
+      "views": 24527,
+      "time": "2026-12-03T02:40:23Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128315126302531991",
+      "url": "https://x.com/ookamimio/status/2128315126302531991",
+      "handle": "ookamimio",
+      "text": "間に合いそうでハッピー✌\ufe0f\n\nがんばってきます🥳",
+      "likes": 1653,
+      "rts": 150,
+      "replies": 170,
+      "views": 25779,
+      "time": "2026-12-03T02:27:22Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128317082689536147",
+      "url": "https://x.com/1O46V/status/2128317082689536147",
+      "handle": "1O46V",
+      "text": "おはサンー☀️\n字たくさん褒めてもらえててうれし🥰",
+      "likes": 634,
+      "rts": 59,
+      "replies": 55,
+      "views": 11875,
+      "time": "2026-12-03T02:35:09Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128315864072249682",
+      "url": "https://x.com/achichi_mela/status/2128315864072249682",
+      "handle": "achichi_mela",
+      "text": "人間おはよーなのじゃー！\n\n今日は19時からキョーコのchで同時視聴なのじゃー！\n(19時が正しいのじゃー！)",
+      "likes": 1877,
+      "rts": 276,
+      "replies": 285,
+      "views": 18813,
+      "time": "2026-12-03T02:30:18Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128323353668645336",
+      "url": "https://x.com/lev_movie/status/2128323353668645336",
+      "handle": "lev_movie",
+      "text": "昨日まで、友達だった。\n＜ 生存率𝟑/𝟕𝟖 ＞ の生き残りゲーム\n⠀\n▌主題歌\nKing Gnu「人間未遂」\n￣￣￣￣￣￣￣￣￣￣\n映画『リバイアサン』\n2/11(木・祝)公開🌏🚀",
+      "likes": 1270,
+      "rts": 441,
+      "replies": 4,
+      "views": 13655,
+      "time": "2026-12-03T03:00:04Z",
+      "query": "日常"
+    }
+  ]
+}
