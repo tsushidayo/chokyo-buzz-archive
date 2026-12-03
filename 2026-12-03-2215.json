@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-03T13:15:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128469522743206094",
+      "url": "https://x.com/M1GRANDPRIX/status/2128469522743206094",
+      "handle": "M1GRANDPRIX",
+      "text": "━━━━━━━━━━━━━\n🏆M-1グランプリ2026🏆\nファイナリストはこの９組！\n━━━━━━━━━━━━━\n真空ジェシカ\nヤーレンズ\n豪快キャプテン\nしんみ\nダンビラムーチョ\nミキ\nジョックロック\n空前メテオ\nアインシュタイン\n\n👑決勝戦は12月20日(日)\n📺よる6時30分～生放送！\n#M1 #M1グランプリ",
+      "likes": 56389,
+      "rts": 21791,
+      "replies": 250,
+      "views": 1931467,
+      "time": "2026-12-03T12:40:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128473430559436903",
+      "url": "https://x.com/hiwarayohei/status/2128473430559436903",
+      "handle": "hiwarayohei",
+      "text": "M-1グランプリ2026準決勝敗退！\n\nしかし何度でも不死鳥のように挑戦します！\n僕たちのようなものでも優勝できるというところを皆さんにお見せしたい！✨",
+      "likes": 8928,
+      "rts": 1305,
+      "replies": 68,
+      "views": 70466,
+      "time": "2026-12-03T12:56:25Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128476132647620878",
+      "url": "https://x.com/SixTONES_SME/status/2128476132647620878",
+      "handle": "SixTONES_SME",
+      "text": "／\n新曲「Closer」配信中\n＼\n\nTikTokが投稿されました❤️‍🔥\nぜひご覧ください👀\n\n🎥TikTokはこちら\nhttps://www.tiktok.com/@sixtones_sme/video/7714974988423482630?_r=1&_t=ZS-9Bv4QEu1VQI\n\n🎧「Closer」配信はこちら\nhttps://SixTONES.lnk.to/Closer\n\n🎬「Closer」MVはこちら\nhttps://www.youtube.com/watch?v=NWj18SzBAPI&feature=youtu.be\n\n💿アルバム「I'MMA」詳細・ご予約はこちら\nhttps://www.sixtones.jp/discography/d032/\n\n#SixTONES_Closer\n#SixTONES_IMMA",
+      "likes": 4195,
+      "rts": 560,
+      "replies": 4,
+      "views": 54450,
+      "time": "2026-12-03T13:07:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128474209873735702",
+      "url": "https://x.com/Ness_Sakaki/status/2128474209873735702",
+      "handle": "Ness_Sakaki",
+      "text": "配信ありがとうございました！！\n目隠しスト6神企画だとは思っていたけど想像を絶するベストバウトの連続でした🔥\n指示役の負担すごすぎ",
+      "likes": 1071,
+      "rts": 222,
+      "replies": 48,
+      "views": 17745,
+      "time": "2026-12-03T12:59:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128476450085056586",
+      "url": "https://x.com/rai_173/status/2128476450085056586",
+      "handle": "rai_173",
+      "text": "目隠しスト6ご視聴ありがとうございました！\nめちゃくちゃおもろかった～～～\n\n神企画でした、ありがとうれお",
+      "likes": 1864,
+      "rts": 419,
+      "replies": 97,
+      "views": 21936,
+      "time": "2026-12-03T13:08:25Z",
+      "query": "エンタメ"
+    }
+  ]
+}
