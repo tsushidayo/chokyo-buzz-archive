@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-04T08:06:51.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128761514815623658",
+      "url": "https://x.com/nijisanji_app/status/2128761514815623658",
+      "handle": "nijisanji_app",
+      "text": "【#FAC2RS Welcome Goods 在庫追加開始のお知らせ】\n\nご好評につき完売しております『FAC2RS Welcome Goods』グッズにつきまして、\n＜12/4(金)17:00＞より在庫追加を開始しました。\n\n▼商品ページ\nhttps://shop.nijisanji.jp/TAG_757\n※追加分のお届け時期については販売ページをご確認ください。\n\n#にじストア",
+      "likes": 1044,
+      "rts": 158,
+      "replies": 1,
+      "views": 48736,
+      "time": "2026-12-04T08:01:10Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128761474206298578",
+      "url": "https://x.com/official__INI/status/2128761474206298578",
+      "handle": "official__INI",
+      "text": "[📢]\n\n#INI 8TH SINGLE \"PULSE\"\n\n🛒LAPONE STORE限定\n『PULSE』ミリオン突破記念キャンペーン開催決定🎉\n※キャンペーン開始は12/7(月)となります。\n\n▼詳細\nhttps://ini-official.com/news/detail/4634\n\n#INI_PULSE #INIとパルす",
+      "likes": 865,
+      "rts": 218,
+      "replies": 0,
+      "views": 21901,
+      "time": "2026-12-04T08:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128761422326702197",
+      "url": "https://x.com/TOUKEN_STAFF/status/2128761422326702197",
+      "handle": "TOUKEN_STAFF",
+      "text": "【催物情報】\n開催中の催物「秘宝の里 ～花集めの段～」は12月8日(火)12:59で終了となります。\nまた、万屋で販売中の催物専用便利道具の販売も12月8日(火)12:59で終了となります。\n催物終了後、未使用の専用便利道具は削除されますのでご注意ください。\nなお、催物「秘宝の里 ～花集めの段～」の「特徳報酬」で獲得した「特徳引換シール(秘宝・花)」の引き換え期限は、12月8日(火)12:59までとなります。\n#刀剣乱舞 #とうらぶ",
+      "likes": 152,
+      "rts": 32,
+      "replies": 0,
+      "views": 25305,
+      "time": "2026-12-04T08:00:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128610231479570892",
+      "url": "https://x.com/ChillasArt/status/2128610231479570892",
+      "handle": "ChillasArt",
+      "text": "「閉店事件」も映画になります☕️🎉\n\n2027年 全国公開🙌\n\nThe Closing Shift is getting a movie adaptation too! ☕️",
+      "likes": 23966,
+      "rts": 5643,
+      "replies": 109,
+      "views": 525041,
+      "time": "2026-12-03T22:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35547,
+      "rts": 796,
+      "replies": 1407,
+      "views": 1432725,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "エンタメ"
+    }
+  ]
+}
