@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "トレンド",
+  "genres": [
+    "トレンド"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-04T21:05:48.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128760435180818628",
+      "url": "https://x.com/otomeasakura/status/2128760435180818628",
+      "handle": "otomeasakura",
+      "text": "皆さんの時間を13秒だけください\n後悔はさせません",
+      "likes": 44070,
+      "rts": 3812,
+      "replies": 41,
+      "views": 1006945,
+      "time": "2026-12-04T07:56:52Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2128537913071894843",
+      "url": "https://x.com/takatotakato141/status/2128537913071894843",
+      "handle": "takatotakato141",
+      "text": "#キングギドラ\n#イラスト\n\n冬の静電気\nドアノブのやっていいことの範疇超えてる！！",
+      "likes": 148510,
+      "rts": 29085,
+      "replies": 294,
+      "views": 3816648,
+      "time": "2026-12-03T17:12:39Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2128345783263166560",
+      "url": "https://x.com/noukanoyosasan/status/2128345783263166560",
+      "handle": "noukanoyosasan",
+      "text": "志村けんの「アイーン」を両手でやる「ツヴァーイ」ってのをかんがえたと妻に話したら反応がドライだった。",
+      "likes": 128280,
+      "rts": 23101,
+      "replies": 411,
+      "views": 5575207,
+      "time": "2026-12-03T04:29:12Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2128735762925617422",
+      "url": "https://x.com/mizkanponz/status/2128735762925617422",
+      "handle": "mizkanponz",
+      "text": "乗りなさいシンジ君",
+      "likes": 124111,
+      "rts": 16142,
+      "replies": 235,
+      "views": 1947427,
+      "time": "2026-12-04T06:18:50Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2128458868506366297",
+      "url": "https://x.com/voug43571/status/2128458868506366297",
+      "handle": "voug43571",
+      "text": "優しい人が好きというより、余裕がない時も人を傷つけない人が好きです",
+      "likes": 67901,
+      "rts": 3648,
+      "replies": 61,
+      "views": 1460007,
+      "time": "2026-12-03T11:58:33Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2128836734691704896",
+      "url": "https://x.com/Hangbei_ILM/status/2128836734691704896",
+      "handle": "Hangbei_ILM",
+      "text": "「おらんかったくない？」←否定の助動語の活用語尾が極限まで進化した最先端の西日本方言の表現",
+      "likes": 27863,
+      "rts": 2382,
+      "replies": 31,
+      "views": 1166758,
+      "time": "2026-12-04T13:00:04Z",
+      "query": "トレンド"
+    }
+  ]
+}
