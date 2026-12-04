@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-04T00:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128600629065171329",
+      "url": "https://x.com/nino_honmono/status/2128600629065171329",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 33736,
+      "rts": 1439,
+      "replies": 2781,
+      "views": 322726,
+      "time": "2026-12-03T21:21:52Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128625331351294246",
+      "url": "https://x.com/EBiDAN_official/status/2128625331351294246",
+      "handle": "EBiDAN_official",
+      "text": "／\nBillboard JAPAN\nTop Singles Sales 2026 1位🥇\n＼\n\nEBiDAN（恵比寿学園男子部）『Yes! 東京』が\n2026年 年間シングル・セールス・チャート1位となりました👑\n\nみなさんのおかげで素晴らしい賞をいただきました❗\ufe0f\nありがとうございます🙇\n\n@Billboard_JAPAN\n#EBiDAN",
+      "likes": 11646,
+      "rts": 1297,
+      "replies": 7,
+      "views": 81961,
+      "time": "2026-12-03T23:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128616264709099843",
+      "url": "https://x.com/TBS_VIVANT/status/2128616264709099843",
+      "handle": "TBS_VIVANT",
+      "text": "#VIVANTep25 公開日電波ジャック⚡\ufe0f\n\n『THE TIME, 』に\n堺さん阿部さんが参戦です🎭👮\n\n#thetime_tbs \n#VIVANT",
+      "likes": 8162,
+      "rts": 677,
+      "replies": 14,
+      "views": 119778,
+      "time": "2026-12-03T22:23:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128606210668872054",
+      "url": "https://x.com/Vamp_Kuzu/status/2128606210668872054",
+      "handle": "Vamp_Kuzu",
+      "text": "カジュアルな朝だね",
+      "likes": 13728,
+      "rts": 854,
+      "replies": 337,
+      "views": 208292,
+      "time": "2026-12-03T21:44:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35572,
+      "rts": 798,
+      "replies": 1407,
+      "views": 1426811,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "エンタメ"
+    }
+  ]
+}
