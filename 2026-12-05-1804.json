@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "猫",
+  "genres": [
+    "猫"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-05T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2128019025557139673",
+      "url": "https://x.com/nekoneko_karin/status/2128019025557139673",
+      "handle": "nekoneko_karin",
+      "text": "抱っこ待ち猫",
+      "likes": 55659,
+      "rts": 5397,
+      "replies": 192,
+      "views": 736154,
+      "time": "2026-12-02T06:50:47Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127173345385074747",
+      "url": "https://x.com/MIUandRIN521117/status/2127173345385074747",
+      "handle": "MIUandRIN521117",
+      "text": "ぷるるん過ぎる猫のおしり。",
+      "likes": 103102,
+      "rts": 11705,
+      "replies": 179,
+      "views": 1691878,
+      "time": "2026-11-29T22:50:21Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127893060839510140",
+      "url": "https://x.com/talesnono/status/2127893060839510140",
+      "handle": "talesnono",
+      "text": "12月になったので雪にはしゃぐ猫をお届けします",
+      "likes": 46389,
+      "rts": 5079,
+      "replies": 46,
+      "views": 635877,
+      "time": "2026-12-01T22:30:14Z",
+      "query": "猫"
+    },
+    {
+      "id": "2129002283996508176",
+      "url": "https://x.com/cutest_animal1/status/2129002283996508176",
+      "handle": "cutest_animal1",
+      "text": "掛け布団に包まるのが大好きな猫",
+      "likes": 3622,
+      "rts": 467,
+      "replies": 26,
+      "views": 200737,
+      "time": "2026-12-04T23:57:54Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127537407234892082",
+      "url": "https://x.com/maripuri1212/status/2127537407234892082",
+      "handle": "maripuri1212",
+      "text": "猫にツンツンされたい人向け🐾",
+      "likes": 66459,
+      "rts": 7450,
+      "replies": 108,
+      "views": 1148201,
+      "time": "2026-11-30T22:57:00Z",
+      "query": "猫"
+    }
+  ]
+}
