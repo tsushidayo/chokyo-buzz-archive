@@ -1,1 +1,88 @@
-PLACEHOLDER_TO_REPLACE
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-05T22:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129335014751912302",
+      "url": "https://x.com/musical_touken/status/2129335014751912302",
+      "handle": "musical_touken",
+      "text": "🏮真剣乱舞祭2026 🏮\n\n香川公演二日目にして最終日！\n12月6日（日）の公演は\n＜13時開演＞と＜18時開演＞です。\n\n物販は＜9:00～終演後＞まで行います。   \n【ランダム商品】9:00～※電子整理券はございません  【ランダム商品以外】  \n・電子整理券をお持ちのお客様　9:00～15:00  \n・フリー販売　14:30～列形成を予定しております。\n \nお足元に気を付けてお越しください！",
+      "likes": 115,
+      "rts": 39,
+      "replies": 0,
+      "views": 11314,
+      "time": "2026-12-05T22:00:03Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129335012164096223",
+      "url": "https://x.com/milk_info/status/2129335012164096223",
+      "handle": "milk_info",
+      "text": "／\nこのあと放送📣\n＼\n本日12月6日(日)7:30～放送\nテレ東系「ポケモンとどこいく！？」\n新コーナー「ライジングソノシュンの激アツアニポケっす！」に\nM!LKより #曽野舜太 が出演します！\n\nぜひ、お楽しみに！\n#ポケモンとどこいく！？\n#ポケどこ\n@TVTOKYO_PR\n#MILK",
+      "likes": 567,
+      "rts": 76,
+      "replies": 4,
+      "views": 19306,
+      "time": "2026-12-05T22:00:02Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129334150226460933",
+      "url": "https://x.com/nino_honmono/status/2129334150226460933",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 4681,
+      "rts": 303,
+      "replies": 695,
+      "views": 44914,
+      "time": "2026-12-05T21:56:37Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129332571859497280",
+      "url": "https://x.com/Hibachi_Mana/status/2129332571859497280",
+      "handle": "Hibachi_Mana",
+      "text": "おはよう☀ω☀\n割とこのあとすぐ朝活開始やで〜！\n腰ぶっ壊し人間につき\n短縮版！1〜2時間くらいの間で無理せずやる！",
+      "likes": 770,
+      "rts": 112,
+      "replies": 62,
+      "views": 11669,
+      "time": "2026-12-05T21:50:20Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129326597216014803",
+      "url": "https://x.com/inugamikorone/status/2129326597216014803",
+      "handle": "inugamikorone",
+      "text": "やばいこんな時間！？さすがに寝る！！あわわわわ🫧",
+      "likes": 1302,
+      "rts": 89,
+      "replies": 120,
+      "views": 27101,
+      "time": "2026-12-05T21:26:36Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129318314413601082",
+      "url": "https://x.com/SAKANAICHIRO/status/2129318314413601082",
+      "handle": "SAKANAICHIRO",
+      "text": "インターネットがなかった時代の恋がしたい。おやすみなさい。",
+      "likes": 6143,
+      "rts": 411,
+      "replies": 193,
+      "views": 92639,
+      "time": "2026-12-05T20:53:41Z",
+      "query": "生活"
+    }
+  ]
+}
