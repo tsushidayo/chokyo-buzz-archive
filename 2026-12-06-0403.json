@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-05T19:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 64862,
+      "rts": 30020,
+      "replies": 378,
+      "views": 3636107,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129148906479264106",
+      "url": "https://x.com/Missheritage_fs/status/2129148906479264106",
+      "handle": "Missheritage_fs",
+      "text": "まなちゃんまたバズってるけどやっぱ何回見ても可愛いなｗｗｗ",
+      "likes": 16416,
+      "rts": 537,
+      "replies": 152,
+      "views": 1662288,
+      "time": "2026-12-05T09:40:31Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129280945929040113",
+      "url": "https://x.com/rindochihaya/status/2129280945929040113",
+      "handle": "rindochihaya",
+      "text": "いままで一回もちはちゃんと当たることなかったら急に2人も当たってちはちゃんに囲まれるござる先輩の図ができてワロタ",
+      "likes": 537,
+      "rts": 57,
+      "replies": 28,
+      "views": 13661,
+      "time": "2026-12-05T18:25:12Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129279674337645027",
+      "url": "https://x.com/Mikogami_Kotone/status/2129279674337645027",
+      "handle": "Mikogami_Kotone",
+      "text": "私も新時代体験したかった",
+      "likes": 690,
+      "rts": 51,
+      "replies": 29,
+      "views": 12687,
+      "time": "2026-12-05T18:20:09Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129285295015444609",
+      "url": "https://x.com/kikiraravivi/status/2129285295015444609",
+      "handle": "kikiraravivi",
+      "text": "ヴィヴィのデビュー前からの夢…いつかみんなのお部屋が見たーい！！🏠💖\n\nこちら大大大募集ちゅー💋\n本日までだよー‼️\n\n#vividルーム でポストしてね📮",
+      "likes": 450,
+      "rts": 90,
+      "replies": 24,
+      "views": 10744,
+      "time": "2026-12-05T18:42:29Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129284102943817845",
+      "url": "https://x.com/FortniteJPNews/status/2129284102943817845",
+      "handle": "FortniteJPNews",
+      "text": "パイレーツトークンは手に入りませんでした",
+      "likes": 493,
+      "rts": 38,
+      "replies": 30,
+      "views": 16911,
+      "time": "2026-12-05T18:37:44Z",
+      "query": "VTuber"
+    }
+  ]
+}
