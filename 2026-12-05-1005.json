@@ -1,1 +1,124 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "スポーツ",
+  "genres": [
+    "スポーツ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-05T01:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 9,
+  "posts": [
+    {
+      "id": "2128891071371317684",
+      "url": "https://x.com/DAZN_JPN/status/2128891071371317684",
+      "handle": "DAZN_JPN",
+      "text": "思わず唆る圧巻のゴラッソ🚀🚀\n\n齋藤翔の個人技から最後は木村風斗！\nスーパーな一撃で追加点をもたらす🔥\n\n🏆FIFA U-17ワールドカップ\n🆚日本×コロンビア\n🆓無料ライブ配信(要無料会員登録)\n#daihyo #サッカー日本代表 #U17日本代表",
+      "likes": 7869,
+      "rts": 802,
+      "replies": 38,
+      "views": 1331556,
+      "time": "2026-12-04T16:35:58Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128912290837827842",
+      "url": "https://x.com/DAZN_JPN/status/2128912290837827842",
+      "handle": "DAZN_JPN",
+      "text": "南米王者に見事リベンジ達成🙌\n\nコロンビアの猛攻を全員で跳ね返した\n🇯🇵日本が2大会連続のベスト8進出🎊\n\n🏆FIFA U-17ワールドカップ\n🆚日本×コロンビア\n🆓無料ライブ配信(要無料会員登録)\n#daihyo #サッカー日本代表 #U17日本代表",
+      "likes": 3793,
+      "rts": 535,
+      "replies": 9,
+      "views": 329490,
+      "time": "2026-12-04T18:00:18Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128910566148485241",
+      "url": "https://x.com/jfa_samuraiblue/status/2128910566148485241",
+      "handle": "jfa_samuraiblue",
+      "text": "🔧試合終了🔧\n\n🏆FIFA U-17ワールドカップカタール2026\n⚔️ラウンド16\n🇯🇵U-17日本代表 2-1 U-17コロンビア代表🇨🇴\n\n📱DAZNで全試合無料ライブ配信(https://www.dazn.com/ja-JP/home/s0nnvpunlv730otyiup3oyjaj0\n\n@FIFAWorldCup\n#U17WC #U17日本代表",
+      "likes": 11203,
+      "rts": 2067,
+      "replies": 152,
+      "views": 427333,
+      "time": "2026-12-04T17:53:26Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128888817864343983",
+      "url": "https://x.com/jfa_samuraiblue/status/2128888817864343983",
+      "handle": "jfa_samuraiblue",
+      "text": "🔧𝐆𝐎𝐀𝐋🔧\n\n前半25分\n15 木村風斗\n\n🏆FIFA U-17ワールドカップカタール2026\n⚔️ラウンド16\n🇯🇵U-17日本代表 2-0 U-17コロンビア代表🇨🇴\n\n📱DAZNで全試合無料ライブ配信\n\n#U17WC #U17日本代表",
+      "likes": 1673,
+      "rts": 221,
+      "replies": 29,
+      "views": 132013,
+      "time": "2026-12-04T16:27:01Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128886930331074626",
+      "url": "https://x.com/DAZN_JPN/status/2128886930331074626",
+      "handle": "DAZN_JPN",
+      "text": "日本の10番が試合を動かす🔥\n\n中島璃久のラストパスから北原慎の一撃💥\n立ち上がりに🇯🇵日本が大きな先制点⚽\n\n🏆FIFA U-17ワールドカップ\n🆚日本×コロンビア\n🆓無料ライブ配信(要無料会員登録)\n#daihyo #サッカー日本代表 #U17日本代表",
+      "likes": 3886,
+      "rts": 445,
+      "replies": 10,
+      "views": 623033,
+      "time": "2026-12-04T16:19:31Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128892415742537854",
+      "url": "https://x.com/jfa_samuraiblue/status/2128892415742537854",
+      "handle": "jfa_samuraiblue",
+      "text": "木村風斗のコントロールシュートで追加点をゲット！🎯✨\n\n🏆FIFA U-17ワールドカップカタール2026\n⚔️ラウンド16\n🇯🇵U-17日本代表 vs U-17コロンビア代表🇨🇴\n\n📱DAZNで全試合無料ライブ配信\n\n#サッカー日本代表",
+      "likes": 3125,
+      "rts": 377,
+      "replies": 20,
+      "views": 416474,
+      "time": "2026-12-04T16:41:19Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128903475346231356",
+      "url": "https://x.com/DAZN_JPN/status/2128903475346231356",
+      "handle": "DAZN_JPN",
+      "text": "フル代表でも導入されるか！？📺\n\n🇯🇵日本に与えられたPKが「FVS」で取り消しに\n劣勢のコロンビアはまさに命拾い…\n\n※FVS＝監督によるビデオ検証リクエスト制度\n\n🏆FIFA U-17ワールドカップ\n🆚日本×コロンビア\n🆓無料ライブ配信(要無料会員登録)\n#daihyo #サッカー日本代表 #U17日本代表",
+      "likes": 570,
+      "rts": 73,
+      "replies": 10,
+      "views": 310034,
+      "time": "2026-12-04T17:25:16Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128438241179455522",
+      "url": "https://x.com/nanjstu/status/2128438241179455522",
+      "handle": "nanjstu",
+      "text": "アメリカ人「MLBに来た日本人選手のTier表がこれ」 http://blog.livedoor.jp/nanjstu/archives/63643706.html",
+      "likes": 6937,
+      "rts": 423,
+      "replies": 526,
+      "views": 3521578,
+      "time": "2026-12-03T10:36:35Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2128751154167460199",
+      "url": "https://x.com/Aaov8h/status/2128751154167460199",
+      "handle": "Aaov8h",
+      "text": "この曲知らないプロ野球ファン0人説",
+      "likes": 13522,
+      "rts": 1239,
+      "replies": 124,
+      "views": 1608800,
+      "time": "2026-12-04T07:20:00Z",
+      "query": "スポーツ"
+    }
+  ]
+}
