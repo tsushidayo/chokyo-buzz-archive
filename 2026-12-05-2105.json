@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-05T12:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129124911600079030",
+      "url": "https://x.com/uma_musu/status/2129124911600079030",
+      "handle": "uma_musu",
+      "text": "12月5日、本作品でモチーフとさせて頂いておりますウインバリアシオン号の訃報が届きました。\n関係者様にはお悼やみ申し上げると共に、偉大な名馬のご冥福を心よりお祈り申し上げます。",
+      "likes": 44842,
+      "rts": 13863,
+      "replies": 172,
+      "views": 989775,
+      "time": "2026-12-05T08:05:10Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128825394874773532",
+      "url": "https://x.com/mahoyo_movie/status/2128825394874773532",
+      "handle": "mahoyo_movie",
+      "text": "───────────\n　   #魔法使いの夜\n　   公開中PV 解禁\n───────────\n\n「星が瞬くこんな夜に -movie ver.-」\nsupercell meets 深澤秀行\n\n原作：奈須きのこ・TYPE-MOON \nアニメーション制作：ufotable\n\n#TYPEMOON #ufotable",
+      "likes": 24545,
+      "rts": 7535,
+      "replies": 65,
+      "views": 1919094,
+      "time": "2026-12-04T12:15:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129180343546859774",
+      "url": "https://x.com/aipri_animepr/status/2129180343546859774",
+      "handle": "aipri_animepr",
+      "text": "💗#おねがいアイプリ 🩵\n\n📢特報❗\n\n💗🩵💚💛❤️💜💗🩵💚💛❤️💜\n　　　　　テレビアニメ\n　　　　　『おねがいアイプリ』\n　　　　　２期制作決定❗\n💗🩵💚💛❤️💜💗🩵💚💛❤️💜\n\nCrossing Live2026の会場で公開された\n特報映像をお届けします✨\n\n続報は2027年2月下旬発表予定📝\n\nいのりやあおいたちの\n今後の活躍もお楽しみに💕\n\n#アイプリ #プリティーシリーズ",
+      "likes": 2456,
+      "rts": 1677,
+      "replies": 8,
+      "views": 47827,
+      "time": "2026-12-05T11:45:26Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129184123109708144",
+      "url": "https://x.com/hololivetv/status/2129184123109708144",
+      "handle": "hololivetv",
+      "text": "オリジナルの祭りを作るべく #夏色まつり たちが立ち上がる！\n#さくらみこ #赤井はあと #ロボ子さん も参戦しますが……？\n\n#ホロライブ 所属VTuberの3Dアニメ「ホロのぐらふぃてぃ」は12/6(日)の18時公開！ #ホロぐら\n\n🔻前回は #宝鐘マリン が #しぐれうい さんを手伝う回🔻\nhttps://www.youtube.com/watch?v=mJs4Az0-GZc&feature=youtu.be",
+      "likes": 551,
+      "rts": 189,
+      "replies": 8,
+      "views": 26873,
+      "time": "2026-12-05T12:00:27Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129172168894496985",
+      "url": "https://x.com/shimono_kousiki/status/2129172168894496985",
+      "handle": "shimono_kousiki",
+      "text": "森永悠希くんの舞台「ソックとバスキン Episode1『お気に召すまま笑わせて』」を観てきました〜っ‼️めちゃくちゃコメディなのに、なんか泣ける瞬間もあって、面白かった〜っ😁\n今度、感想飲みしなきゃっ😆",
+      "likes": 1300,
+      "rts": 182,
+      "replies": 44,
+      "views": 26612,
+      "time": "2026-12-05T11:12:57Z",
+      "query": "エンタメ"
+    }
+  ]
+}
