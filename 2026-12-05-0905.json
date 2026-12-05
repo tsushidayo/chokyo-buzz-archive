@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-05T00:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2128735762925617422",
+      "url": "https://x.com/mizkanponz/status/2128735762925617422",
+      "handle": "mizkanponz",
+      "text": "乗りなさいシンジ君",
+      "likes": 139738,
+      "rts": 17887,
+      "replies": 270,
+      "views": 2339016,
+      "time": "2026-12-04T06:18:50Z",
+      "query": "日常"
+    },
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35526,
+      "rts": 795,
+      "replies": 1407,
+      "views": 1441751,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128972211134615563",
+      "url": "https://x.com/ok_nobuhiko/status/2128972211134615563",
+      "handle": "ok_nobuhiko",
+      "text": "おはよーー！\n\n今日はみんな何してるのー！？🥳",
+      "likes": 1894,
+      "rts": 117,
+      "replies": 170,
+      "views": 28191,
+      "time": "2026-12-04T21:58:24Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128973338727055792",
+      "url": "https://x.com/_hwesupportteam/status/2128973338727055792",
+      "handle": "_hwesupportteam",
+      "text": "推しメン泣いてるだろこれw",
+      "likes": 823,
+      "rts": 110,
+      "replies": 6,
+      "views": 20213,
+      "time": "2026-12-04T22:02:53Z",
+      "query": "日常"
+    }
+  ]
+}
