@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T23:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129691004743938556",
+      "url": "https://x.com/nino_honmono/status/2129691004743938556",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 26325,
+      "rts": 1125,
+      "replies": 2301,
+      "views": 227522,
+      "time": "2026-12-06T21:34:37Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 87840,
+      "rts": 17197,
+      "replies": 162,
+      "views": 2931374,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71166,
+      "rts": 32216,
+      "replies": 410,
+      "views": 4162229,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129460804500267212",
+      "url": "https://x.com/Opabinia0832/status/2129460804500267212",
+      "handle": "Opabinia0832",
+      "text": "サムネに惹かれて動画見たけど超高速で滑るカオナシで駄目だった",
+      "likes": 314306,
+      "rts": 51739,
+      "replies": 242,
+      "views": 10856502,
+      "time": "2026-12-06T06:19:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129514721363816662",
+      "url": "https://x.com/morita75Snow/status/2129514721363816662",
+      "handle": "morita75Snow",
+      "text": "ニュースで爆速でゲレンデを駆け抜けてったカオナシいた",
+      "likes": 67328,
+      "rts": 5917,
+      "replies": 21,
+      "views": 635092,
+      "time": "2026-12-06T09:54:08Z",
+      "query": "エンタメ"
+    }
+  ]
+}
