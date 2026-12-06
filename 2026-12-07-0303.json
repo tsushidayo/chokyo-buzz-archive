@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T18:04:37.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129556019357598178",
+      "url": "https://x.com/negi__0takuuuu/status/2129556019357598178",
+      "handle": "negi__0takuuuu",
+      "text": "やばいスノープリンス合唱団 成人ver.地上波デビュー(滝涙)  #GOスト",
+      "likes": 12387,
+      "rts": 807,
+      "replies": 2,
+      "views": 409829,
+      "time": "2026-12-06T12:38:14Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129554747246125322",
+      "url": "https://x.com/sorehatigauy/status/2129554747246125322",
+      "handle": "sorehatigauy",
+      "text": "チョッキー\n「ビックニュースをお聞きしました。新ちゃんがノコルの事務所に入った」wwwwwwww\n\nチョッキーと新ちゃんすごい身長差！！！\n\n#ニノなのに #VIVANT",
+      "likes": 16192,
+      "rts": 632,
+      "replies": 15,
+      "views": 966802,
+      "time": "2026-12-06T12:33:11Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129460804500267212",
+      "url": "https://x.com/Opabinia0832/status/2129460804500267212",
+      "handle": "Opabinia0832",
+      "text": "サムネに惹かれて動画見たけど超高速で滑るカオナシで駄目だった",
+      "likes": 293111,
+      "rts": 48556,
+      "replies": 219,
+      "views": 9532406,
+      "time": "2026-12-06T06:19:53Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129634620501295446",
+      "url": "https://x.com/H_KAGAMI2434/status/2129634620501295446",
+      "handle": "H_KAGAMI2434",
+      "text": "配信ありがとうございました！\n久しぶりのデジモンゲーム！！染み渡りますね……😊",
+      "likes": 618,
+      "rts": 137,
+      "replies": 33,
+      "views": 17612,
+      "time": "2026-12-06T17:50:34Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129636619422699954",
+      "url": "https://x.com/hinano_tachiba7/status/2129636619422699954",
+      "handle": "hinano_tachiba7",
+      "text": "今日も鍛えたネ",
+      "likes": 233,
+      "rts": 14,
+      "replies": 20,
+      "views": 10395,
+      "time": "2026-12-06T17:58:31Z",
+      "query": "生活"
+    }
+  ]
+}
