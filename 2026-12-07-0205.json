@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "総合",
+  "genres": [
+    "総合"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T17:06:53.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129621288406962510",
+      "url": "https://x.com/Ex_Albio/status/2129621288406962510",
+      "handle": "Ex_Albio",
+      "text": "ね！！",
+      "likes": 531,
+      "rts": 49,
+      "replies": 53,
+      "views": 13517,
+      "time": "2026-12-06T16:57:36Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129620729041920083",
+      "url": "https://x.com/Kagetsu_2434/status/2129620729041920083",
+      "handle": "Kagetsu_2434",
+      "text": "【歌ってみた】ココロオドル/nobudyknows+【#shorts 】 https://www.youtube.com/shorts/hbD7jMdDccw?si=ZgVXt24r1L9UKhpL @YouTubeより",
+      "likes": 1017,
+      "rts": 282,
+      "replies": 15,
+      "views": 20204,
+      "time": "2026-12-06T16:55:22Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129619375829467212",
+      "url": "https://x.com/nogizaka46/status/2129619375829467212",
+      "handle": "nogizaka46",
+      "text": "公式YouTubeチャンネル「乃木坂配信中」にて、先ほど放送された #乃木坂工事中「アクスタにしたい瞬間グランプリ」を公開いたしました🚧\n\nぜひご覧ください📺\n\nhttps://www.youtube.com/watch?v=ZpvtHpbLJkQ&feature=youtu.be\n\n#乃木坂46",
+      "likes": 968,
+      "rts": 253,
+      "replies": 13,
+      "views": 26527,
+      "time": "2026-12-06T16:50:00Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129616158005563400",
+      "url": "https://x.com/houshoumarine/status/2129616158005563400",
+      "handle": "houshoumarine",
+      "text": "今日はメン限でブラックフライデーのおすすめ商品を紹介しまくったけど、冷静にみんなにおすすめしたいからブラックフライデーおすすめ箇所のみ切り抜き許可を出してます！！",
+      "likes": 1482,
+      "rts": 327,
+      "replies": 168,
+      "views": 34837,
+      "time": "2026-12-06T16:37:13Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129602385781952748",
+      "url": "https://x.com/azuki_yagi0322/status/2129602385781952748",
+      "handle": "azuki_yagi0322",
+      "text": "前の3日間1000円生活のときの\n残り2円がまさか花岡さんの役に立つとは‼️😳\n#ニノなのに",
+      "likes": 641,
+      "rts": 63,
+      "replies": 15,
+      "views": 16685,
+      "time": "2026-12-06T15:42:29Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129586355391148219",
+      "url": "https://x.com/okslih/status/2129586355391148219",
+      "handle": "okslih",
+      "text": "M!LKはビジネスじゃなくてガチの仲良しってほんとに伝わる、親しき仲にも礼儀ありを大事にしてんだろうなとは思ってた。メンバーを尊敬してたりするよねそういうとこが好き。こないだの曽野王で吉田さんにお弁当片付けさせてた動画をふざけて佐野さんが舜太に送ってきて、反省してたやつとか",
+      "likes": 407,
+      "rts": 5,
+      "replies": 1,
+      "views": 11401,
+      "time": "2026-12-06T14:38:47Z",
+      "query": "総合"
+    }
+  ]
+}
