@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "総合",
+  "genres": [
+    "総合"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T06:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129415634333417482",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2129415634333417482",
+      "handle": "MotokiOhmoriMGA",
+      "text": "世の中素敵な曲が多すぎて最高だな",
+      "likes": 46914,
+      "rts": 5574,
+      "replies": 2068,
+      "views": 575115,
+      "time": "2026-12-06T03:20:24Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129350196568227874",
+      "url": "https://x.com/D0lmel/status/2129350196568227874",
+      "handle": "D0lmel",
+      "text": "おはようございます🦉！",
+      "likes": 30176,
+      "rts": 3583,
+      "replies": 16,
+      "views": 516779,
+      "time": "2026-12-05T23:00:22Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129431223265263838",
+      "url": "https://x.com/vuwoza/status/2129431223265263838",
+      "handle": "vuwoza",
+      "text": "大阪の人たちが7:01頃に爆発音がしたって言ってて、当時のライブカメラ見てみた。\n雷やけどあまりにも爆発音すぎる。",
+      "likes": 10343,
+      "rts": 1602,
+      "replies": 45,
+      "views": 586777,
+      "time": "2026-12-06T04:22:21Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129425479472144501",
+      "url": "https://x.com/akaoni2gou/status/2129425479472144501",
+      "handle": "akaoni2gou",
+      "text": "ドラキナ・サンブリンガー！！！",
+      "likes": 7171,
+      "rts": 701,
+      "replies": 12,
+      "views": 40913,
+      "time": "2026-12-06T03:59:31Z",
+      "query": "総合"
+    },
+    {
+      "id": "2129455827333300505",
+      "url": "https://x.com/nijisanji_app/status/2129455827333300505",
+      "handle": "nijisanji_app",
+      "text": "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n　　　   にじさんじ Girls Idol Festival\n　　〜虹をつないで、未来を見つけて〜\n　　  ライブビューイングチケット情報！\n　　┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧\n\nにじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜\nプレオーダー受付は本日12月6日(日)23:59まで！\n\n🌈プレオーダーお申し込み\nhttps://t.co/3BfNuX209v\n\nライブビューイング来場者限定特典も配布予定！\nぜひお申し込みください！\n\n※お一人様1公演につき2枚までのお申し込みとなります\n※イベント現地チケットをご購入済みの方は抽選対象外とさせていただきます。あらかじめご了承ください\n※プレオーダーにて上限枚数に達した劇場については一般販売を実施いたしません\n※ライブビューイングは「NIJISANJI 7 Colors Card Game PRカード」配布の対象外となります\n\n🌈特設サイト\nhttps://t.co/LYW5DMNhYW\n\n#にじきみ",
+      "likes": 836,
+      "rts": 100,
+      "replies": 0,
+      "views": 53746,
+      "time": "2026-12-06T06:00:13Z",
+      "query": "総合"
+    }
+  ]
+}
