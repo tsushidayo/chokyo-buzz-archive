@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T02:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129393683858657543",
+      "url": "https://x.com/Kanae_2434/status/2129393683858657543",
+      "handle": "Kanae_2434",
+      "text": "おはよう〜！\n今日も朝から！がんばろ〜〜！",
+      "likes": 2463,
+      "rts": 312,
+      "replies": 265,
+      "views": 33088,
+      "time": "2026-12-06T01:53:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127057632938893546",
+      "url": "https://x.com/manetellez12/status/2127057632938893546",
+      "handle": "manetellez12",
+      "text": "良すぎて何十回もリピートしてる神作ｗ",
+      "likes": 35511,
+      "rts": 788,
+      "replies": 1409,
+      "views": 1454972,
+      "time": "2026-11-29T15:10:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129390617826644311",
+      "url": "https://x.com/Taiga_Kaminaga/status/2129390617826644311",
+      "handle": "Taiga_Kaminaga",
+      "text": "配信来てくれてありがとなー！！！\n\nということで！\n明日の20:00〜(20:05開始くらい)、\n🎄クリスマスパーティー with龍🎅\nの配信するなー！！！\n作ったの🎂振る舞ったり、プレゼント交換したり…クリパ楽しみ楽しみ楽しみ！！！\n#神はいしん",
+      "likes": 1540,
+      "rts": 291,
+      "replies": 81,
+      "views": 15120,
+      "time": "2026-12-06T01:41:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129390491007668315",
+      "url": "https://x.com/truckmeimei/status/2129390491007668315",
+      "handle": "truckmeimei",
+      "text": "朝6:30まで札幌 すすきの\n「治安維持活動」に務めてきた26歳🚨\n\nパトラッシュ、僕はもう疲れたよ…",
+      "likes": 1257,
+      "rts": 56,
+      "replies": 82,
+      "views": 10300,
+      "time": "2026-12-06T01:40:29Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129387957526335854",
+      "url": "https://x.com/NiziU__official/status/2129387957526335854",
+      "handle": "NiziU__official",
+      "text": "NiziUがJYP FLAGSHIP TOKYOに訪問🦍❄️\n\nPOPUP AREAでは本日12/6(日)まで「NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”」オフィシャルグッズを販売中！\n\nぜひ楽しんで色々な体験をしてみてください🛍️\n\n▼詳細はコチラ\nhttps://jyp-flagship.com/\n\n#NiziU #니쥬 #Who_U_NiziU_Fes\n#JYP_FLAGSHIP #JYP_FLAGSHIP_TOKYO",
+      "likes": 1190,
+      "rts": 192,
+      "replies": 0,
+      "views": 16478,
+      "time": "2026-12-06T01:30:25Z",
+      "query": "エンタメ"
+    }
+  ]
+}
