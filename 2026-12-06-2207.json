@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T13:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129561924505645281",
+      "url": "https://x.com/rei_Toya_rei/status/2129561924505645281",
+      "handle": "rei_Toya_rei",
+      "text": "#にじさんじ学院24時 ！！！\nスポーツマンシップのある奴から敗退していく箱×体育祭！！！\n\n今年の年末もよろしくお願いします",
+      "likes": 3935,
+      "rts": 1172,
+      "replies": 96,
+      "views": 46702,
+      "time": "2026-12-06T13:01:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129562054738731396",
+      "url": "https://x.com/ui_shig/status/2129562054738731396",
+      "handle": "ui_shig",
+      "text": "配信はじめ！\nいや、別にわたしが操作をミスらなければみなさんの残機減りませんからね………",
+      "likes": 764,
+      "rts": 154,
+      "replies": 21,
+      "views": 19977,
+      "time": "2026-12-06T13:02:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129561344890622317",
+      "url": "https://x.com/sen_sen_sen_sen/status/2129561344890622317",
+      "handle": "sen_sen_sen_sen",
+      "text": "めいフェス！浦島坂田船で参加してきました！他のゲストの方々とも久々に交流できて嬉しかった！\n\n一緒に盛り上がってくれた、お客さん、そして何よりcrewありがとうね！",
+      "likes": 3496,
+      "rts": 1144,
+      "replies": 346,
+      "views": 30050,
+      "time": "2026-12-06T12:59:24Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129561974157742585",
+      "url": "https://x.com/jpapachannel/status/2129561974157742585",
+      "handle": "jpapachannel",
+      "text": "雑談しながらエンドラすっぞ\n#からぴち\nhttps://twitcasting.tv/jpapachannel/?m843781173&src=movie",
+      "likes": 883,
+      "rts": 109,
+      "replies": 56,
+      "views": 11348,
+      "time": "2026-12-06T13:01:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129560303650410520",
+      "url": "https://x.com/mazzel_official/status/2129560303650410520",
+      "handle": "mazzel_official",
+      "text": "東海テレビ・フジテレビ系全国ネット「再生のウズメ」\n@tokaitv_dodra\n\nMAZZEL(マーゼル)の #EIKI が\n最終回にカメオ出演させていただきました✨\nありがとうございました！\n\n▼TVer\nhttps://tver.jp/episodes/epurdgowxt\n\n▼Find more about MAZZEL\nhttps://MAZZEL.lnk.to/artist\n\n#再生のウズメ\n#MAZZEL",
+      "likes": 2569,
+      "rts": 352,
+      "replies": 2,
+      "views": 27624,
+      "time": "2026-12-06T12:55:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129528625603228001",
+      "url": "https://x.com/hojumeryu/status/2129528625603228001",
+      "handle": "hojumeryu",
+      "text": "髙地の年齢非公開って同級生にも影響出てくるのかwwwwww\n\n#鉄腕DASH",
+      "likes": 46401,
+      "rts": 1559,
+      "replies": 19,
+      "views": 2682602,
+      "time": "2026-12-06T10:49:23Z",
+      "query": "エンタメ"
+    }
+  ]
+}
