@@ -1,0 +1,112 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T21:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 8,
+  "posts": [
+    {
+      "id": "2129556019357598178",
+      "url": "https://x.com/negi__0takuuuu/status/2129556019357598178",
+      "handle": "negi__0takuuuu",
+      "text": "やばいスノープリンス合唱団 成人ver.地上波デビュー(滝涙)  #GOスト",
+      "likes": 13135,
+      "rts": 860,
+      "replies": 2,
+      "views": 434233,
+      "time": "2026-12-06T12:38:14Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128537913071894843",
+      "url": "https://x.com/takatotakato141/status/2128537913071894843",
+      "handle": "takatotakato141",
+      "text": "#キングギドラ\n#イラスト\n\n冬の静電気\nドアノブのやっていいことの範疇超えてる！！",
+      "likes": 175852,
+      "rts": 33676,
+      "replies": 336,
+      "views": 4664433,
+      "time": "2026-12-03T17:12:39Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129460804500267212",
+      "url": "https://x.com/Opabinia0832/status/2129460804500267212",
+      "handle": "Opabinia0832",
+      "text": "サムネに惹かれて動画見たけど超高速で滑るカオナシで駄目だった",
+      "likes": 300626,
+      "rts": 49649,
+      "replies": 231,
+      "views": 9920706,
+      "time": "2026-12-06T06:19:53Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨😎✨😎✨😎✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨😎✨😎✨😎✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71123,
+      "rts": 32203,
+      "replies": 410,
+      "views": 4156578,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128345783263166560",
+      "url": "https://x.com/noukanoyosasan/status/2128345783263166560",
+      "handle": "noukanoyosasan",
+      "text": "志村けんの「アイーン」を両手でやる「ツヴァーイ」ってのをかんがえたと妻に話したら反応がドライだった。",
+      "likes": 134254,
+      "rts": 24040,
+      "replies": 434,
+      "views": 5989193,
+      "time": "2026-12-03T04:29:12Z",
+      "query": "日常"
+    },
+    {
+      "id": "2126995173905510521",
+      "url": "https://x.com/maruchan25258/status/2126995173905510521",
+      "handle": "maruchan25258",
+      "text": "夫と赤ちゃんにミルクあげてたら、玄関が開く音がしたので｢強盗かなー。えー殺さないといけないやん。｣と包丁持って玄関の方へいったら義母だった。",
+      "likes": 177559,
+      "rts": 10000,
+      "replies": 247,
+      "views": 10226276,
+      "time": "2026-11-29T11:02:21Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128724120733155605",
+      "url": "https://x.com/moca_sweetdiary/status/2128724120733155605",
+      "handle": "moca_sweetdiary",
+      "text": "女友達から結婚報告をされた時の私と、その帰りの電車の中の私。",
+      "likes": 99806,
+      "rts": 3221,
+      "replies": 63,
+      "views": 3110670,
+      "time": "2026-12-04T05:32:34Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129176366629392605",
+      "url": "https://x.com/haraerika_BLACK/status/2129176366629392605",
+      "handle": "haraerika_BLACK",
+      "text": "iLiFEポケモン例え\n#でしょでしょ\n#iLiFE\n#前田大翔",
+      "likes": 72146,
+      "rts": 2512,
+      "replies": 103,
+      "views": 9288374,
+      "time": "2026-12-05T11:29:38Z",
+      "query": "日常"
+    }
+  ]
+}
