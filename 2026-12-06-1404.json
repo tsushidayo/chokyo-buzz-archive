@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-06T05:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129440705420390533",
+      "url": "https://x.com/bochi_afternoon/status/2129440705420390533",
+      "handle": "bochi_afternoon",
+      "text": "【第9回 ありがとうございました✨】\n\n『＃向井康二 今週の1枚』\nぜひエンディングを聴いて、写真のエピソードもチェックしてみてください！！👀\n\n#こじぼち\n#向井康二のぼちぼちアフタヌーン \n\n⬇️聴き逃してしまった方は、ぜひradikoのタイムフリー機能でどうぞ！\nhttps://radiko.jp/share/?t=20261206130000&sid=QRR",
+      "likes": 1866,
+      "rts": 567,
+      "replies": 21,
+      "views": 11140,
+      "time": "2026-12-06T05:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129415634333417482",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2129415634333417482",
+      "handle": "MotokiOhmoriMGA",
+      "text": "世の中素敵な曲が多すぎて最高だな",
+      "likes": 37702,
+      "rts": 4834,
+      "replies": 1902,
+      "views": 399582,
+      "time": "2026-12-06T03:20:24Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 69465,
+      "rts": 31589,
+      "replies": 398,
+      "views": 4011895,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129425479472144501",
+      "url": "https://x.com/akaoni2gou/status/2129425479472144501",
+      "handle": "akaoni2gou",
+      "text": "ドラキナ・サンブリンガー！！！",
+      "likes": 4545,
+      "rts": 453,
+      "replies": 12,
+      "views": 24605,
+      "time": "2026-12-06T03:59:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129433487912644986",
+      "url": "https://x.com/houshoumarine/status/2129433487912644986",
+      "handle": "houshoumarine",
+      "text": "今日夜配信したいと思ってる！！🤨",
+      "likes": 3558,
+      "rts": 527,
+      "replies": 388,
+      "views": 54182,
+      "time": "2026-12-06T04:31:21Z",
+      "query": "エンタメ"
+    }
+  ]
+}
