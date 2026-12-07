@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-07T07:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129833111475331100",
+      "url": "https://x.com/rei_Toya_rei/status/2129833111475331100",
+      "handle": "rei_Toya_rei",
+      "text": "おいおいまじかよ\n\n今日は\n\n咎人コラボかよ🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣",
+      "likes": 5433,
+      "rts": 1524,
+      "replies": 188,
+      "views": 48761,
+      "time": "2026-12-07T06:59:18Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129825771665621480",
+      "url": "https://x.com/cinnamon_sanrio/status/2129825771665621480",
+      "handle": "cinnamon_sanrio",
+      "text": "スキーの季節だね♪\n#雪だけが知っている\nhttps://www.jreast.co.jp/jrskiski/lp/",
+      "likes": 2671,
+      "rts": 459,
+      "replies": 18,
+      "views": 42355,
+      "time": "2026-12-07T06:30:08Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129823312151032001",
+      "url": "https://x.com/inugamikorone/status/2129823312151032001",
+      "handle": "inugamikorone",
+      "text": "⏰12/8 20:00⏰\n\n明日、笹木とラジオやるやよ～🐶🎋\nみんなからのお便りを待っています！！\n2人への質問やメッセージなんでもOK❤\n\nお便りはコチラから👇\nhttps://docs.google.com/forms/d/e/1FAIpQLScVX3osEBlSzrH75X_CXfHL6YUjKUhI4Vc7PM-7rbfgerNLVA/viewform\n\n#さくころらじお",
+      "likes": 2712,
+      "rts": 584,
+      "replies": 161,
+      "views": 54378,
+      "time": "2026-12-07T06:20:22Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129823063919521872",
+      "url": "https://x.com/astelleda/status/2129823063919521872",
+      "handle": "astelleda",
+      "text": "みなさん、こんにちは。\nアステルです。\n\n私、本日活動7周年を迎えました。\n\nもうじじいです。\n\n今年は色々ありました。正直、今日この日を迎えられていること自体が奇跡に近いというかそのものみたいなものです。\n\n実際、迎えられない確率の方が高かったかも。でも、みんなの応援の意思は消えていないのに何も答えを出さずにいなくなるのは違うと思ってその答えを探し続けている最中です。\n\nある種の答えは近いうちに皆さんにお伝えできればと思います。\n\nとにかく、ありがとう。\nそして、これからもよろしく！\n\n最近色々パワーアップしているので、みんなともっと熱い時間を楽しんでいきたいね\n\n8年目のタイトルは「Re:Dreams」💫",
+      "likes": 2918,
+      "rts": 673,
+      "replies": 163,
+      "views": 32013,
+      "time": "2026-12-07T06:19:23Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129822072780308819",
+      "url": "https://x.com/jujutsuphanpara/status/2129822072780308819",
+      "handle": "jujutsuphanpara",
+      "text": "／\n【期間限定】SSR[最悪の呪詞師]夏油傑\n一部スキル先行公開！\n＼\n\n「呪霊操術」で敵を弱体化！\n幻特性の複合デバッファー！\n\nhttps://www.youtube.com/watch?v=2x3DCd6IXmk&feature=youtu.be\n\n■「3rdアニバーサリーガチャ -第3弾-」開催期間\n12/8(火) 15:00 〜 2027/1/11(月) 14:59\n\n#ファンパレ #呪術廻戦",
+      "likes": 4568,
+      "rts": 1067,
+      "replies": 160,
+      "views": 258386,
+      "time": "2026-12-07T06:15:26Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129819444222575028",
+      "url": "https://x.com/gkmas_official/status/2129819444222575028",
+      "handle": "gkmas_official",
+      "text": "📢明日11時より！\nアイドルへの道 #氷渡香名江 登場❗\n🔸挑戦条件\n初星課題60をクリア\n挑戦するアイドルのTrue Endを達成\n\nステージクリアで様々な報酬や限定衣装を獲得✨",
+      "likes": 4809,
+      "rts": 985,
+      "replies": 4,
+      "views": 142079,
+      "time": "2026-12-07T06:05:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
