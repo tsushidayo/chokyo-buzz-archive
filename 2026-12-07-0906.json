@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-07T00:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129724138952765822",
+      "url": "https://x.com/ookamimio/status/2129724138952765822",
+      "handle": "ookamimio",
+      "text": "⏰２０時から⏰\n\n✨🎉大神ミオ８周年記念ライブ🎉✨\n\nピッカピカなステージで、ゲストのみんなと一緒に歌います🎤✨✨\nお祝いに来てくれたら嬉しいな🥳🫶\n\n▶ https://www.youtube.com/live/59EByrvhE_w?feature=share\n#大神ミオ周年記念ライブ2026",
+      "likes": 1408,
+      "rts": 497,
+      "replies": 117,
+      "views": 22088,
+      "time": "2026-12-06T23:46:17Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129723195418935353",
+      "url": "https://x.com/ookamimio/status/2129723195418935353",
+      "handle": "ookamimio",
+      "text": "#朝ミオ おつみぉーん🐺✨\n\n来週の #朝ミオおたより 💌テーマは、\n#今サンタさんにお願いするなら です🎅\n\n#朝ミオニュース では、ホロライブメンバーの情報もお待ちしております🌟\n\nもう年末だ～～～！！！！！\n駆け抜けるぞ✊✨",
+      "likes": 1046,
+      "rts": 211,
+      "replies": 169,
+      "views": 19879,
+      "time": "2026-12-06T23:42:32Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129720038793842731",
+      "url": "https://x.com/Ryuichiro_YMD/status/2129720038793842731",
+      "handle": "Ryuichiro_YMD",
+      "text": "おはようございます、山田龍一郎です。\n本日は18:00ショート動画投稿、20:00くらいからタイガの枠でクリスマスパーティです。どうぞお楽しみに。\n\n追伸\n線が太めだと、やまりゅうはよりもちもちになりますね。",
+      "likes": 1049,
+      "rts": 149,
+      "replies": 43,
+      "views": 12982,
+      "time": "2026-12-06T23:30:00Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129716573434966123",
+      "url": "https://x.com/Taiga_Kaminaga/status/2129716573434966123",
+      "handle": "Taiga_Kaminaga",
+      "text": "朝活配信来てくれてありがとなー！！！\n月曜日、今週も1週間がんばろなー！\n\nほなねー、また夜に！！🎄\nいってきまーす！！(仕込み仕込み🥣)\n#神はいしん",
+      "likes": 1385,
+      "rts": 155,
+      "replies": 99,
+      "views": 16560,
+      "time": "2026-12-06T23:16:13Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2129708714236273145",
+      "url": "https://x.com/Nito_Yusha/status/2129708714236273145",
+      "handle": "Nito_Yusha",
+      "text": "おはようvtuber",
+      "likes": 2331,
+      "rts": 287,
+      "replies": 332,
+      "views": 19518,
+      "time": "2026-12-06T22:45:00Z",
+      "query": "VTuber"
+    }
+  ]
+}
