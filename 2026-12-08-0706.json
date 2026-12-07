@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-07T22:06:18.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129849927421612453",
+      "url": "https://x.com/47news_official/status/2129849927421612453",
+      "handle": "47news_official",
+      "text": "【速報】給付対象3400万人、年収上限480万円\nhttps://www.47news.jp/15342992.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+      "likes": 12948,
+      "rts": 2323,
+      "replies": 1105,
+      "views": 21335468,
+      "time": "2026-12-07T08:06:08Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2129044013068267629",
+      "url": "https://x.com/imadokokokodayo/status/2129044013068267629",
+      "handle": "imadokokokodayo",
+      "text": "引率の先生が「なんと今日は…踏切の向こう側に行きます！」と発表して、うわああああと沸き立つ園児たちを見た。",
+      "likes": 183893,
+      "rts": 10645,
+      "replies": 126,
+      "views": 4162564,
+      "time": "2026-12-05T02:43:43Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2129904001118609875",
+      "url": "https://x.com/YahooNewsTopics/status/2129904001118609875",
+      "handle": "YahooNewsTopics",
+      "text": "【共同通信 中国に1000万円を誤納税】\nhttps://news.yahoo.co.jp/pickup/6605403",
+      "likes": 19085,
+      "rts": 5111,
+      "replies": 966,
+      "views": 5261579,
+      "time": "2026-12-07T11:41:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2130030035675558014",
+      "url": "https://x.com/Yomiuri_Online/status/2130030035675558014",
+      "handle": "Yomiuri_Online",
+      "text": "陸自隊員らの「私的訓練」で２０代の３尉死亡、松本の山中で鞭や竹刀を使い集団暴行か…長野県警が捜査\nhttps://www.yomiuri.co.jp/national/incident/20261207-GYT1T00409/\n#ニュース",
+      "likes": 335,
+      "rts": 351,
+      "replies": 33,
+      "views": 44037,
+      "time": "2026-12-07T20:01:49Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2126512263955968184",
+      "url": "https://x.com/oricon/status/2126512263955968184",
+      "handle": "oricon",
+      "text": "辻ちゃん長女・希空\n“演技初挑戦”で映画主演に意気込み💪\n「女優として頑張っていきたい」\nhttps://www.oricon.co.jp/news/2495504/full/?utm_source=Twitter&utm_medium=social&ref_cd=jstw003\n\n🎥映画『陽炎の記憶』制作発表イベント🎤",
+      "likes": 23337,
+      "rts": 856,
+      "replies": 999,
+      "views": 66620464,
+      "time": "2026-11-28T03:03:27Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2129872311348293844",
+      "url": "https://x.com/Osaka_Kaiyukan/status/2129872311348293844",
+      "handle": "Osaka_Kaiyukan",
+      "text": "氷をプレゼントした瞬間、床たたきつけてバキバキに割られました･･･🦦\n#ラッコ　\n#アリューシャン列島水槽",
+      "likes": 27007,
+      "rts": 4262,
+      "replies": 32,
+      "views": 836393,
+      "time": "2026-12-07T09:35:04Z",
+      "query": "ニュース"
+    }
+  ]
+}
