@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-07T06:07:49.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129784207903965342",
+      "url": "https://x.com/wnpk_tkrb_s/status/2129784207903965342",
+      "handle": "wnpk_tkrb_s",
+      "text": "TVアニメ『わんぱく！刀剣乱舞』\n2027年1月6日(水)21:54～TOKYO MXで放送決定！\n \nPV公開中！放送をお楽しみに🌸\n \n#わんぱく刀剣乱舞",
+      "likes": 22241,
+      "rts": 10035,
+      "replies": 21,
+      "views": 432782,
+      "time": "2026-12-07T03:44:59Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2128945560854151203",
+      "url": "https://x.com/watte2406/status/2128945560854151203",
+      "handle": "watte2406",
+      "text": "アニメすることはめんどくさい",
+      "likes": 20424,
+      "rts": 2406,
+      "replies": 86,
+      "views": 710733,
+      "time": "2026-12-04T20:12:30Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2129190492617523392",
+      "url": "https://x.com/nohhi_anime/status/2129190492617523392",
+      "handle": "nohhi_anime",
+      "text": "ミニアニメのここの姉様好きすぎるwww\n #リゼロ",
+      "likes": 3612,
+      "rts": 297,
+      "replies": 13,
+      "views": 65657,
+      "time": "2026-12-05T12:25:46Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2129517029787115547",
+      "url": "https://x.com/HuI4L4TYWq88899/status/2129517029787115547",
+      "handle": "HuI4L4TYWq88899",
+      "text": "今期アニメで1番可愛いキャラは絶対千夏だと思う\n#アオのハコ",
+      "likes": 3703,
+      "rts": 261,
+      "replies": 12,
+      "views": 166405,
+      "time": "2026-12-06T10:03:19Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2129444289256251861",
+      "url": "https://x.com/_sadik_dk_/status/2129444289256251861",
+      "handle": "_sadik_dk_",
+      "text": "真剣に彼氏を探してみることにしたの…\n\n自分\n・23歳\n・153cm\n・甘えん坊で寂しがり屋\n・人見知り\n・一途\n・アニメ好き\n\n希望\n・優しい人\n・連絡をくれる人\n・仲良くできる人\n\n気になったらDMください🫶",
+      "likes": 1202,
+      "rts": 26,
+      "replies": 159,
+      "views": 41193,
+      "time": "2026-12-06T05:14:16Z",
+      "query": "アニメ"
+    }
+  ]
+}
