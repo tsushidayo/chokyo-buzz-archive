@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-07T11:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129893730723451192",
+      "url": "https://x.com/jyu_ta_ro/status/2129893730723451192",
+      "handle": "jyu_ta_ro",
+      "text": "劇場版じゅうたろう\n第二十一回\n『打ち下げ花火』すたーとです🎥🤴🎇\n\nhttps://www.youtube.com/watch?v=nklQz9LHdPo&feature=youtu.be\n\n楽しそうです💁‍♂️\n\n素敵な1週間になりますように。\n\n#劇場版じゅうたろう\n#山中柔太朗",
+      "likes": 3739,
+      "rts": 629,
+      "replies": 15,
+      "views": 28423,
+      "time": "2026-12-07T11:00:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129893699504964050",
+      "url": "https://x.com/BEFIRSTofficial/status/2129893699504964050",
+      "handle": "BEFIRSTofficial",
+      "text": "12/21(月)18:00-22:00 放送\nTBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」\n@TBSCDTV\n\nBE:FIRST 出演\n'Missing' 披露\n\n🔗https://www.tbs.co.jp/cdtv_livelive/\n\n#CDTVライブライブ\n#BF_Missing\n#BEFIRST",
+      "likes": 2528,
+      "rts": 781,
+      "replies": 3,
+      "views": 22726,
+      "time": "2026-12-07T11:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129893691275817424",
+      "url": "https://x.com/728_Storm/status/2129893691275817424",
+      "handle": "728_Storm",
+      "text": "💧メディア出演情報💧\n\n／\n12/21(月) 18:00〜📺\nTBS系「CDTVライブ！ライブ！\nクリスマス年間ランキングFes.」⚡️👑\n2週連続 出演決定 !! 🎉\n＼\n\n2026年、仕事も家事も勉強も、\n毎日を全力で頑張ってきた皆さんへ。\n\n出演2週目となる21日は\n「HARD WORK」を披露します🍱❤️‍🔥\n\n今年も最後までHARD WORKしていきましょう😤\n\n音楽配信はこちら🎧\n▶︎ https://t.co/Oh7P5X9uN5\n\nMusic Videoはこちら🍱❤️‍🔥\n▶︎ https://t.co/xdu6PtZ8bj\n\n#CDTVライブライブ\n#なにわ男子\n#HARDWORK",
+      "likes": 3353,
+      "rts": 869,
+      "replies": 9,
+      "views": 32445,
+      "time": "2026-12-07T11:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 62483,
+      "rts": 6832,
+      "replies": 31,
+      "views": 803754,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129795105452376562",
+      "url": "https://x.com/uma_musu/status/2129795105452376562",
+      "handle": "uma_musu",
+      "text": "【緊急メンテナンス実施のお知らせ】\n現在、緊急メンテナンスを実施しております。 詳細について進捗があり次第ご報告いたします。\nメンテナンス中はゲームを開始およびプレイすることができません。\n\n#ウマ娘 #ゲームウマ娘",
+      "likes": 12410,
+      "rts": 4124,
+      "replies": 300,
+      "views": 1658795,
+      "time": "2026-12-07T04:28:17Z",
+      "query": "エンタメ"
+    }
+  ]
+}
