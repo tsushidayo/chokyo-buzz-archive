@@ -1,0 +1,98 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-08T09:06:50.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 176850,
+      "rts": 17795,
+      "replies": 104,
+      "views": 3024675,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2127706437279457677",
+      "url": "https://x.com/guchiyan26/status/2127706437279457677",
+      "handle": "guchiyan26",
+      "text": "なんでそんな言い方すんの？って人ばっかだな\n強い言葉きらいなんだよ疲れるから",
+      "likes": 155069,
+      "rts": 9828,
+      "replies": 169,
+      "views": 6513051,
+      "time": "2026-12-01T10:08:40Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192020,
+      "rts": 33517,
+      "replies": 336,
+      "views": 8058912,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも･･･？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71368,
+      "rts": 32266,
+      "replies": 412,
+      "views": 4209857,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130114567573553492",
+      "url": "https://x.com/torron091/status/2130114567573553492",
+      "handle": "torron091",
+      "text": "振り向いたら猫ベッドが床掃除してた🤣",
+      "likes": 11068,
+      "rts": 1405,
+      "replies": 24,
+      "views": 152889,
+      "time": "2026-12-08T01:37:43Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128537913071894843",
+      "url": "https://x.com/takatotakato141/status/2128537913071894843",
+      "handle": "takatotakato141",
+      "text": "#キングギドラ\n#イラスト\n\n冬の静電気\nドアノブのやっていいことの範疇超えてる！！",
+      "likes": 176793,
+      "rts": 33824,
+      "replies": 336,
+      "views": 4891069,
+      "time": "2026-12-03T17:12:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129802909034618918",
+      "url": "https://x.com/andTEAM_members/status/2129802909034618918",
+      "handle": "andTEAM_members",
+      "text": "こんにちは\nゆうくんです。\n幸せにするので安心してください",
+      "likes": 62233,
+      "rts": 7852,
+      "replies": 695,
+      "views": 3673200,
+      "time": "2026-12-07T04:59:17Z",
+      "query": "エンタメ"
+    }
+  ]
+}
