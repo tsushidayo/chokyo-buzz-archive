@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T14:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192569,
+      "rts": 33644,
+      "replies": 337,
+      "views": 8099693,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 194680,
+      "rts": 19365,
+      "replies": 112,
+      "views": 3396663,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも･･･？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71386,
+      "rts": 32282,
+      "replies": 414,
+      "views": 4216044,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130226879735218445",
+      "url": "https://x.com/Y_Jinto_1215/status/2130226879735218445",
+      "handle": "Y_Jinto_1215",
+      "text": "#じんだいチャンネル\nタイトル\n『じんとの奢りで行く！ステーキ屋』\nhttps://www.youtube.com/watch?v=93rrj6Q9S5w&feature=youtu.be\n皆様是非ご覧ください。\n\n#じんだい\n#吉田仁人\n#塩﨑太智",
+      "likes": 50654,
+      "rts": 7388,
+      "replies": 110,
+      "views": 545863,
+      "time": "2026-12-08T09:04:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130295038337040455",
+      "url": "https://x.com/KNTFR2434/status/2130295038337040455",
+      "handle": "KNTFR2434",
+      "text": "メゲオツ！！\nやれたらやる",
+      "likes": 2574,
+      "rts": 304,
+      "replies": 185,
+      "views": 45968,
+      "time": "2026-12-08T13:34:50Z",
+      "query": "エンタメ"
+    }
+  ]
+}
