@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "猫",
+  "genres": [
+    "猫"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T23:05:41.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130114567573553492",
+      "url": "https://x.com/torron091/status/2130114567573553492",
+      "handle": "torron091",
+      "text": "振り向いたら猫ベッドが床掃除してた🤣",
+      "likes": 25008,
+      "rts": 3416,
+      "replies": 50,
+      "views": 387558,
+      "time": "2026-12-08T01:37:43Z",
+      "query": "猫"
+    },
+    {
+      "id": "2128019025557139673",
+      "url": "https://x.com/nekoneko_karin/status/2128019025557139673",
+      "handle": "nekoneko_karin",
+      "text": "抱っこ待ち猫",
+      "likes": 55689,
+      "rts": 5397,
+      "replies": 200,
+      "views": 917383,
+      "time": "2026-12-02T06:50:47Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127173345385074747",
+      "url": "https://x.com/MIUandRIN521117/status/2127173345385074747",
+      "handle": "MIUandRIN521117",
+      "text": "ぷるるん過ぎる猫のおしり。",
+      "likes": 103445,
+      "rts": 11754,
+      "replies": 187,
+      "views": 1709358,
+      "time": "2026-11-29T22:50:21Z",
+      "query": "猫"
+    },
+    {
+      "id": "2128706451132805312",
+      "url": "https://x.com/1000manguu/status/2128706451132805312",
+      "handle": "1000manguu",
+      "text": "子ども産んで帰ってきたら猫めっちゃびっくりしてておもろい",
+      "likes": 292969,
+      "rts": 17770,
+      "replies": 159,
+      "views": 5005722,
+      "time": "2026-12-04T04:22:22Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127658964447805789",
+      "url": "https://x.com/Gekikawa_Dbts/status/2127658964447805789",
+      "handle": "Gekikawa_Dbts",
+      "text": "1番だらしない猫見つかる",
+      "likes": 49273,
+      "rts": 5378,
+      "replies": 106,
+      "views": 804804,
+      "time": "2026-12-01T07:00:01Z",
+      "query": "猫"
+    },
+    {
+      "id": "2129002283996508176",
+      "url": "https://x.com/cutest_animal1/status/2129002283996508176",
+      "handle": "cutest_animal1",
+      "text": "掛け布団に包まるのが大好きな猫",
+      "likes": 5854,
+      "rts": 758,
+      "replies": 53,
+      "views": 295460,
+      "time": "2026-12-04T23:57:54Z",
+      "query": "猫"
+    }
+  ]
+}
