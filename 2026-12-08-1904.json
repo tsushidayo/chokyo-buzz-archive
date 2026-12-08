@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T10:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 180497,
+      "rts": 18130,
+      "replies": 106,
+      "views": 3102410,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130210788732481989",
+      "url": "https://x.com/key_official/status/2130210788732481989",
+      "handle": "key_official",
+      "text": "ビジュアルアーツ／Key所属のクリエイター麻枝 准の逝去に関してご報告いたします。\n\nhttps://visual-arts.jp/",
+      "likes": 180116,
+      "rts": 132228,
+      "replies": 5992,
+      "views": 9923957,
+      "time": "2026-12-08T08:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129802909034618918",
+      "url": "https://x.com/andTEAM_members/status/2129802909034618918",
+      "handle": "andTEAM_members",
+      "text": "こんにちは\nゆうくんです。\n幸せにするので安心してください",
+      "likes": 62477,
+      "rts": 7874,
+      "replies": 695,
+      "views": 3690014,
+      "time": "2026-12-07T04:59:17Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129791126702019045",
+      "url": "https://x.com/shas_qq/status/2129791126702019045",
+      "handle": "shas_qq",
+      "text": "あなたの名前のお陰で命を救われました。ありがとうございます！\nって色んなひとからdmきてやばい",
+      "likes": 231120,
+      "rts": 10563,
+      "replies": 123,
+      "views": 6481209,
+      "time": "2026-12-07T04:12:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130114567573553492",
+      "url": "https://x.com/torron091/status/2130114567573553492",
+      "handle": "torron091",
+      "text": "振り向いたら猫ベッドが床掃除してた🤣",
+      "likes": 13602,
+      "rts": 1776,
+      "replies": 31,
+      "views": 191669,
+      "time": "2026-12-08T01:37:43Z",
+      "query": "エンタメ"
+    }
+  ]
+}
