@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T11:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130210788732481989",
+      "url": "https://x.com/key_official/status/2130210788732481989",
+      "handle": "key_official",
+      "text": "ビジュアルアーツ／Key所属のクリエイター麻枝 准の逝去に関してご報告いたします。\n\nhttps://visual-arts.jp/",
+      "likes": 228125,
+      "rts": 159252,
+      "replies": 7611,
+      "views": 13886850,
+      "time": "2026-12-08T08:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 183910,
+      "rts": 18420,
+      "replies": 108,
+      "views": 3180544,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192316,
+      "rts": 33587,
+      "replies": 337,
+      "views": 8078392,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130255266231046292",
+      "url": "https://x.com/Colon56N/status/2130255266231046292",
+      "handle": "Colon56N",
+      "text": "【✨ころんからお知らせ✨】\n\nこの度新しくゲームチャンネルを作りました！🐐🩵\n\n今までのアカウントは生放送や歌系の動画を投稿してこっちは生放送の切り抜きやゲーム実況をたくさん出してくよ！！\n\n早速動画を投稿したのでチャンネル登録、ハイプと高評価よろしくお願いします✨",
+      "likes": 2243,
+      "rts": 950,
+      "replies": 326,
+      "views": 25060,
+      "time": "2026-12-08T10:56:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130154498652033153",
+      "url": "https://x.com/nhk_bknews/status/2130154498652033153",
+      "handle": "nhk_bknews",
+      "text": "和歌山 新宮と田辺で12月初の夏日に\nhttps://news.web.nhk/newsweb/na/nd-20261208de88212\n#nhk_video",
+      "likes": 4417,
+      "rts": 1434,
+      "replies": 35,
+      "views": 505156,
+      "time": "2026-12-08T04:16:23Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130256076625023453",
+      "url": "https://x.com/ensemble_stars/status/2130256076625023453",
+      "handle": "ensemble_stars",
+      "text": "🍰 𝗦𝘄𝗲𝗲𝘁𝘀 𝗥𝗼𝗼𝗺+5 🍰\n　12/10(木) 21:00〜\n\nみんなで仲良く\nあんスタ楽曲イメージの\nお菓子をつくります！\n\nMC🧑‍🍳\n北村 諒（鳴上 嵐役）\n\nゲスト\n重松千晴（礼瀬 マヨイ役）\n細貝 圭（羽風 薫役）\n岩崎諒太（小鹿 ジュイス役）\n今井文也（円果 望見役）\n#プラファイ",
+      "likes": 1093,
+      "rts": 427,
+      "replies": 0,
+      "views": 40647,
+      "time": "2026-12-08T11:00:01Z",
+      "query": "エンタメ"
+    }
+  ]
+}
