@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "猫",
+  "genres": [
+    "猫"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T05:05:03.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2128706451132805312",
+      "url": "https://x.com/1000manguu/status/2128706451132805312",
+      "handle": "1000manguu",
+      "text": "子ども産んで帰ってきたら猫めっちゃびっくりしてておもろい",
+      "likes": 292985,
+      "rts": 17771,
+      "replies": 159,
+      "views": 4994599,
+      "time": "2026-12-04T04:22:22Z",
+      "query": "猫"
+    },
+    {
+      "id": "2129757787609849980",
+      "url": "https://x.com/shunka_do/status/2129757787609849980",
+      "handle": "shunka_do",
+      "text": "知らない人と会って緊張してる内向的な猫がこれ",
+      "likes": 159177,
+      "rts": 8375,
+      "replies": 74,
+      "views": 2299692,
+      "time": "2026-12-07T02:00:00Z",
+      "query": "猫"
+    },
+    {
+      "id": "2127173345385074747",
+      "url": "https://x.com/MIUandRIN521117/status/2127173345385074747",
+      "handle": "MIUandRIN521117",
+      "text": "ぷるるん過ぎる猫のおしり。",
+      "likes": 103333,
+      "rts": 11739,
+      "replies": 187,
+      "views": 1705974,
+      "time": "2026-11-29T22:50:21Z",
+      "query": "猫"
+    },
+    {
+      "id": "2128019025557139673",
+      "url": "https://x.com/nekoneko_karin/status/2128019025557139673",
+      "handle": "nekoneko_karin",
+      "text": "抱っこ待ち猫",
+      "likes": 55687,
+      "rts": 5403,
+      "replies": 199,
+      "views": 906472,
+      "time": "2026-12-02T06:50:47Z",
+      "query": "猫"
+    },
+    {
+      "id": "2129878247223828876",
+      "url": "https://x.com/MiniraDiary/status/2129878247223828876",
+      "handle": "MiniraDiary",
+      "text": "これは、手足が大きすぎて本当に子ライオンなんじゃないかと心配された麦わら子猫",
+      "likes": 34257,
+      "rts": 2253,
+      "replies": 24,
+      "views": 424302,
+      "time": "2026-12-07T09:58:40Z",
+      "query": "猫"
+    },
+    {
+      "id": "2129880627453518050",
+      "url": "https://x.com/mofgedama/status/2129880627453518050",
+      "handle": "mofgedama",
+      "text": "ちょっとそこの人、損はさせないからクセ強ハチワレ猫ちゃんの揺れる腹皮(ルーズスキン)見ていきなよ",
+      "likes": 9552,
+      "rts": 1235,
+      "replies": 9,
+      "views": 118847,
+      "time": "2026-12-07T10:08:07Z",
+      "query": "猫"
+    }
+  ]
+}
