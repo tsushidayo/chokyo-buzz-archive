@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T08:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2130211090462302242",
+      "url": "https://x.com/nijisanji_app/status/2130211090462302242",
+      "handle": "nijisanji_app",
+      "text": "✦ ─ ˖ ᷊ ⊹ ˚ ✧₊ 🌟 ₊✧ ˚ ⊹ ᷊ ˖ ─ ✦\n　  #星川サラ_2ndライブ\n　　　   グッズ情報✨\n─── ˖ ⋆⊹ ˖✧ ᵔᵓ ✧˖ ⊹⋆ ˖ ───\n\n『星川サラ 2nd LIVE「星くず Shining Day-きみと紡ぐ星の軌跡-」』\n開催を記念したグッズ販売を12月9日(水)18時より販売開始いたします！\n\n※会場物販の詳細につきましては後日お知らせいたします\n※受注販売ではなく在庫販売となります",
+      "likes": 549,
+      "rts": 111,
+      "replies": 1,
+      "views": 45402,
+      "time": "2026-12-08T08:01:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130211020971073685",
+      "url": "https://x.com/Blue_ArchiveJP/status/2130211020971073685",
+      "handle": "Blue_ArchiveJP",
+      "text": "【生徒紹介・スキル編】\nロープを巧みに扱うシミコさん！\nEXスキルではロープで絡め取った本を投げつけ、頭上から落とし、円形範囲内の敵に攻撃力分のダメージを与えます！\n\nSTRIKER：円堂シミコ(マジカル)\nアタッカー・MIDDLE\nCV：#富田美憂\n#ブルアカ",
+      "likes": 1581,
+      "rts": 852,
+      "replies": 41,
+      "views": 61446,
+      "time": "2026-12-08T08:00:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130210913320059160",
+      "url": "https://x.com/SEED_HDRP/status/2130210913320059160",
+      "handle": "SEED_HDRP",
+      "text": "◤「シン・アスカぴあ」表紙ビジュアル解禁！◢\n\n「機動戦士ガンダムSEED DESTINY シン・アスカぴあ」2027年1月15日(金)発売📕\n表紙には本誌限定の描き下ろしイラストを使用！✨️\nシン・アスカ役 鈴村健一さんと福田己津央監督のインタビューも収録されます！\n\n▼詳細はこちら\nhttps://t.co/zGYIMw99GQ\n\n#SEEDFREEDOMZERO #ガンダムSEED\n🎬2027年1月15日(金)劇場公開",
+      "likes": 519,
+      "rts": 223,
+      "replies": 1,
+      "views": 10253,
+      "time": "2026-12-08T08:00:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130210899281821806",
+      "url": "https://x.com/milk_info/status/2130210899281821806",
+      "handle": "milk_info",
+      "text": "【テレビ出演情報📺】\n12月12日(土)21:00〜放送\nフジテレビ「有吉弘行のスキマ芸能ニュースアワード！」に\nM!LKより #曽野舜太 の出演が決定！\n\nhttps://sd-milk.com/contents/1135358\nぜひ、お楽しみに！\n@fujitv\n#MILK",
+      "likes": 1917,
+      "rts": 215,
+      "replies": 5,
+      "views": 33610,
+      "time": "2026-12-08T08:00:30Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130210788732481989",
+      "url": "https://x.com/key_official/status/2130210788732481989",
+      "handle": "key_official",
+      "text": "ビジュアルアーツ／Key所属のクリエイター麻枝 准の逝去に関してご報告いたします。\n\nhttps://visual-arts.jp/",
+      "likes": 2354,
+      "rts": 2518,
+      "replies": 76,
+      "views": 49249,
+      "time": "2026-12-08T08:00:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
