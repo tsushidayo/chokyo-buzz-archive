@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-08T22:07:27.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130422414505091469",
+      "url": "https://x.com/onenonly_tokyo/status/2130422414505091469",
+      "handle": "onenonly_tokyo",
+      "text": "\\ タイムテーブル解禁📣 \\n\n本日18:30〜放送\nフジテレビ系『2026 FNS 歌謡祭 第2夜』のタイムテーブルが解禁🎉\n\n⏰19:00ごろ\n「サンリオキャラクター大賞TOP7 × カワイイ選抜」\nにEBiDAN選抜メンバーの参加が決定🦐🍎\n\nHAYATOがカワイイ選抜として出演します🌈🌟\n\n⏰20:00ごろ\nEBiDAN『Yes! 東京』\n\n#TETTA #EIKU #HAYATO が出演します🐶🐾\n\n皆さまぜひ覧ください📺✨\n\n[番組HP]\n🔗https://t.co/Vm559QvwL1\n※生放送のため、時間が変動する可能性がございます。\n\n@fns_kayousai\n#Yes_FNS歌謡祭 #FNS歌謡祭\n#EBiDAN #ワンエン #ONENONLY",
+      "likes": 1017,
+      "rts": 203,
+      "replies": 2,
+      "views": 10770,
+      "time": "2026-12-08T22:00:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130418390548267241",
+      "url": "https://x.com/KEYTOLIT_UM/status/2130418390548267241",
+      "handle": "KEYTOLIT_UM",
+      "text": "🫶このあと！\n\n📡電波ジャック⚡️\nTBS「THE TIME,」\nhttps://www.tbs.co.jp/thetime_tbs/\n\nぜひご覧ください🌤️\n\n#KEYTOLIT_キテルヤツ #キテレツCDデビュー @THETIME_TBS",
+      "likes": 3495,
+      "rts": 705,
+      "replies": 9,
+      "views": 43320,
+      "time": "2026-12-08T21:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130418515983360416",
+      "url": "https://x.com/achichi_mela/status/2130418515983360416",
+      "handle": "achichi_mela",
+      "text": "人間おはよーなのじゃー！\nこのあと7時からは朝活配信なのじゃ！",
+      "likes": 1016,
+      "rts": 156,
+      "replies": 192,
+      "views": 12442,
+      "time": "2026-12-08T21:45:30Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130415937816039612",
+      "url": "https://x.com/truckmeimei/status/2130415937816039612",
+      "handle": "truckmeimei",
+      "text": "この寒さのなか信じられるのは\n内臓脂肪より\"お金\"だと知った26歳\n\n本日『冬のボーナス』支給日です🎅🌲✨",
+      "likes": 1827,
+      "rts": 72,
+      "replies": 107,
+      "views": 11367,
+      "time": "2026-12-08T21:35:15Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130414912610734343",
+      "url": "https://x.com/Taiga_Kaminaga/status/2130414912610734343",
+      "handle": "Taiga_Kaminaga",
+      "text": "みんなおっはよー！！！\nこのあと7:00〜は朝活するなー！\n今日は頭働いてますよーに！めっちゃ早起きやってん！！練習してた！\n声は若干低めかもなー。ほなねーまた後で！\n\n#神はいしん\nhttps://www.youtube.com/live/tS_JIT8wD2Y?si=m3Kq4R3ED_8Y2VHX",
+      "likes": 1126,
+      "rts": 148,
+      "replies": 70,
+      "views": 17562,
+      "time": "2026-12-08T21:31:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130422165816197357",
+      "url": "https://x.com/Ryosuke_Storm/status/2130422165816197357",
+      "handle": "Ryosuke_Storm",
+      "text": "◇━━━━━━━━◇\n   #FNS歌謡祭 第二夜\n◇━━━━━━━━◇\n\n本日18:30スタート❄️\nついに「Afterglow」テレビ初披露！\n\n互いの「声・美」を\nリスペクトし合う2人の\n息ぴったりなハーモニーをお楽しみに！\n\n🎧iTunesプレオーダーはこちら\n▶︎https://music.apple.com/jp/album/afterglow-single/6839506579?app=itunes\n\n#RyosukeYamada_and_JEONGHAN \n#RyosukeYamada #JEONGHAN",
+      "likes": 851,
+      "rts": 189,
+      "replies": 3,
+      "views": 7690,
+      "time": "2026-12-08T22:00:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
