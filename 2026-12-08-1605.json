@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T07:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2130192930543706185",
+      "url": "https://x.com/uma_musu/status/2130192930543706185",
+      "handle": "uma_musu",
+      "text": "【緊急メンテナンスについて 12/8 15:49】\n\nNHN テコラス社から発表された第2報のとおり、同社が管理するサーバーへの新たな不正アクセスが確認されました。\nhttps://nhn-techorus.com/support/detail/QsLiJWT9\n\n本サービスへの影響を調査するため、引き続きメンテナンスを実施しております。\n続報は明日以降、ウマ娘公式Xアカウントにてご案内いたします。\n\nメンテナンスが長引いており、トレーナーの皆さまにはご心配とご不便をおかけしておりますことを、深くお詫び申し上げます。\n\n#ウマ娘 #ゲームウマ娘",
+      "likes": 3425,
+      "rts": 2211,
+      "replies": 74,
+      "views": 145052,
+      "time": "2026-12-08T06:49:06Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130188983649140888",
+      "url": "https://x.com/granbluefantasy/status/2130188983649140888",
+      "handle": "granbluefantasy",
+      "text": "【グランブルーファンタジー】実施しております緊急メンテナンスにつきまして、NHN テコラス社から発表された第2報の通り、同社管理のサーバーに新たな不正アクセスが発覚いたしました。\nhttps://nhn-techorus.com/support/detail/QsLiJWT9\n\nこの状況を受け、改めて調査対応を実施しなおします。そのため終了予定時刻を未定に改めさせていただきます。調査の進捗にかかわらず、続報は明日以降に案内いたします。 #グラブル",
+      "likes": 2787,
+      "rts": 3674,
+      "replies": 72,
+      "views": 232264,
+      "time": "2026-12-08T06:33:25Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130195716324892677",
+      "url": "https://x.com/nijisanji_app/status/2130195716324892677",
+      "handle": "nijisanji_app",
+      "text": "✧˙⁎⋆────────────────\n　　　   にじさんじ Girls Idol Festival\n　　〜虹をつないで、未来を見つけて〜\n　　　　  ペンライトカラー情報！\n　───────────────⋆⁎˙✧\n\nにじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜\nIris Stage、Prism Stageの各ペンライトカラーを公開！\n\n🌈特設サイト\nhttps://t.co/LYW5DMNhYW\n\n#にじきみ",
+      "likes": 1606,
+      "rts": 386,
+      "replies": 1,
+      "views": 56339,
+      "time": "2026-12-08T07:00:10Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 169664,
+      "rts": 17146,
+      "replies": 104,
+      "views": 2884001,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "アニメ"
+    }
+  ]
+}
