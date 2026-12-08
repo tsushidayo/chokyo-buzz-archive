@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T15:15:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 197562,
+      "rts": 19582,
+      "replies": 112,
+      "views": 3450051,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨😎✨😎✨😎✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨😎✨😎✨😎✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71386,
+      "rts": 32284,
+      "replies": 413,
+      "views": 4217280,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129126307015586149",
+      "url": "https://x.com/cherrycherrypin/status/2129126307015586149",
+      "handle": "cherrycherrypin",
+      "text": "怖いか？\n宮崎の12月が",
+      "likes": 142854,
+      "rts": 13659,
+      "replies": 272,
+      "views": 2647813,
+      "time": "2026-12-05T08:10:43Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129044013068267629",
+      "url": "https://x.com/imadokokokodayo/status/2129044013068267629",
+      "handle": "imadokokokodayo",
+      "text": "引率の先生が「なんと今日は…踏切の向こう側に行きます！」と発表して、うわああああと沸き立つ園児たちを見た。",
+      "likes": 183990,
+      "rts": 10668,
+      "replies": 126,
+      "views": 4174559,
+      "time": "2026-12-05T02:43:43Z",
+      "query": "日常"
+    }
+  ]
+}
