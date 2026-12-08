@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T19:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129909838671175814",
+      "url": "https://x.com/2pfiz/status/2129909838671175814",
+      "handle": "2pfiz",
+      "text": "つかれちゃったね、よしよし",
+      "likes": 41031,
+      "rts": 8070,
+      "replies": 55,
+      "views": 666037,
+      "time": "2026-12-07T12:04:12Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192692,
+      "rts": 33678,
+      "replies": 338,
+      "views": 8111992,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129044013068267629",
+      "url": "https://x.com/imadokokokodayo/status/2129044013068267629",
+      "handle": "imadokokokodayo",
+      "text": "引率の先生が「なんと今日は…踏切の向こう側に行きます！」と発表して、うわああああと沸き立つ園児たちを見た。",
+      "likes": 183995,
+      "rts": 10674,
+      "replies": 126,
+      "views": 4175599,
+      "time": "2026-12-05T02:43:43Z",
+      "query": "生活"
+    },
+    {
+      "id": "2127706437279457677",
+      "url": "https://x.com/guchiyan26/status/2127706437279457677",
+      "handle": "guchiyan26",
+      "text": "なんでそんな言い方すんの？って人ばっかだな\n強い言葉きらいなんだよ疲れるから",
+      "likes": 155034,
+      "rts": 9827,
+      "replies": 169,
+      "views": 6516186,
+      "time": "2026-12-01T10:08:40Z",
+      "query": "生活"
+    },
+    {
+      "id": "2127698868334911518",
+      "url": "https://x.com/yaetan1224/status/2127698868334911518",
+      "handle": "yaetan1224",
+      "text": "お母さんから「電車で1番前には並ばないようにね」ってLINEきた…全国の母親が思ってるんだろうな…",
+      "likes": 335615,
+      "rts": 23257,
+      "replies": 586,
+      "views": 15350261,
+      "time": "2026-12-01T09:38:35Z",
+      "query": "生活"
+    }
+  ]
+}
