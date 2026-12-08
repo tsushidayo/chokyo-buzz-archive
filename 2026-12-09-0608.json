@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "音楽",
+  "genres": [
+    "音楽"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-08T21:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2130407641998614835",
+      "url": "https://x.com/KEYTOLIT_UM/status/2130407641998614835",
+      "handle": "KEYTOLIT_UM",
+      "text": "「グッド！モーニング」\nありがとうございました💫\n\n#KEYTOLIT #キテレツCDデビュー",
+      "likes": 1997,
+      "rts": 512,
+      "replies": 5,
+      "views": 14218,
+      "time": "2026-12-08T21:02:17Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2130391975476232690",
+      "url": "https://x.com/EBiDAN_official/status/2130391975476232690",
+      "handle": "EBiDAN_official",
+      "text": "／\n🕛今夜18:30〜生放送⚡️\nフジテレビ系「2026 FNS歌謡祭 第2夜」\nタイムテーブル解禁！\n＼\n\n⏰19時〜\nサンリオキャラクター大賞TOP7\n× カワイイ選抜\nEBiDAN選抜メンバーの参加決定！\n\n⏰20時頃〜\nEBiDAN「Yes! 東京」\n選抜チームでパフォーマンスします🦐\n\n東京都港区台場えぐいッス〜⁉️\n\n※生放送のため、時間が変動する可能性がございます。\n\n🔗番組HP\nhttps://t.co/KDQb41N9WP\n\n@fns_kayousai\n#Yes_FNS歌謡祭\n#FNS歌謡祭\n#EBiDAN",
+      "likes": 2902,
+      "rts": 478,
+      "replies": 6,
+      "views": 48791,
+      "time": "2026-12-08T20:00:02Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2130404939902128392",
+      "url": "https://x.com/TravisJapan_cr/status/2130404939902128392",
+      "handle": "TravisJapan_cr",
+      "text": "⋮ 📺今夜!! ⋯\n\n12月9日(水)18:30〜\nフジテレビ「2026 FNS歌謡祭 第二夜」 に出演!!\n\n🕓１時頃〜\n🎵SAYONARAベイベー\n🎤加藤ミリヤ×松田元太・松倉海斗\n\n4th Album #JewelryBasket のリード曲\n「POP STAR」も披露します💎\n\n一緒に盛り上がりましょう🕺🏻\nhttps://fujitv.co.jp/FNS/\n\n#FNS歌謡祭 @fns_kayousai\n#トラジャ #TravisJapan #トラジャ担のPOPSTAR\n※生放送により変更になる可能性があります",
+      "likes": 720,
+      "rts": 228,
+      "replies": 4,
+      "views": 10588,
+      "time": "2026-12-08T20:51:33Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2130393225428889986",
+      "url": "https://x.com/genjibu_sdr/status/2130393225428889986",
+      "handle": "genjibu_sdr",
+      "text": "★#EBiDAN 出演 フジテレビ系「2026 FNS 歌謡祭 第2夜」\nタイムテーブル解禁\n\n◼︎19時頃〜\nサンリオキャラクター大賞TOP7\n× カワイイ選抜として #武藤潤 が出演させて頂きます！\n\n◼︎20時頃〜\nEBiDAN「Yes! 東京」\n\n【放送日時】\n本日18:30〜放送\n※生放送のため、時間が変動する可能性がございます。\n\n▼番組HP\nhttps://t.co/sMcvl0Wwt3\n\n@fns_kayousai\n#Yes_FNS歌謡祭\n#FNS歌謡祭",
+      "likes": 2578,
+      "rts": 454,
+      "replies": 4,
+      "views": 41271,
+      "time": "2026-12-08T20:05:00Z",
+      "query": "音楽"
+    }
+  ]
+}
