@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T06:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130542481586725202",
+      "url": "https://x.com/shirakamifubuki/status/2130542481586725202",
+      "handle": "shirakamifubuki",
+      "text": "今日はシルクソング予定です⸜(* ̗꙳ ̗* )⸝",
+      "likes": 633,
+      "rts": 104,
+      "replies": 107,
+      "views": 21494,
+      "time": "2026-12-09T05:58:05Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2130542389861417029",
+      "url": "https://x.com/netkeiba/status/2130542389861417029",
+      "handle": "netkeiba",
+      "text": "【次走報】\nクロワデュノールはクリスチャン・デムーロ騎手の継続騎乗で有馬記念へ向かいます。\n\n春秋古馬三冠皆勤へ。12月8日、栗東トレセンへ帰廝したとのことです。\nhttps://news.netkeiba.com/?pid=news_view&no=351445&rf=x",
+      "likes": 315,
+      "rts": 102,
+      "replies": 7,
+      "views": 13026,
+      "time": "2026-12-09T05:57:43Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2130541072736796931",
+      "url": "https://x.com/kazamairohach/status/2130541072736796931",
+      "handle": "kazamairohach",
+      "text": "ﾕｷｸﾊﾐｲﾁｬｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧｧﾝ",
+      "likes": 791,
+      "rts": 149,
+      "replies": 48,
+      "views": 19157,
+      "time": "2026-12-09T05:52:29Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2130498420624306560",
+      "url": "https://x.com/YouTubeJapan/status/2130498420624306560",
+      "handle": "YouTubeJapan",
+      "text": "冬が似合いすぎる推しを見せてもらってもいいですか？🎅🎄⛄️🧣",
+      "likes": 3531,
+      "rts": 499,
+      "replies": 622,
+      "views": 437188,
+      "time": "2026-12-09T03:03:00Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2130467468527464586",
+      "url": "https://x.com/711SEJ/status/2130467468527464586",
+      "handle": "711SEJ",
+      "text": "🚨本日最終日！🚨\n\n#ちいかわ オリジナルデザイン\n「光る！ちいかわ まんまる中華まんライト」が当たるキャンペーン開催中🎁\n\n【参加方法】\n❶@711SEJ をフォロー\n❷「 #冬もちいかわとワクワクしよっ 」\n　とコメントをつけてこの投稿を引用ポスト\n\n参加は12/9(水)23:59まで⏰",
+      "likes": 5071,
+      "rts": 2493,
+      "replies": 429,
+      "views": 492037,
+      "time": "2026-12-09T01:00:01Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2130540993678364684",
+      "url": "https://x.com/AZKi_VDiVA/status/2130540993678364684",
+      "handle": "AZKi_VDiVA",
+      "text": "AZKiらしさを詰め込んだステージをお届けします🎤✨\n\n現地チケットの3次抽選受付は12/15まで⚠️\n抽選に申し込める最後のチャンスです‼️\n\nみんなに会えるのを楽しみにしてるね🫶",
+      "likes": 777,
+      "rts": 186,
+      "replies": 42,
+      "views": 15370,
+      "time": "2026-12-09T05:52:11Z",
+      "query": "VTuber"
+    }
+  ]
+}
