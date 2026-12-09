@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T20:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130588512366063778",
+      "url": "https://x.com/kamuy_anime/status/2130588512366063778",
+      "handle": "kamuy_anime",
+      "text": "劇場先行版 アニメ『#ゴールデンカムイ』暴走列車編 特報を公開ッ!!\n\nヤバい奴らの金塊争奪生存競争サバイバル、堂々完結ッ!!\n2027年3月26日(金)の公開を楽しみにお待ちくださいッッ!!!\nhttps://www.youtube.com/watch?v=PnYpJJEDzO8&feature=youtu.be",
+      "likes": 25250,
+      "rts": 10499,
+      "replies": 57,
+      "views": 1219030,
+      "time": "2026-12-09T09:01:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130041697585484252",
+      "url": "https://x.com/RE_hachi1/status/2130041697585484252",
+      "handle": "RE_hachi1",
+      "text": "今作ってるアニメのティザー的なものです",
+      "likes": 32248,
+      "rts": 2657,
+      "replies": 63,
+      "views": 997062,
+      "time": "2026-12-07T20:48:09Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2129895237657174507",
+      "url": "https://x.com/HuI4L4TYWq88899/status/2129895237657174507",
+      "handle": "HuI4L4TYWq88899",
+      "text": "今年のアニメで1番作画が凄かったシーン絶対これ",
+      "likes": 31493,
+      "rts": 2965,
+      "replies": 72,
+      "views": 1787921,
+      "time": "2026-12-07T11:06:10Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2128945560854151203",
+      "url": "https://x.com/watte2406/status/2128945560854151203",
+      "handle": "watte2406",
+      "text": "アニメすることはめんどくさい",
+      "likes": 20488,
+      "rts": 2411,
+      "replies": 87,
+      "views": 726839,
+      "time": "2026-12-04T20:12:30Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2128413219404583351",
+      "url": "https://x.com/akutan_bot/status/2128413219404583351",
+      "handle": "akutan_bot",
+      "text": "アニメの歴史を変えた進撃の巨人の「伝説の18秒」\n\n#このシーンが神すぎて溺愛してる",
+      "likes": 8690,
+      "rts": 866,
+      "replies": 38,
+      "views": 1815952,
+      "time": "2026-12-03T08:57:10Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130560084111692171",
+      "url": "https://x.com/anime120963/status/2130560084111692171",
+      "handle": "anime120963",
+      "text": "マジでアニメ史に残したい神シーン\n制作会社がボンズで良かった...",
+      "likes": 5561,
+      "rts": 631,
+      "replies": 4,
+      "views": 306712,
+      "time": "2026-12-09T07:08:02Z",
+      "query": "アニメ"
+    }
+  ]
+}
