@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T13:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2130649309876224206",
+      "url": "https://x.com/Ryosuke_Storm/status/2130649309876224206",
+      "handle": "Ryosuke_Storm",
+      "text": "❖━━━━━━━❖\n      12/14 21:00\nMVプレミア公開決定\n❖━━━━━━━❖\n\nはかなくも、強く、美しい。\n冬にぴったりなミディアムバラード。\n\n2人のハーモニーと表情が生み出す、\n美しいMVをお楽しみに！\n\n▼プレミア公開ページOPEN\nhttps://www.youtube.com/watch?v=DDuNMxDZ0l4&feature=youtu.be\n\n#RyosukeYamada_and_JEONGHAN\n#RyosukeYamada #JEONGHAN\n#HeySɑyJUMP #SEVENTEEN",
+      "likes": 2576,
+      "rts": 725,
+      "replies": 9,
+      "views": 22059,
+      "time": "2026-12-09T13:02:35Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130648870174826792",
+      "url": "https://x.com/SixTONES_SME/status/2130648870174826792",
+      "handle": "SixTONES_SME",
+      "text": "／\n新曲「バディーズ」\n配信リリース決定🎉\n＼\n\nこのあと12月10日(木)0時より、各種配信サービスにて、フジテレビ系ドラマ\n『#ハボウの轍（わだち）\n　公安調査官・テロを防ぐ公務員』主題歌の「バディーズ」を配信開始🎶️🎶\nお楽しみに！🎶\n\n💿6th Album「I'MMA」詳細&ご予約はこちら\n▶https://t.co/Yz4Lcywm6f\n\n#SixTONES_バディーズ\n#SixTONES_IMMA",
+      "likes": 11302,
+      "rts": 3037,
+      "replies": 24,
+      "views": 88619,
+      "time": "2026-12-09T13:00:50Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130648789673230752",
+      "url": "https://x.com/Stray_Kids_JP/status/2130648789673230752",
+      "handle": "Stray_Kids_JP",
+      "text": "Stray Kids JAPAN 4th Mini Album『SUIATSU』\n\nSUIATSU MV Behind Photos 1\n\nアルバム発売から2週間、\nたくさんの愛と応援をありがとうございます📣💞\n\nSTAYへの感謝の気持ちを込めて、\nMV撮影中のスキズをお届けします😘📸\n\n🎥 Music Video\nhttps://www.youtube.com/watch?v=vNpbvIU1kWg&feature=youtu.be\n\n🎧 Listen to “SUIATSU” now!\nhttps://t.co/D3JBCAGYxL\n\n#StrayKids\n#スキズ\n#スキズ_4th_Mini\n#JAPAN_4th_Mini_Album\n#SKZ_SUIATSU",
+      "likes": 3043,
+      "rts": 913,
+      "replies": 13,
+      "views": 48202,
+      "time": "2026-12-09T13:00:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130648674799645179",
+      "url": "https://x.com/genjibu_sdr/status/2130648674799645179",
+      "handle": "genjibu_sdr",
+      "text": "【LIVE】「#ラブリーズン」\n───•⋅⊱❫♥❪⊰⋅•───\n\n2026年11月11日開催\n#原因は自分にある。「ラブリーズン」リリース記念フリーライブより\n「ラブリーズン」のライブ映像を公開。\n\nhttps://www.youtube.com/watch?v=-Of8jeQ_6s8&feature=youtu.be",
+      "likes": 4961,
+      "rts": 1475,
+      "replies": 3,
+      "views": 43617,
+      "time": "2026-12-09T13:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130648668839792905",
+      "url": "https://x.com/sd_bt/status/2130648668839792905",
+      "handle": "sd_bt",
+      "text": "＼ありがとうございました！／\n\nフジテレビ系「2026 FNS歌謡祭 第2夜」\n\nご覧いただきありがとうございました！✨\n\nEBiDANとして「Yes! 東京」\n超特急として「ガチ夢中！」を開露いたしました！\n\n@fns_kayousai\n#夢中に幸あれ超特急\n#Yes_FNS歌謡祭\n#FNS歌謡祭\n#EBiDAN",
+      "likes": 7334,
+      "rts": 1878,
+      "replies": 13,
+      "views": 53172,
+      "time": "2026-12-09T13:00:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
