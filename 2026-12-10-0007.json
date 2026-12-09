@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T15:07:18.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210720,
+      "rts": 20705,
+      "replies": 119,
+      "views": 3696882,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "生活"
+    },
+    {
+      "id": "2130463251498676255",
+      "url": "https://x.com/shiromurasaki_/status/2130463251498676255",
+      "handle": "shiromurasaki_",
+      "text": "好きな女性がいるのですが、彼女のことをふと思い浮かべて読書が途切れる時が、どうにも幸せです",
+      "likes": 126193,
+      "rts": 7262,
+      "replies": 107,
+      "views": 2368137,
+      "time": "2026-12-09T00:43:15Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 193009,
+      "rts": 33741,
+      "replies": 340,
+      "views": 8148333,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "生活"
+    },
+    {
+      "id": "2128436082383729034",
+      "url": "https://x.com/boketezizou/status/2128436082383729034",
+      "handle": "boketezizou",
+      "text": "『東京湾に沈めるぞ』の\n別の都道府県版を教えてください。",
+      "likes": 37364,
+      "rts": 3108,
+      "replies": 2698,
+      "views": 7350125,
+      "time": "2026-12-03T10:28:01Z",
+      "query": "生活"
+    }
+  ]
+}
