@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T02:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 206871,
+      "rts": 20357,
+      "replies": 117,
+      "views": 3616205,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192821,
+      "rts": 33713,
+      "replies": 339,
+      "views": 8123542,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130476320203391367",
+      "url": "https://x.com/KEYTOLIT_UM/status/2130476320203391367",
+      "handle": "KEYTOLIT_UM",
+      "text": "🪭このあと！\n\n📱電波ジャック⚡️\n日テレ系「DayDay.」\nhttps://www.ntv.co.jp/dayday/\n\n本日最後の情報番組出演です!!\nぜひ覧ください🌤️\n\n#KEYTOLIT_キテルヤツ #キテレツCDデビュー @ntv_DayDay",
+      "likes": 2734,
+      "rts": 444,
+      "replies": 7,
+      "views": 42937,
+      "time": "2026-12-09T01:35:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130482566641901618",
+      "url": "https://x.com/SixTONES_SME/status/2130482566641901618",
+      "handle": "SixTONES_SME",
+      "text": "／\nSixTONESメンバーセレクトぷれいりスト🎧️🎶\n＼\n\n森本慎太郎の選んだ”ぷれいりスト”全6曲を公開！\nぜひお聴きください✨️\n\n▼森本慎太郎「音を楽しむプレイリスト」はこちら\nhttps://sixtones.lnk.to/Morimoto_playlist\n\n▼サブスク配信リンク一覧はこちら\nhttps://sixtones.lnk.to/ArtistAW\n\n#SixTONES_全曲配信\n#ストストぷれいりスト",
+      "likes": 2828,
+      "rts": 516,
+      "replies": 6,
+      "views": 28902,
+      "time": "2026-12-09T02:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130475022208680230",
+      "url": "https://x.com/poke_times/status/2130475022208680230",
+      "handle": "poke_times",
+      "text": "˗ˏˉˋ 配信開始！ ˎˊ˗\n\n*।ॵ୨୧┈┈┈┈┈┈┈┈୨୧*।ॵ\n有料追加コンテンツ\n『ぽこ あ ポケモン\nエキスパンションパス』\n\n第2弾\n「どきどきデコレーション」\n*।ॵ୨୧┈┈┈┈┈┈┈┈୨୧*।ॵ\n\nhttps://www.pocoapokemon.jp/dlc/ja/2nd/ \n#ぽこあポケモンエキスパンションパス",
+      "likes": 1754,
+      "rts": 684,
+      "replies": 0,
+      "views": 90216,
+      "time": "2026-12-09T01:30:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
