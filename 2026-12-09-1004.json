@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T01:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 206106,
+      "rts": 20302,
+      "replies": 116,
+      "views": 3603851,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129909838671175814",
+      "url": "https://x.com/2pfiz/status/2129909838671175814",
+      "handle": "2pfiz",
+      "text": "つかれちゃったね、よしよし",
+      "likes": 41909,
+      "rts": 8245,
+      "replies": 56,
+      "views": 677590,
+      "time": "2026-12-07T12:04:12Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192800,
+      "rts": 33711,
+      "replies": 339,
+      "views": 8121842,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128537913071894843",
+      "url": "https://x.com/takatotakato141/status/2128537913071894843",
+      "handle": "takatotakato141",
+      "text": "#キングギドラ\n#イラスト\n\n冬の静電気\nドアノブのやっていいことの範疇超えてる！！",
+      "likes": 176952,
+      "rts": 33838,
+      "replies": 336,
+      "views": 4928520,
+      "time": "2026-12-03T17:12:39Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129755867121922317",
+      "url": "https://x.com/Ne_Yadonnn/status/2129755867121922317",
+      "handle": "Ne_Yadonnn",
+      "text": "はじめてのイッツアスモールワールドに目を輝かせる赤ちゃん",
+      "likes": 144973,
+      "rts": 5200,
+      "replies": 173,
+      "views": 7095715,
+      "time": "2026-12-07T01:52:22Z",
+      "query": "日常"
+    }
+  ]
+}
