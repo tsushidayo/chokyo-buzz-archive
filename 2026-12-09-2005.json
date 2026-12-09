@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T11:05:23.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130611456475623466",
+      "url": "https://x.com/momonosekaiii/status/2130611456475623466",
+      "handle": "momonosekaiii",
+      "text": "拒否柴と逆さ柴を同時に見たい方へ",
+      "likes": 2265,
+      "rts": 235,
+      "replies": 22,
+      "views": 15515,
+      "time": "2026-12-09T10:32:10Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130592962598052197",
+      "url": "https://x.com/akarusugiwww/status/2130592962598052197",
+      "handle": "akarusugiwww",
+      "text": "飲むヨーグルト買ったつもりが\n牛乳を買ってしまって萎え",
+      "likes": 3047,
+      "rts": 565,
+      "replies": 337,
+      "views": 25052,
+      "time": "2026-12-09T09:18:41Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130565588187816192",
+      "url": "https://x.com/asakonishida/status/2130565588187816192",
+      "handle": "asakonishida",
+      "text": "お弁当屋さんにて\n私「お願いしたお弁当できてますか〜」\nおばちゃん「お客様、ご注文のカニクリームコロッケですが…」\n「あ、欠品？」\n「いえ、揚げてる最中にさきほど爆発しまして」\n「爆発」\n「爆発した分の揚げ直し少々お時間かかりますがよろしいですか」\n「よろしくです」",
+      "likes": 3680,
+      "rts": 595,
+      "replies": 23,
+      "views": 282462,
+      "time": "2026-12-09T07:29:54Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130577423834259539",
+      "url": "https://x.com/irim_jp/status/2130577423834259539",
+      "handle": "irim_jp",
+      "text": "草",
+      "likes": 10624,
+      "rts": 1508,
+      "replies": 33,
+      "views": 220312,
+      "time": "2026-12-09T08:16:56Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130515814319259709",
+      "url": "https://x.com/amagumo_metal/status/2130515814319259709",
+      "handle": "amagumo_metal",
+      "text": "台湾人のかたが緒方恵美さんのポストのコメ欄で「一番許せないのは平和を声高に叫びながら加害者の明らかな悪行には目をつぶり、そのくせ台湾人にはそれを飲み込めと迫ること」と。\n\n日本の反戦界隈は見透かされている。",
+      "likes": 17883,
+      "rts": 4054,
+      "replies": 48,
+      "views": 389579,
+      "time": "2026-12-09T04:12:07Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130496808342421798",
+      "url": "https://x.com/n9vqr/status/2130496808342421798",
+      "handle": "n9vqr",
+      "text": "ネッ友は1年関係続けばいい方",
+      "likes": 23645,
+      "rts": 2651,
+      "replies": 82,
+      "views": 1048152,
+      "time": "2026-12-09T02:56:36Z",
+      "query": "日常"
+    }
+  ]
+}
