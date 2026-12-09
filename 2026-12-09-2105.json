@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T12:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210518,
+      "rts": 20681,
+      "replies": 119,
+      "views": 3687312,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130588283931361359",
+      "url": "https://x.com/Cho_KaguyaHime/status/2130588283931361359",
+      "handle": "Cho_KaguyaHime",
+      "text": "かぐや・彩葉・ヤチヨに\n歌ってほしい曲教えて🐰🦊🐙",
+      "likes": 16879,
+      "rts": 3456,
+      "replies": 1121,
+      "views": 395316,
+      "time": "2026-12-09T09:00:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも･･･？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71420,
+      "rts": 32300,
+      "replies": 413,
+      "views": 4232046,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130617875983708554",
+      "url": "https://x.com/gaku_fushimi/status/2130617875983708554",
+      "handle": "gaku_fushimi",
+      "text": "咎人初歌ってみた聴いてくれてありがとうございました！\n「もっと光を」を歌わせて頂けたことも、刀也さんと一緒に歌えたこと嬉しかったし、一緒に収録してるとき楽しくてしょうがなかったのを今でも覚えてます。\n\nまだまだオレたちは進んでいくのでこれからも咎人をよろしくお願いします。",
+      "likes": 9974,
+      "rts": 3324,
+      "replies": 275,
+      "views": 99507,
+      "time": "2026-12-09T10:57:41Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130601930758205813",
+      "url": "https://x.com/sorehatigauy/status/2130601930758205813",
+      "handle": "sorehatigauy",
+      "text": "ももきゅんが相葉くんにツインテールアタック\nしやがったwwwwwwww\n\n#FNS歌謡祭 #櫻井もも",
+      "likes": 5187,
+      "rts": 300,
+      "replies": 11,
+      "views": 339351,
+      "time": "2026-12-09T09:54:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130632255324508324",
+      "url": "https://x.com/tokino_sora/status/2130632255324508324",
+      "handle": "tokino_sora",
+      "text": "ぬをー(１╤⚪︎╤)",
+      "likes": 651,
+      "rts": 118,
+      "replies": 137,
+      "views": 13359,
+      "time": "2026-12-09T11:54:49Z",
+      "query": "エンタメ"
+    }
+  ]
+}
