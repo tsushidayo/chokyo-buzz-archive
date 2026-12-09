@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T10:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210348,
+      "rts": 20664,
+      "replies": 118,
+      "views": 3679822,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130588283931361359",
+      "url": "https://x.com/Cho_KaguyaHime/status/2130588283931361359",
+      "handle": "Cho_KaguyaHime",
+      "text": "かぐや・彩葉・ヤチヨに\n歌ってほしい曲教えて🐰🦊🐙",
+      "likes": 8564,
+      "rts": 1959,
+      "replies": 635,
+      "views": 174520,
+      "time": "2026-12-09T09:00:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130467468527464586",
+      "url": "https://x.com/711SEJ/status/2130467468527464586",
+      "handle": "711SEJ",
+      "text": "🚨本日最終日！🚨\n\n#ちいかわ オリジナルデザイン\n「光る！ちいかわ まんまる中華まんライト」が当たるキャンペーン開催中🎁\n\n【参加方法】\n❶@711SEJ をフォロー\n❷「 #冬もちいかわとワクワクしよっ 」\n　とコメントをつけてこの投稿を引用ポスト\n\n参加は12/9(水)23:59まで⏰",
+      "likes": 7055,
+      "rts": 3529,
+      "replies": 598,
+      "views": 718206,
+      "time": "2026-12-09T01:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130596720530833618",
+      "url": "https://x.com/shirakamifubuki/status/2130596720530833618",
+      "handle": "shirakamifubuki",
+      "text": "お仕事終わらず💦💦\nもしかすると別の配信ｽﾛｶｽﾃﾞｽ",
+      "likes": 1938,
+      "rts": 236,
+      "replies": 279,
+      "views": 42218,
+      "time": "2026-12-09T09:33:37Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130599584493961635",
+      "url": "https://x.com/fns_kayousai/status/2130599584493961635",
+      "handle": "fns_kayousai",
+      "text": "#FNS歌謡祭\n\n📮 NEXT ARTIST ☞ IMP.\n\nコブクロ小渕健太郎プロデュースの\n珠玉のバラードナンバー❄️❤️\n🎶Period\n\n７人の切ない表情にもご注目ください😊\n\n#IMP",
+      "likes": 3853,
+      "rts": 1222,
+      "replies": 61,
+      "views": 93922,
+      "time": "2026-12-09T09:45:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
