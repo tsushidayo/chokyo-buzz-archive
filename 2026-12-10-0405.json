@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T19:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2130732196185149823",
+      "url": "https://x.com/akagi_wen/status/2130732196185149823",
+      "handle": "akagi_wen",
+      "text": "配信ありがとうございます！！\n\nチームで戦ってる感じが楽しすぎた🤩これがヴァロラントか！！\n詰め込んだことを反復記憶定着させるのでおやすみなさい💤",
+      "likes": 1123,
+      "rts": 186,
+      "replies": 33,
+      "views": 15355,
+      "time": "2026-12-09T18:31:57Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130724642004644070",
+      "url": "https://x.com/YukihanaWamy/status/2130724642004644070",
+      "handle": "YukihanaWamy",
+      "text": "今日は眠れない日",
+      "likes": 1316,
+      "rts": 102,
+      "replies": 194,
+      "views": 19266,
+      "time": "2026-12-09T18:01:56Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130724006630498390",
+      "url": "https://x.com/honmono_ibrahim/status/2130724006630498390",
+      "handle": "honmono_ibrahim",
+      "text": "久々のバロでさび付き過ぎていたそうだそういうゲームだった頑張りましょう",
+      "likes": 1120,
+      "rts": 123,
+      "replies": 34,
+      "views": 31937,
+      "time": "2026-12-09T17:59:24Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130723429557178492",
+      "url": "https://x.com/tikandame/status/2130723429557178492",
+      "handle": "tikandame",
+      "text": "朝が来るのが怖くて仕方ない",
+      "likes": 1185,
+      "rts": 113,
+      "replies": 9,
+      "views": 27677,
+      "time": "2026-12-09T17:57:07Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130710340375859236",
+      "url": "https://x.com/rei_Toya_rei/status/2130710340375859236",
+      "handle": "rei_Toya_rei",
+      "text": "意図せず真っ暗ENDが『もっと光を』とのシナジーを生んでしまった\n\n良ゲーだったので是非その手でプレイしてみてください！\n#剣持刀也生",
+      "likes": 4397,
+      "rts": 1106,
+      "replies": 144,
+      "views": 79271,
+      "time": "2026-12-09T17:05:06Z",
+      "query": "日常"
+    }
+  ]
+}
