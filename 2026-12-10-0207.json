@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-09T17:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210739,
+      "rts": 20711,
+      "replies": 119,
+      "views": 3699505,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130463251498676255",
+      "url": "https://x.com/shiromurasaki_/status/2130463251498676255",
+      "handle": "shiromurasaki_",
+      "text": "好きな女性がいるのですが、彼女のことをふと思い浮かべて読書が途切れる時が、どうにも幸せです",
+      "likes": 142869,
+      "rts": 8281,
+      "replies": 126,
+      "views": 2704062,
+      "time": "2026-12-09T00:43:15Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨🕶️✨🕶️✨🕶️✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨🕶️✨🕶️✨🕶️✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71421,
+      "rts": 32298,
+      "replies": 413,
+      "views": 4235440,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 193015,
+      "rts": 33739,
+      "replies": 341,
+      "views": 8150346,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129153756797534546",
+      "url": "https://x.com/nanase1003y/status/2129153756797534546",
+      "handle": "nanase1003y",
+      "text": "マジで頭悪いやつは英語と数学は点数低くて国語だけは点数高い\nソースは俺",
+      "likes": 87165,
+      "rts": 5030,
+      "replies": 350,
+      "views": 4101979,
+      "time": "2026-12-05T09:59:48Z",
+      "query": "日常"
+    }
+  ]
+}
