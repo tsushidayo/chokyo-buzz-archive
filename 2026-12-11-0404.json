@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-10T19:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2131096034508210403",
+      "url": "https://x.com/sena_asumi/status/2131096034508210403",
+      "handle": "sena_asumi",
+      "text": "ちせまるとチャンピオン！！\nいつも遊んでくれてありがとう🥰\n野生のEL先生遭遇",
+      "likes": 353,
+      "rts": 25,
+      "replies": 6,
+      "views": 10332,
+      "time": "2026-12-10T18:37:43Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130868221528154112",
+      "url": "https://x.com/pekotaro930/status/2130868221528154112",
+      "handle": "pekotaro930",
+      "text": "スパゲッティ​化現象真っ最中の柴犬",
+      "likes": 38128,
+      "rts": 6217,
+      "replies": 30,
+      "views": 1071492,
+      "time": "2026-12-10T03:32:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130678632934932535",
+      "url": "https://x.com/meganesky/status/2130678632934932535",
+      "handle": "meganesky",
+      "text": "今日職場で「ちぃ、おぼえた」って言われたから懐かしすぎて、「フリーレン様、ちょびっツはもう20年以上も前です」って言ったら「それは嘘だよフェルン、その証拠に、ちょびっツより前のレイアースをこの前テレビで見たよ」っていう見事な返し技を食らった…。",
+      "likes": 54170,
+      "rts": 16607,
+      "replies": 69,
+      "views": 2383737,
+      "time": "2026-12-09T14:59:06Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131040905440477223",
+      "url": "https://x.com/shizuwarahinata/status/2131040905440477223",
+      "handle": "shizuwarahinata",
+      "text": "赤ちゃんみたい🥺",
+      "likes": 1611,
+      "rts": 140,
+      "replies": 3,
+      "views": 12235,
+      "time": "2026-12-10T14:58:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130463251498676255",
+      "url": "https://x.com/shiromurasaki_/status/2130463251498676255",
+      "handle": "shiromurasaki_",
+      "text": "好きな女性がいるのですが、彼女のことをふと思い浮かべて読書が途切れる時が、どうにも幸せです",
+      "likes": 247770,
+      "rts": 15750,
+      "replies": 236,
+      "views": 6192919,
+      "time": "2026-12-09T00:43:15Z",
+      "query": "エンタメ"
+    }
+  ]
+}
