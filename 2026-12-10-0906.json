@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-10T00:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210789,
+      "rts": 20720,
+      "replies": 119,
+      "views": 3703757,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129909838671175814",
+      "url": "https://x.com/2pfiz/status/2129909838671175814",
+      "handle": "2pfiz",
+      "text": "つかれちゃったね、よしよし",
+      "likes": 43264,
+      "rts": 8552,
+      "replies": 58,
+      "views": 702505,
+      "time": "2026-12-07T12:04:12Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130779472735654339",
+      "url": "https://x.com/nino_honmono/status/2130779472735654339",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 30340,
+      "rts": 1319,
+      "replies": 2547,
+      "views": 251144,
+      "time": "2026-12-09T21:39:48Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128991915358208302",
+      "url": "https://x.com/martin40_staff/status/2128991915358208302",
+      "handle": "martin40_staff",
+      "text": "✨😎✨😎✨😎✨\n　#違うそうじゃない\n　GIFスタンプ公開\n✨😎✨😎✨😎✨\n\nGIF検索画面で「鈴木雅之」「違う、そうじゃない」と検索すると🔍\n動画のスタンプがご使用いただけます！\n\n検索すると他にもスタンプが出てくるかも・・・？\nぜひGIFスタンプを使ってたくさん投稿してください👀\n\n#鈴木雅之",
+      "likes": 71421,
+      "rts": 32296,
+      "replies": 413,
+      "views": 4237446,
+      "time": "2026-12-04T23:16:42Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130614631555318113",
+      "url": "https://x.com/towanokanae1984/status/2130614631555318113",
+      "handle": "towanokanae1984",
+      "text": "自衛隊隊員死亡の遺族の会見中止になりました。圧力でもなんでもなく、ルールを守らないフリー記者と弁護士が揉めたらしいです。",
+      "likes": 23691,
+      "rts": 4110,
+      "replies": 111,
+      "views": 1629606,
+      "time": "2026-12-09T10:44:47Z",
+      "query": "日常"
+    }
+  ]
+}
