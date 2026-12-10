@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-10T08:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130934679759180136",
+      "url": "https://x.com/suisei_submati/status/2130934679759180136",
+      "handle": "suisei_submati",
+      "text": "マリカ練習するならリスケしたやつやろうよ😡と言われたので合同練習となりそうです🚙💨",
+      "likes": 1372,
+      "rts": 303,
+      "replies": 104,
+      "views": 18367,
+      "time": "2026-12-10T07:56:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210851,
+      "rts": 20732,
+      "replies": 119,
+      "views": 3709894,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 193032,
+      "rts": 33757,
+      "replies": 343,
+      "views": 8161515,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130871070752424095",
+      "url": "https://x.com/ktrsngofficial/status/2130871070752424095",
+      "handle": "ktrsngofficial",
+      "text": "【😉質問大募集😊】\nYouTubeで質問コーナーします！\n香取慎吾への質問\nそして再始動したYouTubeへのご要望を大募集します！！\nこのXのリプ欄に今日18時までに、ドシドシ送ってください！\n100個答える⁈ます🫢",
+      "likes": 5178,
+      "rts": 991,
+      "replies": 2163,
+      "views": 115847,
+      "time": "2026-12-10T03:43:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130867601849061522",
+      "url": "https://x.com/akindosushiroco/status/2130867601849061522",
+      "handle": "akindosushiroco",
+      "text": "／\n#スシロー × #可愛そうに！\nコラボ大好評開催中🥰🥵💛\n＼\n\n抽選で20名さまにデジタルお食事券が当たる🎁\n\n1⃣ @akindosushiroco をフォロー📲\n2⃣この投稿をいいね❤＆リポスト🔁\n\n🎀詳細はこちら：https://www.akindo-sushiro.co.jp/campaign/detail.php?id=4515\n\n#スシロー可愛そうにコラボ",
+      "likes": 8414,
+      "rts": 9015,
+      "replies": 59,
+      "views": 119967,
+      "time": "2026-12-10T03:30:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129796349701009770",
+      "url": "https://x.com/yubais/status/2129796349701009770",
+      "handle": "yubais",
+      "text": "タイムマシンがあったら伊能忠敬に衛星写真を見せて「合ってたよ」って褒めたい",
+      "likes": 193410,
+      "rts": 7585,
+      "replies": 130,
+      "views": 4097169,
+      "time": "2026-12-07T04:33:14Z",
+      "query": "エンタメ"
+    }
+  ]
+}
