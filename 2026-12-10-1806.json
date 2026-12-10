@@ -1,0 +1,136 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-10T09:06:43.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 10,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210854,
+      "rts": 20734,
+      "replies": 119,
+      "views": 3710678,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130871070752424095",
+      "url": "https://x.com/ktrsngofficial/status/2130871070752424095",
+      "handle": "ktrsngofficial",
+      "text": "【😉質問大募集😊】\nYouTubeで質問コーナーします！\n香取慎吾への質問\nそして再始動したYouTubeへのご要望を大募集します！！\nこのXのリプ欄に今日18時までに、ドシドシ送ってください！\n100個答える⁈ます🫢",
+      "likes": 5781,
+      "rts": 1088,
+      "replies": 2626,
+      "views": 130796,
+      "time": "2026-12-10T03:43:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130938084351156238",
+      "url": "https://x.com/momosuzunene/status/2130938084351156238",
+      "handle": "momosuzunene",
+      "text": "日本食が美味しすぎて涙止まらん😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭",
+      "likes": 3045,
+      "rts": 267,
+      "replies": 213,
+      "views": 45394,
+      "time": "2026-12-10T08:10:04Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130463251498676255",
+      "url": "https://x.com/shiromurasaki_/status/2130463251498676255",
+      "handle": "shiromurasaki_",
+      "text": "好きな女性がいるのですが、彼女のことをふと思い浮かべて読書が途切れる時が、どうにも幸せです",
+      "likes": 183915,
+      "rts": 10849,
+      "replies": 178,
+      "views": 3594837,
+      "time": "2026-12-09T00:43:15Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129909838671175814",
+      "url": "https://x.com/2pfiz/status/2129909838671175814",
+      "handle": "2pfiz",
+      "text": "つかれちゃったね、よしよし",
+      "likes": 43301,
+      "rts": 8557,
+      "replies": 58,
+      "views": 705465,
+      "time": "2026-12-07T12:04:12Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130696953969471705",
+      "url": "https://x.com/fujiokashin00/status/2130696953969471705",
+      "handle": "fujiokashin00",
+      "text": "コピー猫。トナー不足",
+      "likes": 101397,
+      "rts": 11413,
+      "replies": 80,
+      "views": 2016832,
+      "time": "2026-12-09T16:11:54Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130814759121592755",
+      "url": "https://x.com/tyomateee2/status/2130814759121592755",
+      "handle": "tyomateee2",
+      "text": "可愛すぎる寝相の猫",
+      "likes": 2079,
+      "rts": 161,
+      "replies": 3,
+      "views": 39807,
+      "time": "2026-12-10T00:00:01Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128476042583273680",
+      "url": "https://x.com/yokarebing/status/2128476042583273680",
+      "handle": "yokarebing",
+      "text": "父「寝るぞ！」\n猫「ピャーッ(拒否)」",
+      "likes": 38714,
+      "rts": 2619,
+      "replies": 7,
+      "views": 392799,
+      "time": "2026-12-03T13:06:48Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130865884466225631",
+      "url": "https://x.com/piennekomint/status/2130865884466225631",
+      "handle": "piennekomint",
+      "text": "さわんなの気分^._.^\uaa66",
+      "likes": 3140,
+      "rts": 230,
+      "replies": 22,
+      "views": 26589,
+      "time": "2026-12-10T03:23:11Z",
+      "query": "日常"
+    },
+    {
+      "id": "2128811827115307046",
+      "url": "https://x.com/cutest_animal1/status/2128811827115307046",
+      "handle": "cutest_animal1",
+      "text": "猫の家族の輪に入りたいワンちゃん",
+      "likes": 5303,
+      "rts": 508,
+      "replies": 58,
+      "views": 242113,
+      "time": "2026-12-04T11:21:05Z",
+      "query": "日常"
+    }
+  ]
+}
