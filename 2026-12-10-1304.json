@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-10T04:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210814,
+      "rts": 20725,
+      "replies": 119,
+      "views": 3706901,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130871070752424095",
+      "url": "https://x.com/ktrsngofficial/status/2130871070752424095",
+      "handle": "ktrsngofficial",
+      "text": "【😉質問大募集😊】\nYouTubeで質問コーナーします！\n香取慎吾への質問\nそして再始動したYouTubeへのご要望を大募集します！！\nこのXのリプ欄に今日18時までに、ドシドシ送ってください！\n100個答える⁈ます🤪",
+      "likes": 1276,
+      "rts": 343,
+      "replies": 663,
+      "views": 17763,
+      "time": "2026-12-10T03:43:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130463251498676255",
+      "url": "https://x.com/shiromurasaki_/status/2130463251498676255",
+      "handle": "shiromurasaki_",
+      "text": "好きな女性がいるのですが、彼女のことをふと思い浮かべて読書が途切れる時が、どうにも幸せです",
+      "likes": 170006,
+      "rts": 9950,
+      "replies": 165,
+      "views": 3250805,
+      "time": "2026-12-09T00:43:15Z",
+      "query": "日常"
+    },
+    {
+      "id": "2129909838671175814",
+      "url": "https://x.com/2pfiz/status/2129909838671175814",
+      "handle": "2pfiz",
+      "text": "つかれちゃったね、よしよし",
+      "likes": 43282,
+      "rts": 8555,
+      "replies": 58,
+      "views": 703847,
+      "time": "2026-12-07T12:04:12Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130829853410685385",
+      "url": "https://x.com/McDonaldsJapan/status/2130829853410685385",
+      "handle": "McDonaldsJapan",
+      "text": "あなたならどれを持っていく？\n\nこの投稿に【#マイメロディ・クロミとハッピーホリデー】とA〜Dのどれかをつけて本日中にリプライすると、抽選で50名様に＜マイメロディ・クロミ オリジナルマックカード1,000円分＞をプレゼント！",
+      "likes": 2314,
+      "rts": 985,
+      "replies": 3879,
+      "views": 204940,
+      "time": "2026-12-10T01:00:00Z",
+      "query": "日常"
+    },
+    {
+      "id": "2130807303737913647",
+      "url": "https://x.com/Taiga_Kaminaga/status/2130807303737913647",
+      "handle": "Taiga_Kaminaga",
+      "text": "たいっへんに大寝坊おおやらかし。\nほんっまに、おはよあ。\n\nごめん！！！！！",
+      "likes": 9235,
+      "rts": 587,
+      "replies": 339,
+      "views": 128216,
+      "time": "2026-12-09T23:30:24Z",
+      "query": "日常"
+    }
+  ]
+}
