@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-11T18:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2131371590327890264",
+      "url": "https://x.com/nhk_news/status/2131371590327890264",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\n防衛費　来年度からの５年間で６６．３兆円　２０３１年度ＧＤＰの３％　高市首相が表明(21:52)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 814,
+      "rts": 713,
+      "replies": 147,
+      "views": 229841,
+      "time": "2026-12-11T12:52:40Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2131336777785118987",
+      "url": "https://x.com/jijicom/status/2131336777785118987",
+      "handle": "jijicom",
+      "text": "【速報】消費税減税法案が参院特別委員会で否決された\nhttps://www.jiji.com/jc/article?k=2026121101339&g=flash\n\n#時事通信 #ニュース #時事ドットコム #速報",
+      "likes": 994,
+      "rts": 380,
+      "replies": 27,
+      "views": 93602,
+      "time": "2026-12-11T10:34:20Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2131373912059703345",
+      "url": "https://x.com/rockfish31/status/2131373912059703345",
+      "handle": "rockfish31",
+      "text": "防衛費5年66．3兆円　高市首相表明(時事通信)\n#Yahooニュース\nhttps://news.yahoo.co.jp/articles/c3b4f9a37f6cf2d5c1b6acdcb60b9508e25fe65d?source=sns&dv=pc&mid=other&date=20261211&ctg=dom&bt=tw_up \n\n70兆円に届かず決着した。",
+      "likes": 980,
+      "rts": 277,
+      "replies": 36,
+      "views": 207768,
+      "time": "2026-12-11T13:01:54Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2131290460354429158",
+      "url": "https://x.com/nhk_news/status/2131290460354429158",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\n楽天証券　１人につき２０００円相当を支払い　個人情報・資産情報漏えいの２７１万件対象(16:30)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 624,
+      "rts": 425,
+      "replies": 95,
+      "views": 253460,
+      "time": "2026-12-11T07:30:17Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2131263891204378696",
+      "url": "https://x.com/nhk_news/status/2131263891204378696",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\n入管施設で死亡のウィシュマさんめぐる国賠訴訟　国の責任認め賠償命じる判決　名古屋地裁(14:44)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 5569,
+      "rts": 2648,
+      "replies": 341,
+      "views": 1309541,
+      "time": "2026-12-11T05:44:43Z",
+      "query": "ニュース"
+    }
+  ]
+}
