@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-11T04:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2131237243641835895",
+      "url": "https://x.com/denfaminicogame/status/2131237243641835895",
+      "handle": "denfaminicogame",
+      "text": "『崩壊：スターレイル』にティファ参戦！！！『FF7』リメイクシリーズとのコラボが2027年第3四半期に開催へ\nhttps://news.denfaminicogamer.jp/news/2612113l \n\n開拓者や三月なのか、姫子、丹恒ら星穹列車の面々とともに、アニメ調の「ティファ」がお披露目。拳と蹴りで敵をぶっ飛ばす姿が超クール\n#TheGameAwards",
+      "likes": 192,
+      "rts": 68,
+      "replies": 1,
+      "views": 14833,
+      "time": "2026-12-11T03:58:50Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131236408371417323",
+      "url": "https://x.com/houkaistarrail/status/2131236408371417323",
+      "handle": "houkaistarrail",
+      "text": "@FFVIIR_CLOUDさん、そしてプロデューサーの北瀬佳範さん！チーフデザイナー・安承男との楽しいひとときをありがとうございました！\n\n#スターレイルxFF7R",
+      "likes": 1767,
+      "rts": 433,
+      "replies": 0,
+      "views": 94047,
+      "time": "2026-12-11T03:55:30Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131233243919999101",
+      "url": "https://x.com/famitsu/status/2131233243919999101",
+      "handle": "famitsu",
+      "text": "『崩壊：スターレイル』に『FF7』ティファ参戦！　アニメ調のティファがかわいい\nhttps://www.famitsu.com/article/202612/96962",
+      "likes": 413,
+      "rts": 200,
+      "replies": 3,
+      "views": 42421,
+      "time": "2026-12-11T03:42:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131233968729243930",
+      "url": "https://x.com/akirosenthal/status/2131233968729243930",
+      "handle": "akirosenthal",
+      "text": "＼⏰13:00頃～／\nドラトピほんとにきた！\n\n【 ARK】新MAPドラゴントピア！ARKガチ好き勢たちとやる！【ホロライブ/アキロゼ】 \n\n🔻配信🔻\nhttps://www.youtube.com/live/iRFhilXVumQ?si=_QVtMfMEh2cXeg5D\n\n#アキびゅーわるど #ARK",
+      "likes": 794,
+      "rts": 200,
+      "replies": 51,
+      "views": 17926,
+      "time": "2026-12-11T03:45:49Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131237208233476224",
+      "url": "https://x.com/LaplusDarknesss/status/2131237208233476224",
+      "handle": "LaplusDarknesss",
+      "text": "今日は19:00からこれ！\n準備出来てんのか！🫲",
+      "likes": 554,
+      "rts": 106,
+      "replies": 51,
+      "views": 15399,
+      "time": "2026-12-11T03:58:41Z",
+      "query": "エンタメ"
+    }
+  ]
+}
