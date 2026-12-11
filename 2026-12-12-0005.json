@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-11T15:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2131394021268549664",
+      "url": "https://x.com/suisei_hosimati/status/2131394021268549664",
+      "handle": "suisei_hosimati",
+      "text": "いかがでしたか⁉️\n感想聞かせてね☄️✨",
+      "likes": 4129,
+      "rts": 749,
+      "replies": 465,
+      "views": 71701,
+      "time": "2026-12-11T14:21:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131403831548522729",
+      "url": "https://x.com/Stray_Kids_JP/status/2131403831548522729",
+      "handle": "Stray_Kids_JP",
+      "text": "Stray Kids、Amazon Musicにて楽曲解説ボイスを収録した『SUIATSU (Amazon Music Track By Track)』の配信がスタート！\n是非チェックしてください！\n\n🎧 配信はこちら\nhttps://music.amazon.co.jp/albums/B0HVJ3ZZNC?ref_=dmm_art_osm_straykidstxt\n\n#StrayKids\n#スキズ\n#スキズ_4th_Mini\n#JAPAN_4th_Mini_Album\n#SKZ_SUIATSU\n@amazonmusicjp",
+      "likes": 945,
+      "rts": 190,
+      "replies": 2,
+      "views": 35935,
+      "time": "2026-12-11T15:00:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131403634483265790",
+      "url": "https://x.com/Cho_KaguyaHime/status/2131403634483265790",
+      "handle": "Cho_KaguyaHime",
+      "text": "⁺₊✩┈┈┈ ⛩️ ┈┈┈✩₊⁺\n\n   VRツクヨミワールド\n 　　本日オープン！\n\n⁺₊✩┈┈┈┈┈┈┈┈✩₊⁺\n\n仮想空間・ツクヨミを再現した\nVRツクヨミワールドがオープン⛩️\nツクヨミの世界を楽しもう！\n\n▽リプライからワールドに行く\n\n#ツクヨミ感謝祭",
+      "likes": 1197,
+      "rts": 604,
+      "replies": 10,
+      "views": 28161,
+      "time": "2026-12-11T15:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131403634462392447",
+      "url": "https://x.com/utapri_LE/status/2131403634462392447",
+      "handle": "utapri_LE",
+      "text": "✼••┈┈┈┈┈┈┈┈┈┈┈┈••✼\n \n  Today is our 2.5th anniversary！\n\n✼••┈┈┈┈┈┈┈┈┈┈┈┈••✼\n\n「うたの☆プリンスさまっ♪ LIVE EMOTION」が\n本日、2.5周年を迎えました♪\n\nこれからも #ライエモ をよろしくお願いいたします！\n\n#ライエモアニバーサリー",
+      "likes": 1199,
+      "rts": 791,
+      "replies": 0,
+      "views": 15352,
+      "time": "2026-12-11T15:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131403254009569760",
+      "url": "https://x.com/shirakamifubuki/status/2131403254009569760",
+      "handle": "shirakamifubuki",
+      "text": "おつこぉーん！\nゆるーく色々雑談ありがとうございました！！！\nキツネノウタゲのお話とかも出来て楽しかったです✨\nこれからも作詞頑張りたいです👀👑🦊",
+      "likes": 782,
+      "rts": 169,
+      "replies": 256,
+      "views": 24067,
+      "time": "2026-12-11T14:58:29Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131395458522288420",
+      "url": "https://x.com/iLiFE_wakaba/status/2131395458522288420",
+      "handle": "iLiFE_wakaba",
+      "text": "リリイベ ありがとうございました👒♡\nみんなたくさんCDをありがとう⋆🐾° たくさんの人が見に来てくれてとっても嬉しくて幸せだよ💿˙⋆✮\n当たらなかった人もいたと思うんだけど、会いに来てくれてありがとう( ´ ޸. .޸ )はやくきみと話せますように！！\nあと関係ないんだけど、今日めっちゃ可愛かった気がするႨ ʶˆ ە ˆʶ Ⴈ マスカラやめてから調子いいかもしれない、、たくさん褒めてくれてありがとう💝",
+      "likes": 1044,
+      "rts": 55,
+      "replies": 82,
+      "views": 16350,
+      "time": "2026-12-11T14:27:31Z",
+      "query": "エンタメ"
+    }
+  ]
+}
