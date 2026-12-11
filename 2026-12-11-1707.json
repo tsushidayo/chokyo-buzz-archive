@@ -1,0 +1,77 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ・ゲーム",
+  "genres": [
+    "アニメ",
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-11T08:07:08.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2131298192482566318",
+      "url": "https://x.com/nijisanji_app/status/2131298192482566318",
+      "handle": "nijisanji_app",
+      "text": "【Standard Goods Vol.10 グッズ 販売開始！】\n\n#にじストア にて『Standard Goods Vol.10』グッズの販売を開始いたしました！\n\n商品ページ▼\nhttps://shop.nijisanji.jp/TAG_1314",
+      "likes": 569,
+      "rts": 58,
+      "replies": 1,
+      "views": 46772,
+      "time": "2026-12-11T08:01:01Z",
+      "query": "アニメ・ゲーム"
+    },
+    {
+      "id": "2131297959832895873",
+      "url": "https://x.com/uma_musu/status/2131297959832895873",
+      "handle": "uma_musu",
+      "text": "【競馬場コラボ情報！】\nウマ娘 プリティーダービー×ウィナーズレディコラボ in #中山競馬場 が開催決定！\n\n12月26日(土)9～12レース、27日(日)8～12レースのウィナーズサークルで行われる記念撮影に、#ウマ娘 キャストが #中山馬主協会 のウィナーズレディとして特別出走します！",
+      "likes": 987,
+      "rts": 374,
+      "replies": 4,
+      "views": 39692,
+      "time": "2026-12-11T08:00:05Z",
+      "query": "アニメ・ゲーム"
+    },
+    {
+      "id": "2131297950118924699",
+      "url": "https://x.com/bungosd_anime/status/2131297950118924699",
+      "handle": "bungosd_anime",
+      "text": "【十周年記念企画】 \nアニメ「文豪ストレイドッグス」十周年記念\n春河３５描き下ろしイラストシリーズ\n 「Space a la mode篇」公開！ \n商品ラインナップの解禁・ご予約開始は\n2026年12月16日(水)17時を予定しています。お楽しみに。\n #bungosd",
+      "likes": 803,
+      "rts": 316,
+      "replies": 5,
+      "views": 10989,
+      "time": "2026-12-11T08:00:03Z",
+      "query": "アニメ・ゲーム"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210909,
+      "rts": 20734,
+      "replies": 121,
+      "views": 3723412,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "アニメ・ゲーム"
+    },
+    {
+      "id": "2131297937343033563",
+      "url": "https://x.com/Nichijo_Gumi/status/2131297937343033563",
+      "handle": "Nichijo_Gumi",
+      "text": "今回は普段と違う日常組による\"検証企画\"!\n\n酔いMAXの「バッドコンディション」で\n用意された\"脱出ゲーム\"に挑戦します!\n\nそれじゃあ、乾杯!!!!\n\n本編\n∟https://www.youtube.com/watch?v=gm02426m4cA&feature=youtu.be",
+      "likes": 1184,
+      "rts": 294,
+      "replies": 16,
+      "views": 14881,
+      "time": "2026-12-11T08:00:00Z",
+      "query": "アニメ・ゲーム"
+    }
+  ]
+}
