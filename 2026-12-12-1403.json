@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T05:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2131609713406280134",
+      "url": "https://x.com/Rou_2434/status/2131609713406280134",
+      "handle": "Rou_2434",
+      "text": "にじクアドラ本番。\nhttps://www.youtube.com/live/W3zhSjIqnLE",
+      "likes": 3506,
+      "rts": 1185,
+      "replies": 99,
+      "views": 47989,
+      "time": "2026-12-12T04:38:53Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131609008683491416",
+      "url": "https://x.com/Show_SylveSTAR/status/2131609008683491416",
+      "handle": "Show_SylveSTAR",
+      "text": "たくさんたくさん聴いてくださりありがとうございます。",
+      "likes": 4556,
+      "rts": 816,
+      "replies": 89,
+      "views": 49609,
+      "time": "2026-12-12T04:36:05Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131607513472839724",
+      "url": "https://x.com/Fuwa_Minato/status/2131607513472839724",
+      "handle": "Fuwa_Minato",
+      "text": "ええ昼でんな👶✨",
+      "likes": 4904,
+      "rts": 700,
+      "replies": 193,
+      "views": 72953,
+      "time": "2026-12-12T04:30:09Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131602856243519892",
+      "url": "https://x.com/Kanae_2434/status/2131602856243519892",
+      "handle": "Kanae_2434",
+      "text": "いよいよ本番～！！勝つぞ～！！ | #にじクアドラ【にじさんじ/叶】 https://www.youtube.com/live/9pSSEN_6fM8?si=RK5LggjH2_qX4GxR @YouTubeより",
+      "likes": 3284,
+      "rts": 598,
+      "replies": 86,
+      "views": 107009,
+      "time": "2026-12-12T04:11:38Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131601095835460087",
+      "url": "https://x.com/akagi_wen/status/2131601095835460087",
+      "handle": "akagi_wen",
+      "text": "【本日の配信連絡】\n14:00ごろスタート！！\n✅️タイトル\n【VALORANT】本番！チーム葛葉！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】\n\n待機所⬇️\nhttps://www.youtube.com/live/6wDoBZazcrc?si=Qef23DoBht4a2WiR @YouTubeより",
+      "likes": 4269,
+      "rts": 916,
+      "replies": 74,
+      "views": 59532,
+      "time": "2026-12-12T04:04:39Z",
+      "query": "VTuber"
+    }
+  ]
+}
