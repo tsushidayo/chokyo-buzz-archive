@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T15:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2131766059241980353",
+      "url": "https://x.com/j_nakama_w7_3/status/2131766059241980353",
+      "handle": "j_nakama_w7_3",
+      "text": "今日も一緒の時間を過ごしてくれてありがとう！\n\nおやすみになられる方は、おやすみなさい。\n\n…これ、言ってみたかった(*´-`)笑\n\nそして、私はおやすみになる方なので。\n\nおやすみー！！\n\n#なかベイ",
+      "likes": 894,
+      "rts": 197,
+      "replies": 128,
+      "views": 10005,
+      "time": "2026-12-12T15:00:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131766053370003552",
+      "url": "https://x.com/nijisanji_app/status/2131766053370003552",
+      "handle": "nijisanji_app",
+      "text": "【#四季凪アキラ オリジナル楽曲デジタル配信開始】\n\n四季凪アキラ(@Shikinagi_2434)2曲目のオリジナル楽曲「DEADLOCK」が、\n本日12/13(日)0:00より各種音楽配信サービスにて配信開始しました。\n\n▼配信ページはこちら\nhttps://linkco.re/Hrdd98s1\n\n▼MVはこちら\nhttps://www.youtube.com/watch?v=B7HtefB_Tg0&feature=youtu.be",
+      "likes": 1743,
+      "rts": 552,
+      "replies": 1,
+      "views": 64306,
+      "time": "2026-12-12T15:00:08Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131766051033788460",
+      "url": "https://x.com/mahoyaku_info/status/2131766051033788460",
+      "handle": "mahoyaku_info",
+      "text": "❄️Happy Birthday❄️\n\n本日12月13日は、ブラッドリーの誕生日🌙\n\n「今夜は随分気前よく酌してくれたな。俺を酔わせてどうするつもりだ？」\n「……はは！　冗談だよ。この一杯くらい、別にどうってことねえ」\n「だがまあ、てめえが夜通し付き合うってなら、本気で酔っちまうかもな」\n\n#まほやく",
+      "likes": 1025,
+      "rts": 517,
+      "replies": 2,
+      "views": 16018,
+      "time": "2026-12-12T15:00:07Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131765519548395534",
+      "url": "https://x.com/morohashi_sana/status/2131765519548395534",
+      "handle": "morohashi_sana",
+      "text": "NHK総合「#Venue101」\nラスノいかがでしたか？❄️🤍\n\nこれ聴くと冬になったなぁと…。",
+      "likes": 1714,
+      "rts": 288,
+      "replies": 63,
+      "views": 12896,
+      "time": "2026-12-12T14:58:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131765448157130768",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2131765448157130768",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "みんなで未公開シーンみよー (^^) \n #サクサクヒムヒム",
+      "likes": 2122,
+      "rts": 378,
+      "replies": 160,
+      "views": 39344,
+      "time": "2026-12-12T14:57:43Z",
+      "query": "エタメ"
+    },
+    {
+      "id": "2131765261397372939",
+      "url": "https://x.com/shuntakondo_/status/2131765261397372939",
+      "handle": "shuntakondo_",
+      "text": "#Venue101 ありがとうございました！\n\nY東のサムネでesが鼻にぶっ刺さってたのでアピールしときました。",
+      "likes": 2824,
+      "rts": 595,
+      "replies": 4,
+      "views": 19764,
+      "time": "2026-12-12T14:56:59Z",
+      "query": "エンタメ"
+    }
+  ]
+}
