@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T01:05:38.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210895,
+      "rts": 20736,
+      "replies": 121,
+      "views": 3730553,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131350697497251900",
+      "url": "https://x.com/ichikawa_zoo/status/2131350697497251900",
+      "handle": "ichikawa_zoo",
+      "text": "職員みな、言葉になりません。\n\nパンチ。\n最後までがんばったね。\n今はただ安らかにお眠りください。\n\n皆様。\nこれまでのパンチへの激励や応援、\n本当に本当にありがとうございました。\n\n明日12/12(土)、園内に献花台を設置します。\n\n#市川市動植物園",
+      "likes": 184855,
+      "rts": 17236,
+      "replies": 5241,
+      "views": 6309037,
+      "time": "2026-12-11T11:29:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129909838671175814",
+      "url": "https://x.com/2pfiz/status/2129909838671175814",
+      "handle": "2pfiz",
+      "text": "つかれちゃったね、よしよし",
+      "likes": 43281,
+      "rts": 8547,
+      "replies": 58,
+      "views": 714099,
+      "time": "2026-12-07T12:04:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131361441924170178",
+      "url": "https://x.com/newsnews_today/status/2131361441924170178",
+      "handle": "newsnews_today",
+      "text": "パンチ君『みんな、バイバイ👋』",
+      "likes": 31517,
+      "rts": 4177,
+      "replies": 133,
+      "views": 741881,
+      "time": "2026-12-11T12:12:21Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130463251498676255",
+      "url": "https://x.com/shiromurasaki_/status/2130463251498676255",
+      "handle": "shiromurasaki_",
+      "text": "好きな女性がいるのですが、彼女のことをふと思い浮かべて読書が途切れる時が、どうにも幸せです",
+      "likes": 279726,
+      "rts": 18158,
+      "replies": 258,
+      "views": 8351166,
+      "time": "2026-12-09T00:43:15Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131507355380838866",
+      "url": "https://x.com/nino_honmono/status/2131507355380838866",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 31223,
+      "rts": 1324,
+      "replies": 2487,
+      "views": 271656,
+      "time": "2026-12-11T21:52:09Z",
+      "query": "エンタメ"
+    }
+  ]
+}
