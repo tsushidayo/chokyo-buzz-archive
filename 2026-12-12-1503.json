@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T06:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2130268654118080666",
+      "url": "https://x.com/anime_nanashi/status/2130268654118080666",
+      "handle": "anime_nanashi",
+      "text": "放送禁止用語(ピー音)を連発するアニメ",
+      "likes": 4786,
+      "rts": 356,
+      "replies": 27,
+      "views": 321433,
+      "time": "2026-12-08T11:50:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130993368876626228",
+      "url": "https://x.com/8101919abc/status/2130993368876626228",
+      "handle": "8101919abc",
+      "text": "00年代の児童向けアニメで重い話はこれ",
+      "likes": 26878,
+      "rts": 3845,
+      "replies": 103,
+      "views": 3829757,
+      "time": "2026-12-10T11:49:45Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131595301018574891",
+      "url": "https://x.com/pandorobo_anime/status/2131595301018574891",
+      "handle": "pandorobo_anime",
+      "text": "˗ˋʿ🎄クリスマスデジタルコンテンツ配布🎁ˎˊ˗ \n\nアニメ『#パンどろぼう』\nクリスマスイラストを使用したデジタルコンテンツを配布🍞✨\n\n・アイコン\n・ヘッダー\n\nダウンロードしてぜひご使用ください📱\n\nhttps://pandorobo-anime.com\n#アニメパンどろぼう",
+      "likes": 1323,
+      "rts": 165,
+      "replies": 3,
+      "views": 28111,
+      "time": "2026-12-12T03:41:37Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131584845222490503",
+      "url": "https://x.com/aonohako_PR/status/2131584845222490503",
+      "handle": "aonohako_PR",
+      "text": "TVアニメ『#アオのハコ』Season2\n第35話「ふたりきり」\n\nあす12/13(日)ごご4時30分から\nTBS系28局にて全国同時放送！\n\n#アニハコ",
+      "likes": 1456,
+      "rts": 183,
+      "replies": 4,
+      "views": 39217,
+      "time": "2026-12-12T03:00:04Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131584838385987940",
+      "url": "https://x.com/bclover_PR/status/2131584838385987940",
+      "handle": "bclover_PR",
+      "text": "＼＼🍀本日放送 🍀／／\n\nTVアニメ「#ブラッククローバー」2nd Season\n📖第11話『相棒』\n\n本日12/12(土)23:00から\nテレ東系列ほかにて放送開始！📺\n\n▼あらすじはこちら\nhttps://bclover.jp/story/index.php\n\nぜひお見逃しなく！\n\n#ブラクロ",
+      "likes": 1090,
+      "rts": 191,
+      "replies": 4,
+      "views": 42226,
+      "time": "2026-12-12T03:00:03Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131192246854967391",
+      "url": "https://x.com/kusuriya_PR/status/2131192246854967391",
+      "handle": "kusuriya_PR",
+      "text": "＼ᐜ 今夜21時～放送！ ᐟ／\n📺金曜ロードショー\n「薬屋のひとりごと 偽りの妃と最後の舞台」\n\u2800\nTVアニメ第2期2クール目の\nお話を中心とした特別編集版を放送！\nラストシーンに繋がる新規映像は必見✨\n\u2800\n劇場版の公開＆第3期の放送と合わせて\nお楽しみください🍃",
+      "likes": 12969,
+      "rts": 2542,
+      "replies": 30,
+      "views": 769710,
+      "time": "2026-12-11T01:00:01Z",
+      "query": "アニメ"
+    }
+  ]
+}
