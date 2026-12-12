@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T12:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2131228524359077930",
+      "url": "https://x.com/fromsoftware_pr/status/2131228524359077930",
+      "handle": "fromsoftware_pr",
+      "text": "新作アクションゲーム『ARMORED CORE PRISONER’S VIGIL』を発表いたしました。2027年発売予定です。ご期待いただければ幸いです。",
+      "likes": 193167,
+      "rts": 85489,
+      "replies": 1774,
+      "views": 8082217,
+      "time": "2026-12-11T03:24:11Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2131363604700209648",
+      "url": "https://x.com/uma_musu/status/2131363604700209648",
+      "handle": "uma_musu",
+      "text": "【トレーナーの皆さまへ】\nメンテナンスにより長らくお待たせしまい、申し訳ございません。\n現在もサービス再開に向け、鋭意復旧作業を行っております。\nサービス再開まで今しばらくお待ちいただけますようお願い申し上げます。\n\nそんな中ではありますが、お待ちいただいている間、少しでも「ウマ娘」の世界を楽しんでいただける企画を明日よりお届けしてまいります！\n\n#ウマ娘 #ゲームウマ娘",
+      "likes": 48699,
+      "rts": 12805,
+      "replies": 559,
+      "views": 2243947,
+      "time": "2026-12-11T12:20:56Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2129157234160754870",
+      "url": "https://x.com/furukawakeigame/status/2129157234160754870",
+      "handle": "furukawakeigame",
+      "text": "伸びるプリンを食べるゲームを作りました\n#gamedev #ゲーム制作",
+      "likes": 19828,
+      "rts": 3126,
+      "replies": 99,
+      "views": 690795,
+      "time": "2026-12-05T10:13:37Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2129124367321997724",
+      "url": "https://x.com/shogo_oomori/status/2129124367321997724",
+      "handle": "shogo_oomori",
+      "text": "〇ックスしないと部屋から出られないゲームを作りました\n#ゲーム制作 #gamedev",
+      "likes": 3120,
+      "rts": 554,
+      "replies": 118,
+      "views": 1529129,
+      "time": "2026-12-05T08:03:01Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2131720642160689491",
+      "url": "https://x.com/Show_SylveSTAR/status/2131720642160689491",
+      "handle": "Show_SylveSTAR",
+      "text": "21:30~ 最近話題のゲームをプレイさせていただきます。\nhttps://www.youtube.com/live/oh6NeC5FH-U?feature=share",
+      "likes": 3064,
+      "rts": 878,
+      "replies": 93,
+      "views": 58450,
+      "time": "2026-12-12T11:59:41Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2131716266062995671",
+      "url": "https://x.com/Otojya/status/2131716266062995671",
+      "handle": "Otojya",
+      "text": "21時から！！！\n\n散々撃ちまくったし\n今度はのんびり夜釣りでも...\n【Mourning Tide】禁断の海域で釣りをするホラーゲーム【弟者】\nhttps://www.youtube.com/live/2NqXBm5ueV0",
+      "likes": 702,
+      "rts": 70,
+      "replies": 23,
+      "views": 30299,
+      "time": "2026-12-12T11:42:17Z",
+      "query": "ゲーム"
+    }
+  ]
+}
