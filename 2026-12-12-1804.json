@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2131664007929221285",
+      "url": "https://x.com/kazamairohach/status/2131664007929221285",
+      "handle": "kazamairohach",
+      "text": "▶️恋愛サーキュレーション\n\n                    \\ せーのっ /\n\nfull💚 https://www.youtube.com/watch?si=MbL4IULm2IdUBgCw&v=vkTPo4gYHqc&feature=youtu.be\n\n#物語シリーズ #SSholoX\n#holoXmonogatari #ホロライブ",
+      "likes": 2961,
+      "rts": 869,
+      "replies": 145,
+      "views": 39665,
+      "time": "2026-12-12T08:14:38Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131584002884845842",
+      "url": "https://x.com/rai_173/status/2131584002884845842",
+      "handle": "rai_173",
+      "text": "本日の配信！配信開始時間は未定\n#にじクアドラ 本番うおおおおおおおお\n\n【 VALORANT 】TEAM KANAE HONBAN w / 叶 3, かなっつ, ソフィア 3, Rei73【 伊波ライ / にじさんじ 】 https://www.youtube.com/live/RDRh6tNDa10?si=4R-P9SyF3qSTVBfz @YouTubeより",
+      "likes": 5918,
+      "rts": 902,
+      "replies": 126,
+      "views": 93320,
+      "time": "2026-12-12T02:56:43Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131601095835460087",
+      "url": "https://x.com/akagi_wen/status/2131601095835460087",
+      "handle": "akagi_wen",
+      "text": "【本日の配信連絡】\n14:00ごろスタート！！\n✅️タイトル\n【VALORANT】本番！チーム葛葉！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】\n\n待機所⬇️\nhttps://www.youtube.com/live/6wDoBZazcrc?si=Qef23DoBht4a2WiR @YouTubeより",
+      "likes": 6662,
+      "rts": 1143,
+      "replies": 80,
+      "views": 149451,
+      "time": "2026-12-12T04:04:39Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2131403341452489055",
+      "url": "https://x.com/mizumiya_su/status/2131403341452489055",
+      "handle": "mizumiya_su",
+      "text": "【メン限】しゅぴ通信2年💙飲酒雑談〜❕【水宮枢／ホロライブ】 https://www.youtube.com/live/CL5yqEyd8wY?si=Vx6-qIMhCPWVtx7x @YouTubeより\n\n本日22時30〜はこちら！",
+      "likes": 1610,
+      "rts": 299,
+      "replies": 75,
+      "views": 39073,
+      "time": "2026-12-11T14:58:50Z",
+      "query": "VTuber"
+    }
+  ]
+}
