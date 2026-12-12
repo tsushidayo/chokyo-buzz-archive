@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-12T08:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2131660527420235794",
+      "url": "https://x.com/Blue_ArchiveJP/status/2131660527420235794",
+      "handle": "Blue_ArchiveJP",
+      "text": "【大決戦・予告】\n2026年12月16日(水)11:00より、大決戦「市街地戦・KAITEN FX Mk.0」を開幕します！\n今回難易度「Torment」に挑戦できる防御タイプは「軽装備」と「弾力装甲」になります。\n生徒さん達と力を合わせて、強大なBOSSに挑みましょう！\n#ブルアカ",
+      "likes": 453,
+      "rts": 133,
+      "replies": 1,
+      "views": 37235,
+      "time": "2026-12-12T08:00:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131660477021454590",
+      "url": "https://x.com/Stray_Kids_JP/status/2131660477021454590",
+      "handle": "Stray_Kids_JP",
+      "text": "Stray Kids JAPAN 4th Mini Album『SUIATSU』\n\nシリアルナンバー応募特典の受付は明日まで！\nお忘れなく✍️✔️\n\n📅 応募期間\n11/24(火)10:00〜12/13(日)23:59\n\n#StrayKids\n#スキズ\n#スキズ_4th_Mini\n#JAPAN_4th_Mini_Album\n#SKZ_SUIATSU",
+      "likes": 844,
+      "rts": 166,
+      "replies": 0,
+      "views": 31228,
+      "time": "2026-12-12T08:00:36Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210887,
+      "rts": 20733,
+      "replies": 121,
+      "views": 3733591,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129455802318565725",
+      "url": "https://x.com/jadsan012/status/2129455802318565725",
+      "handle": "jadsan012",
+      "text": "ババアのことをBBAと書くことがあるけどこれは\nBeautiful（美しく）\nBrilliant（輝いて）\nAgeless（年齢にとらわれない）\nの略です。\nこれからはジジイのこともGGIと表記しましょう。これは\nGentle（紳士で）\nGorgeous（魅力的で）\nIntelligent（知的）\nの略です。\n歳をとるほどに魅力的になろうよ。",
+      "likes": 192990,
+      "rts": 33758,
+      "replies": 344,
+      "views": 8187141,
+      "time": "2026-12-06T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131647904691708388",
+      "url": "https://x.com/tsunomakiwatame/status/2131647904691708388",
+      "handle": "tsunomakiwatame",
+      "text": "おはよおおおおおおおおおお！！！！！",
+      "likes": 1738,
+      "rts": 138,
+      "replies": 381,
+      "views": 26459,
+      "time": "2026-12-12T07:10:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131586564061069396",
+      "url": "https://x.com/Robuste_Facteur/status/2131586564061069396",
+      "handle": "Robuste_Facteur",
+      "text": "おはようございます。\nお布団が俺を離してくれませんでした。\n本当にあるんですね。\n不思議。",
+      "likes": 8319,
+      "rts": 583,
+      "replies": 196,
+      "views": 69625,
+      "time": "2026-12-12T03:06:54Z",
+      "query": "エンタメ"
+    }
+  ]
+}
