@@ -1,0 +1,136 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-13T14:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 10,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210870,
+      "rts": 20727,
+      "replies": 124,
+      "views": 3744708,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132113503783694780",
+      "url": "https://x.com/nogizaka46/status/2132113503783694780",
+      "handle": "nogizaka46",
+      "text": "【ブログ更新 奥田いろは】 皆様へ\nhttps://www.nogizaka46.com/s/n46/diary/detail/105086?ima=0044\n#乃木坂46 #奥田いろは",
+      "likes": 2390,
+      "rts": 808,
+      "replies": 74,
+      "views": 109627,
+      "time": "2026-12-13T14:00:46Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132113373211095180",
+      "url": "https://x.com/ABCDYY/status/2132113373211095180",
+      "handle": "ABCDYY",
+      "text": "悪魔降臨【VCR STRY】\nhttps://www.twitch.tv/crazyraccoonyy",
+      "likes": 461,
+      "rts": 154,
+      "replies": 14,
+      "views": 15519,
+      "time": "2026-12-13T14:00:15Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131965170234867870",
+      "url": "https://x.com/888cha/status/2131965170234867870",
+      "handle": "888cha",
+      "text": "ド山奥なんだけど、ねこいた🐱",
+      "likes": 43103,
+      "rts": 3530,
+      "replies": 54,
+      "views": 761341,
+      "time": "2026-12-13T04:11:21Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132104536693342710",
+      "url": "https://x.com/mikoto_miko11/status/2132104536693342710",
+      "handle": "mikoto_miko11",
+      "text": "公式配信ありがとう〜！\n\nビンゴも撮れ高も取れない男でした😢",
+      "likes": 1701,
+      "rts": 240,
+      "replies": 174,
+      "views": 14140,
+      "time": "2026-12-13T13:25:08Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132111484230787514",
+      "url": "https://x.com/ktrsngofficial/status/2132111484230787514",
+      "handle": "ktrsngofficial",
+      "text": "会いたい\n会えたらすかさずスマホ出して写真撮ってココにアップするから #メシドラ って付けて😉",
+      "likes": 1761,
+      "rts": 428,
+      "replies": 140,
+      "views": 21008,
+      "time": "2026-12-13T13:52:45Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132072010167759309",
+      "url": "https://x.com/onechance_aruwa/status/2132072010167759309",
+      "handle": "onechance_aruwa",
+      "text": "言って良いことと丸いチョコがあるよ。",
+      "likes": 8754,
+      "rts": 865,
+      "replies": 12,
+      "views": 161190,
+      "time": "2026-12-13T11:15:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131886823462867347",
+      "url": "https://x.com/famima_now/status/2131886823462867347",
+      "handle": "famima_now",
+      "text": "🍙🍙最終日🍙🍙\n#大谷選手MVOP受賞 を記念しておむすび引換券を\n🕳4万名様にプレゼント🎁\n\n1）@famima_nowをフォロー\n2）この投稿をリポストして画像から応募！\n\nWチャンスはサイトをチェック！",
+      "likes": 7270,
+      "rts": 40782,
+      "replies": 12826,
+      "views": 705566,
+      "time": "2026-12-12T23:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132102684224442632",
+      "url": "https://x.com/shoji_1000/status/2132102684224442632",
+      "handle": "shoji_1000",
+      "text": "「写真撮ってー」って言ってくるから\n撮っただけだし😙\n\n#千鳥の鬼レンチャン\n#鬼レンチャン庄司",
+      "likes": 1416,
+      "rts": 76,
+      "replies": 11,
+      "views": 58353,
+      "time": "2026-12-13T13:17:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132113386884505865",
+      "url": "https://x.com/jr_official_X/status/2132113386884505865",
+      "handle": "jr_official_X",
+      "text": "明日の朝08:00から放送の\n『 #ラヴィット！ 』に #ACEes より\n#浮所飛貴 がVTR出演します🐰🧡\n\nこのシーズンにしか楽しめない❄️💭\n\" ディズニー・クリスマス \"のパレードやフードを中心にお届け🎄🎁\n\nぜひご覧ください☀️",
+      "likes": 1049,
+      "rts": 267,
+      "replies": 6,
+      "views": 23455,
+      "time": "2026-12-13T14:00:18Z",
+      "query": "エンタメ"
+    }
+  ]
+}
