@@ -1,0 +1,77 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-13T13:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132098519079223350",
+      "url": "https://x.com/Kaida_Haru/status/2132098519079223350",
+      "handle": "Kaida_Haru",
+      "text": "【Portal2】緋八、おれたちやれるよな？【甲斐田晴/にじさんじ】 https://www.youtube.com/live/JWg_fyOxiFI?si=uXDHe3mrlfrqiwam @YouTubeより \n\nはじまる！！",
+      "likes": 1136,
+      "rts": 342,
+      "replies": 28,
+      "views": 28255,
+      "time": "2026-12-13T13:01:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132098461394731070",
+      "url": "https://x.com/KEYTOLIT_UM/status/2132098461394731070",
+      "handle": "KEYTOLIT_UM",
+      "text": "＼ 🎬YouTube UPDATE! ／\n\nKEY TO LIT【アイドル誌振り返り】トンデモ回答に一同大赤面🥺\n🔑 https://www.youtube.com/watch?v=UsvxTqSr680&feature=youtu.be\n\n#KEYTOLIT #きてれちゅーぶ",
+      "likes": 2043,
+      "rts": 548,
+      "replies": 1,
+      "views": 28350,
+      "time": "2026-12-13T13:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132098195446698385",
+      "url": "https://x.com/uni_mafumafu/status/2132098195446698385",
+      "handle": "uni_mafumafu",
+      "text": "平成グッズ紹介のコーナー！　#そまうさの生放送\n#そまうさの生放送\nhttps://twitcasting.tv/uni_mafumafu/?m844049268&src=movie",
+      "likes": 1725,
+      "rts": 567,
+      "replies": 66,
+      "views": 55100,
+      "time": "2026-12-13T12:59:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132095736213029323",
+      "url": "https://x.com/milk_info/status/2132095736213029323",
+      "handle": "milk_info",
+      "text": "❤️‍🔥❤️‍🔥❤️‍🔥\nM!LK ARENA TOUR 2026-2027「シャカリキレボリューション」\n愛知公演2日目！\nご来場くださったみ！るきーずのみなさま、\n1部2部ともに、たくさんの声援をありがとうございました!!!!!
+\nNEXT⇨⇨⇨大阪公演❣️\n#シャカレボ #MILK",
+      "likes": 13267,
+      "rts": 2029,
+      "replies": 30,
+      "views": 117082,
+      "time": "2026-12-13T12:50:10Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132089123683094793",
+      "url": "https://x.com/furu_fururu/status/2132089123683094793",
+      "handle": "furu_fururu",
+      "text": "2026最強位になることができました！\n\n本当に奇跡的な優勝で感無量です。\n\n今後は最強位の名に恥じない麻雀を打てるよう精進いたします。\n\n沢山の応援本当にありがとうございました！",
+      "likes": 5279,
+      "rts": 737,
+      "replies": 492,
+      "views": 58672,
+      "time": "2026-12-13T12:23:54Z",
+      "query": "エンタメ"
+    }
+  ]
+}
