@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-13T18:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132166131683299352",
+      "url": "https://x.com/hakuikoyori/status/2132166131683299352",
+      "handle": "hakuikoyori",
+      "text": "怠惰の罪を懺悔したのでしっかりプランクやりました(᠁ •  ̫ •`᠁)\n\nおやすみ助手くん💗\nまた明日だっ🌟",
+      "likes": 549,
+      "rts": 79,
+      "replies": 92,
+      "views": 16583,
+      "time": "2026-12-13T17:29:54Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132165450993934539",
+      "url": "https://x.com/kuromu_yano/status/2132165450993934539",
+      "handle": "kuromu_yano",
+      "text": "のんびり。また始まりましたなと🎅🎅🎅\nあんたたち遅くまでお付き合いありがちょーー",
+      "likes": 964,
+      "rts": 36,
+      "replies": 14,
+      "views": 17417,
+      "time": "2026-12-13T17:27:11Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132163625930592555",
+      "url": "https://x.com/sena_asumi/status/2132163625930592555",
+      "handle": "sena_asumi",
+      "text": "免許取って、車買って、\nGTAでメカニックになって車のこともっと沢山勉強できて楽しい1日でした。\nいつか自分のもカスタムしたいなぁ🚗³₃",
+      "likes": 1131,
+      "rts": 65,
+      "replies": 35,
+      "views": 21593,
+      "time": "2026-12-13T17:19:56Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132161901509722171",
+      "url": "https://x.com/6_nsuga_/status/2132161901509722171",
+      "handle": "6_nsuga_",
+      "text": "本音はね",
+      "likes": 1286,
+      "rts": 120,
+      "replies": 1,
+      "views": 17887,
+      "time": "2026-12-13T17:13:05Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132161660534276312",
+      "url": "https://x.com/usamirito_power/status/2132161660534276312",
+      "handle": "usamirito_power",
+      "text": "配信あざした！！！\n今日も今日とて鳥肌やばかった！！！\n次最終回だ！！！！楽しみだけどかなすぃ～～～～\nいいゆめみろよ！！！",
+      "likes": 1133,
+      "rts": 160,
+      "replies": 43,
+      "views": 28011,
+      "time": "2026-12-13T17:12:08Z",
+      "query": "VTuber"
+    }
+  ]
+}
