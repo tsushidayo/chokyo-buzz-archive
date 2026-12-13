@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-13T23:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2132243969002348790",
+      "url": "https://x.com/k_r_r_l_l_/status/2132243969002348790",
+      "handle": "k_r_r_l_l_",
+      "text": "寝て起きた！",
+      "likes": 2469,
+      "rts": 612,
+      "replies": 21,
+      "views": 19811,
+      "time": "2026-12-13T22:39:12Z",
+      "query": "生活"
+    },
+    {
+      "id": "2132244132420784535",
+      "url": "https://x.com/Tr0uT_2434/status/2132244132420784535",
+      "handle": "Tr0uT_2434",
+      "text": "お、ちゃんと朝だ\n仕事、頑張ろうねとらぴ\n今日は夜にTRPGぞ〜",
+      "likes": 1480,
+      "rts": 135,
+      "replies": 65,
+      "views": 19323,
+      "time": "2026-12-13T22:39:51Z",
+      "query": "生活"
+    },
+    {
+      "id": "2132243594572607629",
+      "url": "https://x.com/YoshikiOfficial/status/2132243594572607629",
+      "handle": "YoshikiOfficial",
+      "text": "Happy Birthday, HIDE!\n\n俺、昔も今も無茶苦茶なリーダーだよね。\nでも、HIDEはいつもそばにいてくれたね。\n俺は昔から、この世の中を上手に生きられないけど、\n俺たちの素敵なファンがいつも支えてくれてる。\n\nもう少しの間...もう少しの間...\nHIDEの分まで全力で頑張るよ。\nこれからも天国から見守っていてね。\n安らかに眠ってね。\n\nhttps://t.co/3G9hr6Yts7\n\nHappy Birthday, HIDE!\n\nI was a crazy leader back then, and I still am.\nBut you were always by my side.\nI’ve never been very good at finding my way through this world,\nbut our wonderful fans are always there for me.\n\nFor a little while longer... a little while longer...\nI’ll keep giving it my all, for both of us.\n\nPlease keep watching over me from heaven.\nRest in peace.\n\nYOSHIKI 🌹",
+      "likes": 1770,
+      "rts": 387,
+      "replies": 51,
+      "views": 20368,
+      "time": "2026-12-13T22:37:42Z",
+      "query": "生活"
+    },
+    {
+      "id": "2130121035567735121",
+      "url": "https://x.com/spurssanfre/status/2130121035567735121",
+      "handle": "spurssanfre",
+      "text": "彼女からカラオケ行きたいって言われてデカすぎる\n俺クソ歌上手いねん、ほんまにお疲れ様\n惚れ直すどころの騒ぎでは無いよ",
+      "likes": 322753,
+      "rts": 11280,
+      "replies": 150,
+      "views": 19078739,
+      "time": "2026-12-08T02:03:25Z",
+      "query": "生活"
+    },
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210857,
+      "rts": 20727,
+      "replies": 124,
+      "views": 3746819,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "生活"
+    },
+    {
+      "id": "2131658654365741198",
+      "url": "https://x.com/ichikawa_zoo/status/2131658654365741198",
+      "handle": "ichikawa_zoo",
+      "text": "中の人こと課長の安永です。\n\n本日、二度にわたりメディアの囲み取材に応じ、\nパンチの死に至った経緯や園の対応について\nご説明させていただきました。\n\n園の運営に関する責任は、私にあります。\n皆様のご意見をしっかり受け止め、\n皆様に説明してまいります。\n\n#市川市動植物園",
+      "likes": 66108,
+      "rts": 3574,
+      "replies": 5308,
+      "views": 5814436,
+      "time": "2026-12-12T07:53:22Z",
+      "query": "生活"
+    }
+  ]
+}
