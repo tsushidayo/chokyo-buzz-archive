@@ -1,0 +1,52 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "スポーツ",
+  "genres": [
+    "スポーツ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-13T06:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 3,
+  "posts": [
+    {
+      "id": "2131992114477334848",
+      "url": "https://x.com/netkeiba/status/2131992114477334848",
+      "handle": "netkeiba",
+      "text": "【#有馬記念】\nマスカレードボールはルメール騎手とコンビ継続\n\nhttps://news.netkeiba.com/?pid=news_view&no=351985&rf=x",
+      "likes": 397,
+      "rts": 145,
+      "replies": 1,
+      "views": 14252,
+      "time": "2026-12-13T05:58:25Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2131991996470583454",
+      "url": "https://x.com/prompt_fmarinos/status/2131991996470583454",
+      "handle": "prompt_fmarinos",
+      "text": "𝗙𝗨𝗟𝗟 𝗧𝗜𝗠𝗘\n\n明治安田 J1リーグ 第19節 \n横浜F･マリノス 1-0 V･ファーレン長崎\n\n#fmarinos｜#Jリーグ｜#UFAS",
+      "likes": 988,
+      "rts": 284,
+      "replies": 40,
+      "views": 13509,
+      "time": "2026-12-13T05:57:57Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2131991980444188939",
+      "url": "https://x.com/DAZN_JPN/status/2131991980444188939",
+      "handle": "DAZN_JPN",
+      "text": "先制は鹿島！\n\nCKから最後はヤン マテウスが流し込む⚽\n前半終了間際に試合を動かす💫\n\n🇯🇵明治安田J1リーグ第19節\n🆚広島×鹿島\n#Jリーグ #だったらDAZN",
+      "likes": 382,
+      "rts": 99,
+      "replies": 0,
+      "views": 21465,
+      "time": "2026-12-13T05:57:53Z",
+      "query": "スポーツ"
+    }
+  ]
+}
