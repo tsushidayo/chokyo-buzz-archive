@@ -1,0 +1,100 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-13T20:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2131713605913743628",
+      "url": "https://x.com/haruharuAniaka2/status/2131713605913743628",
+      "handle": "haruharuAniaka2",
+      "text": "このKeyアニメを知ってる人はどれくらいいるだろうか",
+      "likes": 1860,
+      "rts": 207,
+      "replies": 73,
+      "views": 83406,
+      "time": "2026-12-12T11:31:43Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130268654118080666",
+      "url": "https://x.com/anime_nanashi/status/2130268654118080666",
+      "handle": "anime_nanashi",
+      "text": "放送禁止用語(ピー音)を連発するアニメ",
+      "likes": 4811,
+      "rts": 356,
+      "replies": 27,
+      "views": 323803,
+      "time": "2026-12-08T11:50:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2130560084111692171",
+      "url": "https://x.com/anime120963/status/2130560084111692171",
+      "handle": "anime120963",
+      "text": "マジでアニメ史に残したい神シーン\n制作会社がボンズで良かった...",
+      "likes": 9069,
+      "rts": 1062,
+      "replies": 11,
+      "views": 461628,
+      "time": "2026-12-09T07:08:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131930049003814959",
+      "url": "https://x.com/riririri410/status/2131930049003814959",
+      "handle": "riririri410",
+      "text": "ラブコメ探してます。\nホリミヤみたいなのが見たいです。\nオススメのアニメありますか？",
+      "likes": 2042,
+      "rts": 47,
+      "replies": 118,
+      "views": 595206,
+      "time": "2026-12-13T01:51:47Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131690531272966251",
+      "url": "https://x.com/sitoras1414/status/2131690531272966251",
+      "handle": "sitoras1414",
+      "text": "旧ハンターハンターアニメが至高すぎるから見て",
+      "likes": 3315,
+      "rts": 350,
+      "replies": 7,
+      "views": 108542,
+      "time": "2026-12-12T10:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132174194234507561",
+      "url": "https://x.com/shirakamifubuki/status/2132174194234507561",
+      "handle": "shirakamifubuki",
+      "text": "▂▅▇█▓░(’ω’)░▓█▇▅▂\nあまりにも良すぎる😭🙏🏻✨✨\nついにアニメ化だああああああああ‼️",
+      "likes": 972,
+      "rts": 99,
+      "replies": 53,
+      "views": 45700,
+      "time": "2026-12-13T18:01:56Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132131354896928792",
+      "url": "https://x.com/kiyoshikunanime/status/2132131354896928792",
+      "handle": "kiyoshikunanime",
+      "text": "◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　　　  悪祓士のキヨシくん\n　アニメ化決定ビジュアル解禁映像\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n2026.12.19(SAT) AM11:00に特報解禁！\n　　　 \"来な ぶっ祓ってやるよ\"",
+      "likes": 1522,
+      "rts": 404,
+      "replies": 3,
+      "views": 66959,
+      "time": "2026-12-13T15:11:42Z",
+      "query": "アニメ"
+    }
+  ]
+}
