@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-14T18:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2131731702099902726",
+      "url": "https://x.com/kikikikolo/status/2131731702099902726",
+      "handle": "kikikikolo",
+      "text": "12/12のハラミちゃん青森公演。母と叔母に「特上ハラミチケット」をプレゼントしたのに、チケットに書かれた「S列」が会場に存在せず、席が用意されていませんでした。2人は40分以上、通路で立つか、ステージの端の床に座るしかなく、ようやく追加の椅子が出されました。",
+      "likes": 43965,
+      "rts": 3643,
+      "replies": 163,
+      "views": 15012546,
+      "time": "2026-12-12T12:43:38Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131977403144794548",
+      "url": "https://x.com/elongationist/status/2131977403144794548",
+      "handle": "elongationist",
+      "text": "｢ごめんなさ〜い、最下位はオペラ座のあなた！｣\n\n怪人\n｢うそでしょー！？｣",
+      "likes": 109422,
+      "rts": 9002,
+      "replies": 26,
+      "views": 1931685,
+      "time": "2026-12-13T04:59:57Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2130996775272198642",
+      "url": "https://x.com/omoti_hsn/status/2130996775272198642",
+      "handle": "omoti_hsn",
+      "text": "このgif永遠に見れるくらい好き",
+      "likes": 73781,
+      "rts": 4490,
+      "replies": 78,
+      "views": 1326866,
+      "time": "2026-12-10T12:03:17Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132490797769806133",
+      "url": "https://x.com/donki_donki/status/2132490797769806133",
+      "handle": "donki_donki",
+      "text": "ドンキからのクリスマスプレゼントキャンペーン実施中🎄🎁\n抽選で合計300名様に、情熱価格商品詰め合わせセットをプレゼント✨\n\n【応募方法】\n①@donki_donki をフォロー\n②この投稿をリポスト\n③当選者のみその場でDMが届く\n※12/27(日)まで毎日開催\n※1日目に規約記載",
+      "likes": 1802,
+      "rts": 7890,
+      "replies": 21,
+      "views": 53530,
+      "time": "2026-12-14T15:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132453065165013083",
+      "url": "https://x.com/4RygOC0vJEwjTpl/status/2132453065165013083",
+      "handle": "4RygOC0vJEwjTpl",
+      "text": "高市「報告を受けてない」\n小泉「嘘の報告を受けた」\n\n自衛隊のツートップが揃いも揃って他責かよ。\n\nお　前　ら　一　体　何　の　為　に　存　在　し　て　ん　の　？",
+      "likes": 10421,
+      "rts": 2663,
+      "replies": 57,
+      "views": 66956,
+      "time": "2026-12-14T12:30:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132348372912832922",
+      "url": "https://x.com/satsukikatayama/status/2132348372912832922",
+      "handle": "satsukikatayama",
+      "text": "消費減税法案 参院で可決・成立\n#Yahooニュース\nhttps://news.yahoo.co.jp/pickup/6606197",
+      "likes": 38261,
+      "rts": 5126,
+      "replies": 1576,
+      "views": 900749,
+      "time": "2026-12-14T05:34:03Z",
+      "query": "エンタメ"
+    }
+  ]
+}
