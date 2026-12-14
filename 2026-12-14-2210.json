@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-14T13:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132461866152866077",
+      "url": "https://x.com/info__Johnnys/status/2132461866152866077",
+      "handle": "info__Johnnys",
+      "text": "【12/21 CDTV 3大フェス第2弾 歌唱曲発表】\n\n■Hey! Say! JUMP🆕\n『DEAR MY LOVER』『ウィークエンダー』\n『White Love』『ハニカミ』\n■SixTONES 🆕\n『一秒』『マイオンリー』『Dance Forever』\n■Snow Man🆕\n『グッタイム』『STARS』『BANG!!』\n■Travis Japan🆕\n『陰ニモ日向ニモ』\n■Aぇ! group🆕\n『でこぼこライフ』\n\n■中島健人\n『超☆HENSHIN』\n■King & Prince\n『Waltz for Lily』\n■なにわ男子\n『HARD WORK』\n\n＜冬の名曲カバーライブ！＞\n・King & Prince\n『シンデレラ・クリスマス / KinKi Kids』\n\n#CDTVライブライブ",
+      "likes": 708,
+      "rts": 157,
+      "replies": 1,
+      "views": 17402,
+      "time": "2026-12-14T13:05:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132461488271208762",
+      "url": "https://x.com/onenonly_tokyo/status/2132461488271208762",
+      "handle": "onenonly_tokyo",
+      "text": "／\nTBS系『CDTVライブ！ライブ！クリスマス年間ランキングFes.』出演決定🎉\n＼\n\n#EBiDAN 選抜メンバーでの出演が決定🦐🌟\n\nONE N' ONLYからは #EIKU #HAYATO #NAOYA が出演‼️🐶\n\n『Yes! 東京』を披露します🗼\n\n皆さまぜひ覧ください📺✨\n\n＜OA＞\n12/21(月) 18:00~22:00\n\n[番組HP]\n🔗https://t.co/sq1MBwtzpN\n\n@TBSCDTV\n#CDTVライブライブ\n#ワンエン #ONENONLY",
+      "likes": 2456,
+      "rts": 457,
+      "replies": 3,
+      "views": 29285,
+      "time": "2026-12-14T13:03:32Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132460849738735913",
+      "url": "https://x.com/BEFIRSTofficial/status/2132460849738735913",
+      "handle": "BEFIRSTofficial",
+      "text": "BE:FIRST 'Dance on Christmas'\nfrom TBS系「CDTVライブ！ライブ！」\nhttps://www.youtube.com/watch?v=BKXA1s0fmL0&feature=youtu.be\n\n▼公開期間\n1/11(月)21:59まで\n\n#CDTVライブライブ @TBSCDTV\n#BF_DanceonChristmas #BEFIRST",
+      "likes": 3116,
+      "rts": 962,
+      "replies": 3,
+      "views": 27923,
+      "time": "2026-12-14T13:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132431234944950355",
+      "url": "https://x.com/hochi_giants/status/2132431234944950355",
+      "handle": "hochi_giants",
+      "text": "巨人球団発表\n昨夜帰国した松井秀喜監督は本日夜、米ニューヨークに戻りました",
+      "likes": 8280,
+      "rts": 1136,
+      "replies": 127,
+      "views": 792609,
+      "time": "2026-12-14T11:03:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132429522045911092",
+      "url": "https://x.com/katznor/status/2132429522045911092",
+      "handle": "katznor",
+      "text": "放送事故\n#クロ現 #クローズアップ現代 #NHK",
+      "likes": 1121,
+      "rts": 221,
+      "replies": 29,
+      "views": 175477,
+      "time": "2026-12-14T10:56:31Z",
+      "query": "エンタメ"
+    }
+  ]
+}
