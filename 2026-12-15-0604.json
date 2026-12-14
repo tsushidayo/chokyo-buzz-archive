@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-14T21:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2131350697497251900",
+      "url": "https://x.com/ichikawa_zoo/status/2131350697497251900",
+      "handle": "ichikawa_zoo",
+      "text": "職員みな、言葉になりません。\n\nパンチ。\n最後までがんばったね。\n今はただ安らかにお眠りください。\n\n皆様。\nこれまでのパンチへの激励や応援、\n本当に本当にありがとうございました。\n\n明日12/12(土)、園内に献花台を設置します。\n\n#市川市動植物園",
+      "likes": 234342,
+      "rts": 20670,
+      "replies": 6357,
+      "views": 11043235,
+      "time": "2026-12-11T11:29:39Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2132309614578549057",
+      "url": "https://x.com/boketezizou/status/2132309614578549057",
+      "handle": "boketezizou",
+      "text": "ギリギリ子供につけても許されそうな\n車の名前を教えてください",
+      "likes": 24892,
+      "rts": 1281,
+      "replies": 2854,
+      "views": 10136405,
+      "time": "2026-12-14T03:00:03Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2132581400981205158",
+      "url": "https://x.com/milk_info/status/2132581400981205158",
+      "handle": "milk_info",
+      "text": "【主題歌決定🎉🎉🎉】\n2027年1月17日(日)スタート\nM!LK #佐野勇斗 主演 \n日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』\n\nM!LKの新曲が主題歌に決定しました🎉\n新曲タイトルは『Lie Lie Lie』\n\n初のゴールデン・プライム帯ドラマ主題歌です。\nそしてドラマ初回放送後、1月18日(月)0:00に配信リリースも決定！\n\nドラマと一緒に、新曲『Lie Lie Lie』もお楽しみに！\n\n楽曲詳細はこちら⇩\nhttps://t.co/3WD6ra5Z1r\nドラマ詳細はこちら⇩\nhttps://t.co/H5HgdaftSb\n#MILK_LieLieLie\n#ディアマミー @dearmommy_ntv\n#MILK",
+      "likes": 2365,
+      "rts": 766,
+      "replies": 35,
+      "views": 23538,
+      "time": "2026-12-14T21:00:02Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2132567647133094145",
+      "url": "https://x.com/tsunomakiwatame/status/2132567647133094145",
+      "handle": "tsunomakiwatame",
+      "text": "おはよおおおおおおおおおおお！！！！！",
+      "likes": 1031,
+      "rts": 80,
+      "replies": 210,
+      "views": 19415,
+      "time": "2026-12-14T20:05:22Z",
+      "query": "ニュース"
+    }
+  ]
+}
