@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-14T09:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132400569101013043",
+      "url": "https://x.com/tkrb_ht/status/2132400569101013043",
+      "handle": "tkrb_ht",
+      "text": "(1/2)\n【新刀剣男士 太刀「厳島の友成(いつくしまのともなり)」】\n古備前派の刀工の太刀。\n平家のさるお方が厳島神社へ奉納したことからこの名で呼ばれる。\n友成は備前が誇る日本最古の三名匠から継がれる名。\nそう我が兄様（あにさま）、鶯丸こそ、その頂点。\n#刀剣乱舞 #とうらぶ #新刀剣男士",
+      "likes": 8023,
+      "rts": 5722,
+      "replies": 15,
+      "views": 106628,
+      "time": "2026-12-14T09:01:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132400570514489639",
+      "url": "https://x.com/info__Johnnys/status/2132400570514489639",
+      "handle": "info__Johnnys",
+      "text": "【KEY TO LIT オリコン 初週106万枚】\n\n単独デビューシングル 初の初週ミリオン㊗\n※シングル初週売上枚数 年間1位獲得！\n\n■オリコン初週売上 1,069,046枚\n・12/13付：100,501枚🆕\n\n#KEYTOLIT #KEYTOLIT_キテルヤツ",
+      "likes": 5570,
+      "rts": 2118,
+      "replies": 12,
+      "views": 79997,
+      "time": "2026-12-14T09:01:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132400599119593676",
+      "url": "https://x.com/Vamp_Kuzu/status/2132400599119593676",
+      "handle": "Vamp_Kuzu",
+      "text": "【✂️ショート動画投稿✂️】\n\n【雑談】フランスパンを食すらいじん\nhttps://www.youtube.com/shorts/W3D5VSdbrIg?si=AZRjYnvatgF33VKR\n\n【#にじクアドラ】ポンコツな二段構え\nhttps://www.youtube.com/shorts/Y2t1TSv-6eg?si=br3beYdrTtiRCePX",
+      "likes": 1039,
+      "rts": 122,
+      "replies": 13,
+      "views": 49548,
+      "time": "2026-12-14T09:01:35Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132400571093295349",
+      "url": "https://x.com/tkrb_ht/status/2132400571093295349",
+      "handle": "tkrb_ht",
+      "text": "(2/2)\n【新刀剣男士 太刀「厳島の友成(いつくしまのともなり)」】\n「我、神烏（ごがらす）に導かれここに参りし、友成の太刀。固有の号は持たぬゆえ、厳島の、とでも」(声.橘龍丸)(絵.Izumi)\n#刀剣乱舞 #とうらぶ #新刀剣男士",
+      "likes": 2007,
+      "rts": 1355,
+      "replies": 1,
+      "views": 33106,
+      "time": "2026-12-14T09:01:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132400230561923230",
+      "url": "https://x.com/anime_chiikawa/status/2132400230561923230",
+      "handle": "anime_chiikawa",
+      "text": "⭐️明日放送⭐️\n\nTVアニメちいかわ第137話\n\nフジテレビ系列「めざましテレビ」内にて\n12月15日(火)7時38分ごろ放送予定💕\n\n(放送終了後に「めざましテレビ」のYouTube、FOD、TVerにて1週間限定見逃し配信あり／第1〜5話はしばらくの間無料で配信します)\n\nお楽しみに♪\n\n#アニメちいかわ\n#ちいかわ",
+      "likes": 387,
+      "rts": 59,
+      "replies": 2,
+      "views": 11214,
+      "time": "2026-12-14T09:00:07Z",
+      "query": "エンタメ"
+    }
+  ]
+}
