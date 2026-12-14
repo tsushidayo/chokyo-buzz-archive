@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-14T05:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2132324705495335069",
+      "url": "https://x.com/Genshin_7/status/2132324705495335069",
+      "handle": "Genshin_7",
+      "text": "【Ver.7.3祈願予告 第1期】\n旅人さん、イベント祈願「極夜の明ける時」「星に仕える者」「神鋳賦形」が12月16日に開催されます！\n\n#原神 #天理に反逆を",
+      "likes": 14653,
+      "rts": 4298,
+      "replies": 71,
+      "views": 429234,
+      "time": "2026-12-14T04:00:01Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132309605514436799",
+      "url": "https://x.com/Genshin_7/status/2132309605514436799",
+      "handle": "Genshin_7",
+      "text": "【ショート動画】\n「諸冬の聖者」、「慈悲と赦罪の君主」\n\n#原神 #アナスターシャ #天理に反逆を",
+      "likes": 9952,
+      "rts": 2210,
+      "replies": 16,
+      "views": 322728,
+      "time": "2026-12-14T03:00:01Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132309854731600242",
+      "url": "https://x.com/kusuriya_PR/status/2132309854731600242",
+      "handle": "kusuriya_PR",
+      "text": "❖＊◇┈┈┈┈┈┈┈┈┈┈┈❖＊❖\n  ミニアニメ『#猫猫のひとりごと』\n　　　   第59話 配信開始！🐈\n❖＊◇┈┈┈┈┈┈┈┈┈┈┈❖＊❖\n\n🍃第59話「急所」\n\n本編に登場した知識を猫猫たちが解説✍️\n\n毎週月曜日12時\nTOHO animation公式YouTubeチャンネルにて📺\n\n#薬屋のひとりごと",
+      "likes": 3971,
+      "rts": 664,
+      "replies": 12,
+      "views": 102556,
+      "time": "2026-12-14T03:01:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132310026161475587",
+      "url": "https://x.com/J_League/status/2132310026161475587",
+      "handle": "J_League",
+      "text": "あの日描いた夢の、更に向こうへ\nJ.LEAGUE PLUS ULTRA\n\nアニメ『僕のヒーローアカデミア』×Ｊリーグ\nコラボ開催決定！\n\n特設サイトでは描き下ろしビジュアルやコラボメッセージを公開！\n\n詳細はこちら⏬️\nhttps://www.jleague.jp/special/heroaca/?utm_source=X&utm_medium=social\n\n#heroaca_a\n#ヒロアカ\n#ヒロアカJリーグ",
+      "likes": 1641,
+      "rts": 575,
+      "replies": 4,
+      "views": 108258,
+      "time": "2026-12-14T03:01:41Z",
+      "query": "アニメ"
+    }
+  ]
+}
