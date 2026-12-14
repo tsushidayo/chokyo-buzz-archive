@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-14T17:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132520477285654551",
+      "url": "https://x.com/watarai_hibari/status/2132520477285654551",
+      "handle": "watarai_hibari",
+      "text": "配信感謝ぁぁああ！！\nあみだくじってどぱ",
+      "likes": 1010,
+      "rts": 240,
+      "replies": 88,
+      "views": 16772,
+      "time": "2026-12-14T16:57:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132517436650119220",
+      "url": "https://x.com/k4sen/status/2132517436650119220",
+      "handle": "k4sen",
+      "text": "俺がこのナイトシティを破壊する #STOPVCR",
+      "likes": 1173,
+      "rts": 123,
+      "replies": 1,
+      "views": 43736,
+      "time": "2026-12-14T16:45:51Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132516601530609742",
+      "url": "https://x.com/mokouliszt/status/2132516601530609742",
+      "handle": "mokouliszt",
+      "text": "このゲームで絶対に負けない方法がこれです。【OUTLIER】実況プレイ https://www.youtube.com/watch?si=tpVgIRySDyqXQg5o&v=Cwhoy_ObgTo&feature=youtu.be @YouTubeより",
+      "likes": 125,
+      "rts": 13,
+      "replies": 5,
+      "views": 15401,
+      "time": "2026-12-14T16:42:32Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132509959170777387",
+      "url": "https://x.com/tougenanki/status/2132509959170777387",
+      "handle": "tougenanki",
+      "text": "ついに本日からゲーム桃源暗鬼トウフェル配信開始しますー！！！やったー！！！\n皆様是非キャラ達をいじくり倒して下さい！\n作者は数日後引っ越しなのに何も準備できてなくてガチ焦り中です🦛\nちなみに松本からは出ませんよ🦛",
+      "likes": 829,
+      "rts": 84,
+      "replies": 4,
+      "views": 12022,
+      "time": "2026-12-14T16:16:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132507206893576544",
+      "url": "https://x.com/comic_natalie/status/2132507206893576544",
+      "handle": "comic_natalie",
+      "text": "ミユキ蜜蜂「春の嵐とモンスター」2027年TVアニメ化！嵐子役は上田麗奈、梠役は内山昂輝\n\nウルトラティザーPVも公開＆コメントも\nhttps://natalie.mu/comic/news/702839\n\n#春の嵐とモンスター",
+      "likes": 327,
+      "rts": 105,
+      "replies": 1,
+      "views": 11430,
+      "time": "2026-12-14T16:05:12Z",
+      "query": "エンタメ"
+    }
+  ]
+}
