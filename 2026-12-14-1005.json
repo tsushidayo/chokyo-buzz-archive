@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-14T01:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2129809577315389787",
+      "url": "https://x.com/UNOKINOKI/status/2129809577315389787",
+      "handle": "UNOKINOKI",
+      "text": "カオナシスキーヤー",
+      "likes": 210861,
+      "rts": 20727,
+      "replies": 124,
+      "views": 3747274,
+      "time": "2026-12-07T05:25:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132265451417915469",
+      "url": "https://x.com/ai_riyad/status/2132265451417915469",
+      "handle": "ai_riyad",
+      "text": "推しメン泣いてるだろこれw",
+      "likes": 578,
+      "rts": 81,
+      "replies": 6,
+      "views": 13760,
+      "time": "2026-12-14T00:04:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132125755584999853",
+      "url": "https://x.com/FusaPandora/status/2132125755584999853",
+      "handle": "FusaPandora",
+      "text": "重ねたグラスで笑顔にジャンプ❗\n酩酔キュアミスティック‼\ufe0f",
+      "likes": 8038,
+      "rts": 951,
+      "replies": 4,
+      "views": 66539,
+      "time": "2026-12-13T14:49:27Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2131658654365741198",
+      "url": "https://x.com/ichikawa_zoo/status/2131658654365741198",
+      "handle": "ichikawa_zoo",
+      "text": "中の人こと課長の安永です。\n\n本日、二度にわたりメディアの囲み取材に応じ、\nパンチの死に至った経緯や園の対応について\nご説明させていただきました。\n\n園の運営に関する責任は、私にあります。\n皆様のご意見をしっかり受け止め、\n皆様に説明してまいります。\n\n#市川市動植物園",
+      "likes": 66491,
+      "rts": 3601,
+      "replies": 5370,
+      "views": 5985455,
+      "time": "2026-12-12T07:53:22Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2129802909034618918",
+      "url": "https://x.com/andTEAM_members/status/2129802909034618918",
+      "handle": "andTEAM_members",
+      "text": "こんにちは\nゆうくんです。\n幸せにするので安心してください",
+      "likes": 65309,
+      "rts": 8219,
+      "replies": 697,
+      "views": 3892717,
+      "time": "2026-12-07T04:59:17Z",
+      "query": "エンタメ"
+    }
+  ]
+}
