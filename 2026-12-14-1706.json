@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-14T08:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132385306607526059",
+      "url": "https://x.com/nijisanji_app/status/2132385306607526059",
+      "handle": "nijisanji_app",
+      "text": "／\nにじさんじ 8th Anniversary LIVE\n「CONCERTO」Blu-ray\n発売決定&予約受付開始🎊\n＼\n\n5月16日(土)、17日(日)に開催された、\nにじさんじ 8th Anniversary LIVE 「CONCERTO」\nBlu-rayが2027年3月24日(水)に発売決定！\n\n本日12月14日(月)17:00から各法人にて予約開始✨\n\n▼初回生産限定版特典\n・特典映像\n　ライバーカメラ映像(各ライバー2曲ずつ)\n　全景映像(単日2曲ずつ)\n　ライブ直前スペシャル座談会\n・複製コメント入り公演写真ブロマイドセット(全18種)\n・レプリカチケットカード(全2種)\n\n▼収録内容・封入特典ビジュアル等の詳細はこちら\nhttps://t.co/QESQ1Dfe7L\n\n▼#にじストア でのご予約はこちら\nhttps://t.co/CTw93q8cLg\n\n#CONCERTO_BD #にじフェス2026",
+      "likes": 3276,
+      "rts": 1540,
+      "replies": 1,
+      "views": 79327,
+      "time": "2026-12-14T08:00:49Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132379013985501298",
+      "url": "https://x.com/StPri_info/status/2132379013985501298",
+      "handle": "StPri_info",
+      "text": "\＼🍓コラボ🩸／\n\n【アニメ】\n混血のカレコレとコラボしたら全員幼児化したWWW\n\nhttps://www.youtube.com/watch?v=GWUiBCGk1o0&feature=youtu.be",
+      "likes": 2366,
+      "rts": 526,
+      "replies": 33,
+      "views": 27976,
+      "time": "2026-12-14T07:35:49Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132364325407084998",
+      "url": "https://x.com/usamirito_power/status/2132364325407084998",
+      "handle": "usamirito_power",
+      "text": "【スト6】ゲリラすこーし言ってみましょう【宇佐美リト/にじさんじ】\nhttps://www.youtube.com/live/Kfe7LpBi0gs",
+      "likes": 2390,
+      "rts": 353,
+      "replies": 15,
+      "views": 50101,
+      "time": "2026-12-14T06:37:27Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132363633338556462",
+      "url": "https://x.com/cps_niconico/status/2132363633338556462",
+      "handle": "cps_niconico",
+      "text": "#コンパス ❌\nTVアニメ『ダンダダン』\n\n12月21日 メンテ後より\nコラボ開始！！\n\n「星子」コスチューム\n「ゲームバズーカガール」を紹介！\n\n▼今すぐダウンロード！\nhttps://app.nhn-playart.com/compass/",
+      "likes": 1127,
+      "rts": 207,
+      "replies": 7,
+      "views": 52036,
+      "time": "2026-12-14T06:34:42Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132309603480465907",
+      "url": "https://x.com/anipoke_PR/status/2132309603480465907",
+      "handle": "anipoke_PR",
+      "text": "#アニポケ 第161話は\n「夢見るメタモンパラダイス」\n\nということで\n#メタモン のぬいぐるみ10個セットを\n抽選で3名様に🎁\n\nあなたの家もメタモンパラダイスに！\n\n📝応募方法\n①@anipoke_PR をフォロー\n②この投稿をリポスト\n\n🔍応募規約\nhttps://anipoke-pr.jp/campaign/20261208_metamon.pdf\n\n※当選者様にはXのDMにてご連絡いたします。\nDMは「メッセージリクエスト」に届く場合がございますので\n必ず【受信設定】の確認をお願いいたします。",
+      "likes": 2560,
+      "rts": 6744,
+      "replies": 30,
+      "views": 117004,
+      "time": "2026-12-14T03:00:00Z",
+      "query": "アニメ"
+    }
+  ]
+}
