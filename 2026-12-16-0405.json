@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-15T19:05:37.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132641800795869689",
+      "url": "https://x.com/famima_now/status/2132641800795869689",
+      "handle": "famima_now",
+      "text": "👑ファミマ大賞2026 開催記念👑\n特別賞に選ばれた、ダブルシューの\n無料券を🔢5万名さまにプレゼント！\n\n1️⃣ @famima_now をフォロー\n2️⃣この投稿を引用して【 #わたしのファミマ大賞2026 】とコメント\n3️⃣画像をTAPして応募！",
+      "likes": 17106,
+      "rts": 15869,
+      "replies": 9115,
+      "views": 2475470,
+      "time": "2026-12-15T01:00:02Z",
+      "query": "日常"
+    },
+    {
+      "id": "2132437739132072315",
+      "url": "https://x.com/kano9x/status/2132437739132072315",
+      "handle": "kano9x",
+      "text": "今年の漢字は「俺」です。みんなが俺を欲して、俺を必要としていた。結局、俺がいなきゃダメなんだなと、俺の存在に改めて俺自身が感じた俺の1年でした。\n\n#バンバン #クロストーク",
+      "likes": 64789,
+      "rts": 4581,
+      "replies": 371,
+      "views": 1895348,
+      "time": "2026-12-14T11:29:10Z",
+      "query": "日常"
+    },
+    {
+      "id": "2132860681934516379",
+      "url": "https://x.com/usamirito_power/status/2132860681934516379",
+      "handle": "usamirito_power",
+      "text": "【VCR STORY】お初！深夜に散歩させて頂く【宇佐美リト/にじさんじ】\nhttps://www.youtube.com/live/2zh0YB-mKLE",
+      "likes": 10434,
+      "rts": 3344,
+      "replies": 65,
+      "views": 215886,
+      "time": "2026-12-15T15:29:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2132849119777710091",
+      "url": "https://x.com/Tr0uT_2434/status/2132849119777710091",
+      "handle": "Tr0uT_2434",
+      "text": "33.4ありがとうございます\n\n普段あまり登録者数で言いませんが33.4だけは感謝しなければと思いました\nありがとうございます",
+      "likes": 12346,
+      "rts": 1077,
+      "replies": 194,
+      "views": 421647,
+      "time": "2026-12-15T14:43:51Z",
+      "query": "日常"
+    },
+    {
+      "id": "2132792808536678637",
+      "url": "https://x.com/Gekikawa_Dbts/status/2132792808536678637",
+      "handle": "Gekikawa_Dbts",
+      "text": "また明日にゃん",
+      "likes": 13218,
+      "rts": 888,
+      "replies": 11,
+      "views": 185361,
+      "time": "2026-12-15T11:00:05Z",
+      "query": "日常"
+    }
+  ]
+}
