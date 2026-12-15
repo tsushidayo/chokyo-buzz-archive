@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-15T21:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2132906655398670630",
+      "url": "https://x.com/shiromanta_rec/status/2132906655398670630",
+      "handle": "shiromanta_rec",
+      "text": "ギャングなれました👻\n誘ってくれたおなつに感謝！\n楽しみます\n #VCRSTORY",
+      "likes": 617,
+      "rts": 17,
+      "replies": 1,
+      "views": 10548,
+      "time": "2026-12-15T18:32:28Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132903632270184489",
+      "url": "https://x.com/Lauren_iroas/status/2132903632270184489",
+      "handle": "Lauren_iroas",
+      "text": "配信ご視聴感謝ですな\nこれからお世話になります",
+      "likes": 4462,
+      "rts": 532,
+      "replies": 149,
+      "views": 75583,
+      "time": "2026-12-15T18:20:28Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132903612540190764",
+      "url": "https://x.com/Lisa_hanabusa/status/2132903612540190764",
+      "handle": "Lisa_hanabusa",
+      "text": "配信ご視聴ありがとうでした！🥳みみたやがギャング当選してて神　明日からスノラビで頑張るぞー",
+      "likes": 944,
+      "rts": 37,
+      "replies": 20,
+      "views": 26519,
+      "time": "2026-12-15T18:20:23Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132903411037454597",
+      "url": "https://x.com/Vamp_Kuzu/status/2132903411037454597",
+      "handle": "Vamp_Kuzu",
+      "text": "配信見てくれた人ありがとう\n激動の１日目だったフルパワー優柔不断で次に進んでく",
+      "likes": 6154,
+      "rts": 555,
+      "replies": 263,
+      "views": 117809,
+      "time": "2026-12-15T18:19:35Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132901282251940296",
+      "url": "https://x.com/makaino_ririmu/status/2132901282251940296",
+      "handle": "makaino_ririmu",
+      "text": "配信みてくれてありがと～♡\n\nいろーーんなことあったけど\nまた新しいストーリーがはじまったよ！！\n明日から、がんばるぞおおおおおおお✊",
+      "likes": 1424,
+      "rts": 95,
+      "replies": 21,
+      "views": 26506,
+      "time": "2026-12-15T18:11:07Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2132895473224794422",
+      "url": "https://x.com/ow_uruca/status/2132895473224794422",
+      "handle": "ow_uruca",
+      "text": "配信おつ～やぶ医者どころかガチ白医者だった",
+      "likes": 895,
+      "rts": 32,
+      "replies": 10,
+      "views": 31793,
+      "time": "2026-12-15T17:48:02Z",
+      "query": "VTuber"
+    }
+  ]
+}
