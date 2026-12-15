@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-15T10:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132777833315627126",
+      "url": "https://x.com/number_i_offic/status/2132777833315627126",
+      "handle": "number_i_offic",
+      "text": "｢ 3XL｣がBillboard JAPANチャートにおけるストリーミングの累計再生回数1億回を突破いたしました✨\niLYsの皆さま、いつもたくさんの愛をありがとうございます💗\n\n#Ni_3XL\n#iLYsBIG_i\n#Number_i_LYs\n\n---\n\"3XL\" has surpassed 100 million cumulative streams on the Billboard JAPAN chart✨\nThank you iLYs for your 3XL-sized love and support💗\n\n@Billboard_JAPAN",
+      "likes": 3878,
+      "rts": 1318,
+      "replies": 87,
+      "views": 23407,
+      "time": "2026-12-15T10:00:35Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132777703699079545",
+      "url": "https://x.com/aikatsu_dcd/status/2132777703699079545",
+      "handle": "aikatsu_dcd",
+      "text": "✨アンコールレアカードでしか見れないパフォーマンスを紹介✨\n\nDCD『アイカツ！アンコール』ではライブが成功すると、\n「アンコールステージ」でさらにライブを楽しめちゃう♡\n\nアンコールレアカードを使って「アンコールステージ」で遊ぶと、\n特別なパフォーマンスが見られるよ✨\n\nアンコールレアカードをゲットして遊んでね✨\n\n今日はこの3枚のカードのポーズを紹介するよ💗\nER「スノープリンセス」\nER「クララキャロル」\nER「ローズガラスプリンセス」\n\n#アイカツ　#アイカツアンコール",
+      "likes": 2413,
+      "rts": 627,
+      "replies": 0,
+      "views": 27135,
+      "time": "2026-12-15T10:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132777696593924191",
+      "url": "https://x.com/728_Storm/status/2132777696593924191",
+      "handle": "728_Storm",
+      "text": "歌絵本「Twinkle love」📖💫\nTwinkle Seven Stars 大集合📣\n\n／\n7人が集まって、\nキラキラ輝く”Twinkle Seven Stars”🌟\n＼\n\nご購入申し込み期間は\n【2027年1月11日(月•祝) 23:59】まで📆\n\n歌絵本 ご購入はこちらから📘\n▶︎ https://famikura-store.jp/s/j/item/detail/LCZS-0004\n\n「Twinkle love」音楽配信はこちら🎧\n▶︎ https://t.co/W06hha5fA0\n\n#ナニワスターズの歌絵本\n#なにわ男子\n#Twinklelove",
+      "likes": 2222,
+      "rts": 501,
+      "replies": 2,
+      "views": 23044,
+      "time": "2026-12-15T10:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132777689111285818",
+      "url": "https://x.com/reissuerecords/status/2132777689111285818",
+      "handle": "reissuerecords",
+      "text": "米津玄師「春が灯り」インタビュー\n#春が灯り #薬屋のひとりごと\n\n特集｜内なる春に思いを寄せ 「劇場版 薬屋のひとりごと」主題歌に宿した日本語への眼差し　\nhttps://natalie.mu/music/pp/yonezukenshi-harugatomori",
+      "likes": 1543,
+      "rts": 369,
+      "replies": 27,
+      "views": 17260,
+      "time": "2026-12-15T10:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132770699345625506",
+      "url": "https://x.com/Fuwa_Minato/status/2132770699345625506",
+      "handle": "Fuwa_Minato",
+      "text": "【VCR STORY】また、でっかい事やりますか、計画【不破湊/にじさんじ】 https://www.youtube.com/live/7ASZpxt93W0?si=CuQAL8U-xgquiDY2 @YouTubeより\n\n19:00~\n\nおはようございます\n\nいや、\n\nただいまかもしれない\n\n本日もやりますか\n\nどうなるやら",
+      "likes": 4721,
+      "rts": 1009,
+      "replies": 144,
+      "views": 80178,
+      "time": "2026-12-15T09:32:14Z",
+      "query": "エンタメ"
+    }
+  ]
+}
