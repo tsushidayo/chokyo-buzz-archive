@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-15T20:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132912546311184387",
+      "url": "https://x.com/kumadaibako/status/2132912546311184387",
+      "handle": "kumadaibako",
+      "text": "練習",
+      "likes": 2507,
+      "rts": 132,
+      "replies": 6,
+      "views": 15071,
+      "time": "2026-12-15T18:55:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132904525870899686",
+      "url": "https://x.com/rinu_nico/status/2132904525870899686",
+      "handle": "rinu_nico",
+      "text": "Capella、輝こう！",
+      "likes": 1386,
+      "rts": 334,
+      "replies": 141,
+      "views": 22074,
+      "time": "2026-12-15T18:24:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132903632270184489",
+      "url": "https://x.com/Lauren_iroas/status/2132903632270184489",
+      "handle": "Lauren_iroas",
+      "text": "配信ご視聴感謝ですな\nこれからお世話になります",
+      "likes": 3723,
+      "rts": 480,
+      "replies": 144,
+      "views": 61857,
+      "time": "2026-12-15T18:20:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132903501592515064",
+      "url": "https://x.com/limodom/status/2132903501592515064",
+      "handle": "limodom",
+      "text": "VCR Story見てくれた皆様感謝🙏\n紆余曲折あったけど、知り合いみんな良い場所にたどり着けて良かった。\nしっかりご飯食べてギャング活動頑張ろう👊",
+      "likes": 1086,
+      "rts": 79,
+      "replies": 11,
+      "views": 15627,
+      "time": "2026-12-15T18:19:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132903411037454597",
+      "url": "https://x.com/Vamp_Kuzu/status/2132903411037454597",
+      "handle": "Vamp_Kuzu",
+      "text": "配信見てくれた人ありがとう\n激動の１日目だったフルパワー優柔不断で次に進んでく",
+      "likes": 5062,
+      "rts": 501,
+      "replies": 258,
+      "views": 96097,
+      "time": "2026-12-15T18:19:35Z",
+      "query": "エンタメ"
+    }
+  ]
+}
