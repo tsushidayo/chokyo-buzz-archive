@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T14:12:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133201285293994228",
+      "url": "https://x.com/p_minamikawa/status/2133201285293994228",
+      "handle": "p_minamikawa",
+      "text": "というわけで来週もお願いします。\n20分間の台湾の瞬間にパシャリ。",
+      "likes": 2406,
+      "rts": 300,
+      "replies": 14,
+      "views": 20123,
+      "time": "2026-12-16T14:03:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133201024215306548",
+      "url": "https://x.com/wed_downtown/status/2133201024215306548",
+      "handle": "wed_downtown",
+      "text": "「名探偵津田 第5話〜海を渡った漢と血塗られたごいごいすー〜」解決編は来週23日(水)2時間SPでお送りします！！\n\n本日放送分と「名探偵津田」過去回はTVerで無料配信中！\nhttps://tver.jp/episodes/ep83er3x1k?utm_medium=share\n#水曜日のダウンタウン #名探偵津田 #tbs",
+      "likes": 1611,
+      "rts": 427,
+      "replies": 13,
+      "views": 46456,
+      "time": "2026-12-16T14:02:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133201023712006429",
+      "url": "https://x.com/politicalupin/status/2133201023712006429",
+      "handle": "politicalupin",
+      "text": "💵ご視聴ありがとうございました.ᐟ\n『#ポリティカルパン』\n\n✦ ── 𝗼𝗳𝗳𝘀𝗵𝗼𝘁 ── ✦\n\n最終話をご視聴いただき\nありがとうございました‼️\n大泥棒の活躍はいかがでしたか？💬\n\n最終話を見逃してしまった方・ご視聴いただいた方も\nぜひTVerで何度でもお楽しみください📺\n𝟙𝟐月𝟐𝟑日(水) 𝟐𝟐:𝟓𝟒 まで無料配信中⌛✨\nhttps://t.co/DA02OH3puT\n\nFODとNetflixにて全話配信中📺\nFOD☞ https://t.co/8U5SUYfeKe\nNetflix☞ https://t.co/SAitRMP4q1\n\n#石原さとみ #高橋一生",
+      "likes": 2398,
+      "rts": 841,
+      "replies": 30,
+      "views": 18570,
+      "time": "2026-12-16T14:02:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133200765036712044",
+      "url": "https://x.com/takanelui/status/2133200765036712044",
+      "handle": "takanelui",
+      "text": "最高の景色をありがとう𝒔🕯️⋆˙\n\nみんなの灯火が明日の私のパワーになります。\nこれからも一緒に歩いていきましょう✨\n\n2ndはよりカッコいい私を見せれるようにまた努力し続けます！\n\nみんな愛してるよ⟠.·🌷\n\n#鷹嶺ルイの反逆",
+      "likes": 1930,
+      "rts": 761,
+      "replies": 248,
+      "views": 18114,
+      "time": "2026-12-16T14:01:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133200491282661599",
+      "url": "https://x.com/nogizaka46/status/2133200491282661599",
+      "handle": "nogizaka46",
+      "text": "本日12月16日(水)25:00〜、ニッポン放送「#乃木坂46のオールナイトニッポン」に、#井上和 が出演します！\n今夜はゲストに、#LiSA さんをお迎えします⭐️\n\nぜひ、お聴きください🎧\n\n#乃木坂46ANN\n#乃木坂46\n\nhttps://www.allnightnippon.com/nogizaka46/",
+      "likes": 1181,
+      "rts": 195,
+      "replies": 4,
+      "views": 33321,
+      "time": "2026-12-16T14:00:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
