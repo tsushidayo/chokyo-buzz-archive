@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T19:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2133219193411801249",
+      "url": "https://x.com/gnomotoke/status/2133219193411801249",
+      "handle": "gnomotoke",
+      "text": "横浜高・織田翔希、巨人入団を決断！近く意思表明へ…ドジャース最有力から一転、揺れ動いた2カ月…松井新監督との『見えない糸』（中日スポーツ）-Yahoo!ニュース https://news.yahoo.co.jp/articles/8c510f21196ca8591d19f2dba29b9a59b6a6159d\n\n織田翔希投手が巨人に入団する意向を固めたことが16日、球界関係者への取材で分かった。",
+      "likes": 2454,
+      "rts": 488,
+      "replies": 53,
+      "views": 250536,
+      "time": "2026-12-16T15:14:23Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133219467706712149",
+      "url": "https://x.com/gnomotoke/status/2133219467706712149",
+      "handle": "gnomotoke",
+      "text": "横浜・織田翔希が巨人入り決断　米挑戦表明→ドラフト1位強行指名から大逆転　松井監督の電撃帰国＆初対面の熱意実る（スポーツ報知）-Yahoo!ニュース https://news.yahoo.co.jp/articles/ac9c01e539d1cc8a3b0a14e1162ee581e3b0b674\n\n巨人からドラフト1位指名を受けた横浜・織田翔希投手（18）が、巨人入りを決断したことが16日、分かった。",
+      "likes": 1494,
+      "rts": 276,
+      "replies": 49,
+      "views": 159784,
+      "time": "2026-12-16T15:15:29Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133242357873262745",
+      "url": "https://x.com/gnomotoke/status/2133242357873262745",
+      "handle": "gnomotoke",
+      "text": "プロ野球春季キャンプに大リーグ関係者集結か　Bジェイズ・ゲレロら選手も日本で自主トレの可能性（スポニチアネックス）-Yahoo!ニュース https://news.yahoo.co.jp/articles/06cc8b5c093c5033c667d73f57397188baf57bee\n\n来年2月の春季キャンプに、労使交渉が決裂しロックアウト中の大リーグ関係者が集結する可能性があることが16日、分かった。",
+      "likes": 621,
+      "rts": 90,
+      "replies": 8,
+      "views": 57217,
+      "time": "2026-12-16T16:46:26Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133196705600614581",
+      "url": "https://x.com/voguejp/status/2133196705600614581",
+      "handle": "voguejp",
+      "text": "「政治について話すことは、普通のことです。もっと自分たちの生活に引き寄せて考えられるようになれば、ニュースの見え方も変わるはず。今回の作品が、その一助になればと思っています」\n\n『 #ポリティカルパン 』を手がけた脚本家・野木亜紀子とプロデューサー・北野拓が語る言葉から、エンターテインメントと民主主義の接点を探る。",
+      "likes": 13389,
+      "rts": 5078,
+      "replies": 27,
+      "views": 194124,
+      "time": "2026-12-16T13:45:02Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133185722098000285",
+      "url": "https://x.com/nogizaka46/status/2133185722098000285",
+      "handle": "nogizaka46",
+      "text": "【ニュース更新】 「大感謝祭2026」で紹介する「2026年の乃木坂46との思い出」を大募集！ \nhttps://www.nogizaka46.com/s/n46/news/detail/102510?ima=0115\n#乃木坂46",
+      "likes": 4489,
+      "rts": 592,
+      "replies": 15,
+      "views": 252629,
+      "time": "2026-12-16T13:01:23Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133181599063650324",
+      "url": "https://x.com/Lienel_official/status/2133181599063650324",
+      "handle": "Lienel_official",
+      "text": "♥･*:.｡♡･*:TikTok更新.｡ :.｡ ･°♥\n\n明日放送の「#ZIP!」\nエンタメニュースコーナーに出演します️\nぜひチェックしてください️\nhttps://www.tiktok.com/@lienel_official/video/7719877976547953921?_r=1&_t=ZS-9CH7iP1q4oP\n\n@ZIP_TV \n#Lienel #リエネル\n#リエネル_愛のダバダ\n#TikTok",
+      "likes": 6106,
+      "rts": 765,
+      "replies": 3,
+      "views": 98001,
+      "time": "2026-12-16T12:45:00Z",
+      "query": "ニュース"
+    }
+  ]
+}
