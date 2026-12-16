@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T04:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133046509453353113",
+      "url": "https://x.com/shirakamifubuki/status/2133046509453353113",
+      "handle": "shirakamifubuki",
+      "text": "/／\n　鷹嶺ルイ1stライブ \"REBELLION\"\n　同時視聴✨️鳥かご応援席！\n\\＼\n\nおかゆ🍙と一緒にルイのライブを応援✨️\n鳥かご席にて皆で楽しみましょぉーう!!!\n\n⏬️待機　18:15開始⏬️\nhttps://www.youtube.com/live/EyHYNu0-Ivo?feature=share\n\n⏬️チケット/TICKETS⏬️\n日本/https://rebellion.hololivepro.com/ticket/\nOverseas /https://t.co/fovUXhyqzR\n\n🪴　#鷹嶺ルイの反逆",
+      "likes": 1173,
+      "rts": 305,
+      "replies": 81,
+      "views": 13116,
+      "time": "2026-12-16T03:48:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133045783452962944",
+      "url": "https://x.com/jr_official_X/status/2133045783452962944",
+      "handle": "jr_official_X",
+      "text": "今日放送の『 #DayDay. 』に\nB&ZAIより #本髙克樹 が生出演いたしました👦‍♂🙌💚\n\nご覧いただいた皆様、ありがとうございました🌱\n\n📷日先迎えたお誕生日をお祝いしていただきました💐💭\n\n#BandZAI",
+      "likes": 1591,
+      "rts": 385,
+      "replies": 1,
+      "views": 32181,
+      "time": "2026-12-16T03:45:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133045704981705025",
+      "url": "https://x.com/official__INI/status/2133045704981705025",
+      "handle": "official__INI",
+      "text": "[🎄]\n\nMINIのみなさんが #INI にしてほしいこと🎅\n題してホリデーリクエスト！\n\n💭2人1組で、かわいい雪だるまを表現してみて⛄️\n💭冬に布団から出られないMINIを起こして😴\nなどなど⋯リクエストを募集いたします！\n\nぜひたくさんのご応募お待ちしております💌\n\n#HAPPY_INIMINI_HOLIDAYS",
+      "likes": 2785,
+      "rts": 541,
+      "replies": 137,
+      "views": 43223,
+      "time": "2026-12-16T03:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133045448625766889",
+      "url": "https://x.com/todoroki_hajime/status/2133045448625766889",
+      "handle": "todoroki_hajime",
+      "text": "\\本日20:00~ #呼び出しばんちょー /\n\n番長VS親分\nアイちゃんをお呼び出しいい🤮\n\n体育館裏↓\nhttps://www.youtube.com/live/g3gT3MQ3kc4?si=pVxRw6Nn4uWKtHML",
+      "likes": 1074,
+      "rts": 245,
+      "replies": 74,
+      "views": 16993,
+      "time": "2026-12-16T03:43:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133045058656186683",
+      "url": "https://x.com/meiyfps/status/2133045058656186683",
+      "handle": "meiyfps",
+      "text": "ランク１位 🤩🤩🥇",
+      "likes": 2010,
+      "rts": 202,
+      "replies": 16,
+      "views": 28321,
+      "time": "2026-12-16T03:42:26Z",
+      "query": "エンタメ"
+    }
+  ]
+}
