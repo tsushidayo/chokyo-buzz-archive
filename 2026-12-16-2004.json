@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T11:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2132348372912832922",
+      "url": "https://x.com/satsukikatayama/status/2132348372912832922",
+      "handle": "satsukikatayama",
+      "text": "消費減税法案 参院で可決・成立\n#Yahooニュース\nhttps://news.yahoo.co.jp/pickup/6606197",
+      "likes": 44307,
+      "rts": 5906,
+      "replies": 1904,
+      "views": 1283491,
+      "time": "2026-12-14T05:34:03Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2132408954366116307",
+      "url": "https://x.com/satsukikatayama/status/2132408954366116307",
+      "handle": "satsukikatayama",
+      "text": "【速報】企業への税の優遇や補助金・基金の見直しで“兆円規模の財源確保可能”　片山さつき財務大臣(TBS NEWS DIG Powered by JNN)\n#Yahooニュース\nhttps://news.yahoo.co.jp/articles/618afbaf78cba9e6f9481760de84c94279ffee04?source=sns&dv=pc&mid=other&date=20261214&ctg=bus&bt=tw_up",
+      "likes": 13092,
+      "rts": 2438,
+      "replies": 892,
+      "views": 854696,
+      "time": "2026-12-14T09:34:47Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2131842019819765911",
+      "url": "https://x.com/Yomiuri_Online/status/2131842019819765911",
+      "handle": "Yomiuri_Online",
+      "text": "死亡の３等陸尉が「私的訓練」で骨折の際、指導役「一人で山歩きで転んだことにしろ」と口止め指示\nhttps://www.yomiuri.co.jp/national/incident/20261212-GYT1T00500/\n#ニュース",
+      "likes": 12204,
+      "rts": 6417,
+      "replies": 396,
+      "views": 948692,
+      "time": "2026-12-12T20:01:59Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2132342106417218009",
+      "url": "https://x.com/nhk_news/status/2132342106417218009",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\n消費税減税関連法　参院本会議で可決・成立　来年４月から２年間　食料品の税率１％に(14:09)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 3396,
+      "rts": 1960,
+      "replies": 316,
+      "views": 2903401,
+      "time": "2026-12-14T05:09:09Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2131698471732224054",
+      "url": "https://x.com/mrtnewsnext/status/2131698471732224054",
+      "handle": "mrtnewsnext",
+      "text": "18人 VS 約300人　自衛隊隊員と「本気のかくれんぼ」 \nhttps://newsdig.tbs.co.jp/articles/mrt/3153361\n#MRTニュース #宮崎",
+      "likes": 3641,
+      "rts": 797,
+      "replies": 93,
+      "views": 446982,
+      "time": "2026-12-12T10:31:35Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2132367766749585487",
+      "url": "https://x.com/nhk_news/status/2132367766749585487",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\n“ルフィ”事件で詐欺グループトップに死刑判決　１人死亡の強盗致死罪では初めて　東京地裁(15:51)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 5222,
+      "rts": 2267,
+      "replies": 323,
+      "views": 1438608,
+      "time": "2026-12-14T06:51:07Z",
+      "query": "ニュース"
+    }
+  ]
+}
