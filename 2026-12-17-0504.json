@@ -1,0 +1,62 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "動物",
+  "genres": ["動物"],
+  "period": "28d",
+  "collectedAt": "2026-12-16T20:04:43.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2132792808536678637",
+      "url": "https://x.com/Gekikawa_Dbts/status/2132792808536678637",
+      "handle": "Gekikawa_Dbts",
+      "text": "明日またにゃん",
+      "likes": 98470,
+      "rts": 6548,
+      "replies": 68,
+      "views": 1350428,
+      "time": "2026-12-15T11:00:05Z",
+      "query": "動物"
+    },
+    {
+      "id": "2133175869967659309",
+      "url": "https://x.com/uni_mugi_hachi/status/2133175869967659309",
+      "handle": "uni_mugi_hachi",
+      "text": "先住猫から離れなくなった2匹の保護猫",
+      "likes": 15840,
+      "rts": 1294,
+      "replies": 21,
+      "views": 295780,
+      "time": "2026-12-16T12:22:14Z",
+      "query": "動物"
+    },
+    {
+      "id": "2132309795390828767",
+      "url": "https://x.com/nekoneko_karin/status/2132309795390828767",
+      "handle": "nekoneko_karin",
+      "text": "ずっと撫でれそう",
+      "likes": 57582,
+      "rts": 5430,
+      "replies": 91,
+      "views": 702708,
+      "time": "2026-12-14T03:00:46Z",
+      "query": "動物"
+    },
+    {
+      "id": "2130989103965741145",
+      "url": "https://x.com/senseiwakame/status/2130989103965741145",
+      "handle": "senseiwakame",
+      "text": "『なぜ悪口を言ってはいけないのか』と祖父に聞いたことがある。すると「悪口を言うときは周りにもそう思ってほしいという思いがある。嫌うのはいい。でもそれを他人にも背負わせようとするのは品もなければ教養もない。思うのは自由、でも言葉にしてはいけないよ」と教えてくれた。ほんとそうだよね",
+      "likes": 218136,
+      "rts": 24954,
+      "replies": 293,
+      "views": 7959386,
+      "time": "2026-12-10T11:32:48Z",
+      "query": "動物"
+    }
+  ]
+}
