@@ -1,0 +1,89 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常・エンタメ",
+  "genres": [
+    "日常",
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T15:07:44.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2133175869967659309",
+      "url": "https://x.com/uni_mugi_hachi/status/2133175869967659309",
+      "handle": "uni_mugi_hachi",
+      "text": "先住猫から離れなくなった2匹の保護猫",
+      "likes": 8977,
+      "rts": 783,
+      "replies": 11,
+      "views": 184195,
+      "time": "2026-12-16T12:22:14Z",
+      "query": "日常・エンタメ"
+    },
+    {
+      "id": "2133157450664833172",
+      "url": "https://x.com/rft1000/status/2133157450664833172",
+      "handle": "rft1000",
+      "text": "俺は夜更け過ぎに  態度が変わるだろう\nFuzaken night, Cho-shinon night…",
+      "likes": 10046,
+      "rts": 1723,
+      "replies": 10,
+      "views": 261303,
+      "time": "2026-12-16T11:09:03Z",
+      "query": "日常・エンタメ"
+    },
+    {
+      "id": "2133190276286201875",
+      "url": "https://x.com/murasakimidoota/status/2133190276286201875",
+      "handle": "murasakimidoota",
+      "text": "みんな本当のデモ現場はこうだよ！\n観て！リアルだよ！\n#ポリティカルパン",
+      "likes": 2902,
+      "rts": 1029,
+      "replies": 2,
+      "views": 30570,
+      "time": "2026-12-16T13:19:29Z",
+      "query": "日常・エンタメ"
+    },
+    {
+      "id": "2133135806831435825",
+      "url": "https://x.com/47news_official/status/2133135806831435825",
+      "handle": "47news_official",
+      "text": "【速報】文民統制、小泉防衛相に責任と自民中谷氏\nhttps://www.47news.jp/15388327.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+      "likes": 14484,
+      "rts": 4321,
+      "replies": 249,
+      "views": 553785,
+      "time": "2026-12-16T09:43:02Z",
+      "query": "日常・エンタメ"
+    },
+    {
+      "id": "2133216047667040385",
+      "url": "https://x.com/rei_Toya_rei/status/2133216047667040385",
+      "handle": "rei_Toya_rei",
+      "text": "はじまる\n\n剣持刀也です【剣持刀也】 https://www.youtube.com/live/uHQyQs0F5bs?si=AE1HClnNLff56Zdj @YouTube",
+      "likes": 2587,
+      "rts": 959,
+      "replies": 83,
+      "views": 47519,
+      "time": "2026-12-16T15:01:53Z",
+      "query": "日常・エンタメ"
+    },
+    {
+      "id": "2133215630073692434",
+      "url": "https://x.com/ensemble_stars/status/2133215630073692434",
+      "handle": "ensemble_stars",
+      "text": "【誕生日のお知らせ】\n\n本日、12月17日は\nSTARMAKER PRODUCTION所属\nユニット『Trickstar』\n\n   🎉氷鷹 北斗の誕生日！！🎉\n🎊🎂HAPPY BIRTHDAY！！🎂🎊\n\n#あんスタ #氷鷹北斗誕生祭2026",
+      "likes": 1820,
+      "rts": 911,
+      "replies": 3,
+      "views": 46786,
+      "time": "2026-12-16T15:00:14Z",
+      "query": "日常・エンタメ"
+    }
+  ]
+}
