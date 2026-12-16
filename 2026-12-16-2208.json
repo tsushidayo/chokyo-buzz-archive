@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T13:08:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133186328619819147",
+      "url": "https://x.com/uratasama/status/2133186328619819147",
+      "handle": "uratasama",
+      "text": "やるぞおおおおおおおおおおおおおおおおお\nhttps://twitcasting.tv/uratasama/?m844157055&src=movie",
+      "likes": 412,
+      "rts": 129,
+      "replies": 103,
+      "views": 11315,
+      "time": "2026-12-16T13:03:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133186255047553203",
+      "url": "https://x.com/kan_hideyoshi/status/2133186255047553203",
+      "handle": "kan_hideyoshi",
+      "text": "また会えるね、渡会紾嵩…\n\n『修学旅行で仲良くないグループに入りました』\n映画化決定しました🏫💌🎬\n\nここまで来ることができたのは、Season1,2を通して、皆様が作品を愛し、応援し続けてくださったおかげです。\n\n僕たちの物語の集大成となる映画を\nぜひ最後はスクリーンで見届けていただけたら嬉しいです！\n\n【修学旅行で仲良くないグループに入りましたTHE MOVIE〜卒業〜】\n2027年3月26日（金）全国公開です！\n\n皆様と一緒に、最高の卒業を迎えられますように。\n\n#修学旅行で仲良くないグループに入りました\n#ドラマ修学旅行 \n#簡秀吉",
+      "likes": 1684,
+      "rts": 476,
+      "replies": 25,
+      "views": 10111,
+      "time": "2026-12-16T13:03:30Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133186309841944869",
+      "url": "https://x.com/Lienel_official/status/2133186309841944869",
+      "handle": "Lienel_official",
+      "text": "＼ 📻ただいま放送中！／\n\nTOKYO FM「SCHOOL OF LOCK!」\n#芳賀柁斗 #高岡ミロ #森田璃空 が\n生出演しております！\n\nみなさまぜひお聴きください 🏫✨\n \n🎧radikoで聴く\nhttps://radiko.jp/share/?sid=FMT&t=20261216220000\n\n@sol_info\n#スクールオブロック",
+      "likes": 1019,
+      "rts": 194,
+      "replies": 1,
+      "views": 14460,
+      "time": "2026-12-16T13:03:43Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133186371061952799",
+      "url": "https://x.com/tsunomakiwatame/status/2133186371061952799",
+      "handle": "tsunomakiwatame",
+      "text": "配信はじまたよおおお！！！！！\nわための帰還と共に最強PCも帰還しました💨\n\n今日は自由研究見ていくぞおおおお",
+      "likes": 323,
+      "rts": 86,
+      "replies": 27,
+      "views": 10974,
+      "time": "2026-12-16T13:03:58Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133185616372494649",
+      "url": "https://x.com/Kaisei_2434/status/2133185616372494649",
+      "handle": "Kaisei_2434",
+      "text": "配信開始しました🐂",
+      "likes": 441,
+      "rts": 68,
+      "replies": 2,
+      "views": 13773,
+      "time": "2026-12-16T13:00:58Z",
+      "query": "エンタメ"
+    }
+  ]
+}
