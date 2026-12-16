@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "総合",
+  "genres": [
+    "総合"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T21:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2133295885681639922",
+      "url": "https://x.com/rei_Toya_rei/status/2133295885681639922",
+      "handle": "rei_Toya_rei",
+      "text": "存在してはいけないアルガキが誕生しかけましたが無事夢から醒めました\n文句なしの名作！！！\n#剣持刀也生",
+      "likes": 2262,
+      "rts": 608,
+      "replies": 111,
+      "views": 40287,
+      "time": "2026-12-16T20:19:08Z",
+      "query": "総合"
+    },
+    {
+      "id": "2133292932358922586",
+      "url": "https://x.com/Tigers_Atsuya69/status/2133292932358922586",
+      "handle": "Tigers_Atsuya69",
+      "text": "［巨人］\nドラフト１位・織田翔希が入団決断！　\n近日中に会見実施へ https://news.yahoo.co.jp/articles/b2fdd93200c30e5350e2a7553a927b334c926261",
+      "likes": 510,
+      "rts": 105,
+      "replies": 11,
+      "views": 48412,
+      "time": "2026-12-16T20:07:24Z",
+      "query": "総合"
+    },
+    {
+      "id": "2133284357221777763",
+      "url": "https://x.com/uruha_ichinose/status/2133284357221777763",
+      "handle": "uruha_ichinose",
+      "text": "まずい",
+      "likes": 1590,
+      "rts": 79,
+      "replies": 39,
+      "views": 42333,
+      "time": "2026-12-16T19:33:19Z",
+      "query": "総合"
+    },
+    {
+      "id": "2133263867627417774",
+      "url": "https://x.com/ShibuyaHAL/status/2133263867627417774",
+      "handle": "ShibuyaHAL",
+      "text": "初中型マジで楽しかった・・・ていうかようやくまともな犯罪できたわ！！！！！！！！！！！！！！！明日からバリバリかましてくぞ～～～～！！！！！！！",
+      "likes": 1197,
+      "rts": 46,
+      "replies": 10,
+      "views": 29867,
+      "time": "2026-12-16T18:11:54Z",
+      "query": "総合"
+    },
+    {
+      "id": "2133242357873262745",
+      "url": "https://x.com/gnomotoke/status/2133242357873262745",
+      "handle": "gnomotoke",
+      "text": "プロ野球春季キャンプに大リーグ関係者集結か　Bジェイズ・ゲレロら選手も日本で自主トレの可能性（スポニチアネックス）-Yahoo!ニュース https://news.yahoo.co.jp/articles/06cc8b5c093c5033c667d73f57397188baf57bee\n\n来年2月の春季キャンプに、労使交渉が決裂しロックアウト中の大リーグ関係者が集結する可能性があることが16日、分かった。",
+      "likes": 817,
+      "rts": 122,
+      "replies": 9,
+      "views": 80067,
+      "time": "2026-12-16T16:46:26Z",
+      "query": "総合"
+    },
+    {
+      "id": "2133303482094698993",
+      "url": "https://x.com/mo_lunlun_gu/status/2133303482094698993",
+      "handle": "mo_lunlun_gu",
+      "text": "6時からです！！【朝雑】朝寒い、つまりあっさむてぃー　ですな【ルンルン/にじさんじ】 https://www.youtube.com/live/wTb92r_ASOg?si=3O8Bsv_EKlj3U5Uw @YouTubeさん経由",
+      "likes": 331,
+      "rts": 42,
+      "replies": 9,
+      "views": 14085,
+      "time": "2026-12-16T20:49:19Z",
+      "query": "総合"
+    }
+  ]
+}
