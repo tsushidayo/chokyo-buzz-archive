@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T12:07:50.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133170907875016846",
+      "url": "https://x.com/dramal_abc/status/2133170907875016846",
+      "handle": "dramal_abc",
+      "text": "🎊 #ドラマ修学旅行 映画化決定🎊\n\n修学旅行で仲良くないグループに入って、\n初めて人を好きになって、恋に悩んで...\n\nそして、卒業旅行で沖縄へ🏖️\n\nぜひ劇場で彼らの卒業旅行を見届けてください✨\n\n🎬3月26日(金) 公開 🌸 #映画修学旅行 🌸\n#修学旅行で仲良くないグループに入りました THE MOVIE-卒業-\n#藤本浣大 #簡秀吉 \n#桜木雅哉（ #原因は自分にある。）#福田歩汰（ #DXTEEN ） #清水海李",
+      "likes": 2521,
+      "rts": 797,
+      "replies": 3,
+      "views": 16904,
+      "time": "2026-12-16T12:02:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133170906151489957",
+      "url": "https://x.com/nekomataokayu/status/2133170906151489957",
+      "handle": "nekomataokayu",
+      "text": "今からマリカです🍙✦\nhttps://www.youtube.com/live/VoUlb8i3Uf4?feature=share",
+      "likes": 711,
+      "rts": 224,
+      "replies": 86,
+      "views": 15838,
+      "time": "2026-12-16T12:02:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133170545000952118",
+      "url": "https://x.com/nijisanji_app/status/2133170545000952118",
+      "handle": "nijisanji_app",
+      "text": "【#にじさんじ事件簿 ～零下の子守歌(ララバイ)～ 朗読ボイス販売開始！】\n\nにじさんじオフィシャルストアにて\nシェリン・バーガンディーによる、小説「にじさんじ事件簿 ～零下の子守歌(ララバイ)～」の朗読ボイスの販売を開始！\n\n※朗読ボイスの出演はシェリン・バーガンディーのみになります。\n　他ライバーの声の出演はございません。\n※小説は、ライバー本人が執筆したものではございません。\n\n商品ページ(ボイス)▼\nhttps://t.co/VjfmvDHrJc\nサンプルボイスも公開中！\n※こちらは常設販売商品となります。\n\nボイスは「にじストアボイスアプリ」でも再生できます。\nアプリ特設ページはこちら▼",
+      "likes": 798,
+      "rts": 173,
+      "replies": 2,
+      "views": 64423,
+      "time": "2026-12-16T12:01:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133170526457934002",
+      "url": "https://x.com/official_jo1/status/2133170526457934002",
+      "handle": "official_jo1",
+      "text": "[📢]\n\n𝐏𝐋𝐀𝐍𝐉 𝐍𝐈𝐆𝐇𝐓\nListening Party🎧\n\n#KEIGO がリアルタイム参加！\n\nFollow our Stationhead\n🔗https://share.stationhead.com/ojruj39geghg\n\n#JO1 #𝐏𝐋𝐀𝐍𝐉\n#HomieDaisuki #佐藤景珮",
+      "likes": 570,
+      "rts": 218,
+      "replies": 0,
+      "views": 23092,
+      "time": "2026-12-16T12:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133167814102159384",
+      "url": "https://x.com/lanlan_sub/status/2133167814102159384",
+      "handle": "lanlan_sub",
+      "text": "つねにのうないはしりまわってるくらいにはいそがしい",
+      "likes": 1264,
+      "rts": 192,
+      "replies": 158,
+      "views": 10075,
+      "time": "2026-12-16T11:50:13Z",
+      "query": "エンタメ"
+    }
+  ]
+}
