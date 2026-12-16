@@ -1,0 +1,100 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T18:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2132762839714836759",
+      "url": "https://x.com/nijine230814/status/2132762839714836759",
+      "handle": "nijine230814",
+      "text": "【国民募集】\n現在、個人でRPG制作中ですが、世界有数の経済大国という設定の国を作ったものの、国民が37人しかいません。\nそこで、国民になってもいいよという方はいいねをお願いします。\n確認できた方は原則全員、ゲーム内の住民台帳にお名前を掲載します。\n集まらなかったら少子化ってことにします",
+      "likes": 64222,
+      "rts": 3212,
+      "replies": 2397,
+      "views": 2295330,
+      "time": "2026-12-15T09:01:00Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2132366879264248183",
+      "url": "https://x.com/minuet_tsumugi/status/2132366879264248183",
+      "handle": "minuet_tsumugi",
+      "text": "セリアで買った野菜収穫ゲーム嫌々やってくれてる",
+      "likes": 21803,
+      "rts": 2518,
+      "replies": 29,
+      "views": 737441,
+      "time": "2026-12-14T06:47:36Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2132779545917026787",
+      "url": "https://x.com/hitomise_com/status/2132779545917026787",
+      "handle": "hitomise_com",
+      "text": "ケーキに生クリームを塗る（ナッペ）ゲームを作りました🍰\n\nhttps://se-n.com/nappe/",
+      "likes": 21593,
+      "rts": 2813,
+      "replies": 38,
+      "views": 5482549,
+      "time": "2026-12-15T10:07:23Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2132957856249118894",
+      "url": "https://x.com/heizu1987/status/2132957856249118894",
+      "handle": "heizu1987",
+      "text": "小学生ワイ→早く帰ってゲームしたい\n社会人ワイ→早く帰ってゲームしたい\n\n1mmも成長していない",
+      "likes": 36578,
+      "rts": 4213,
+      "replies": 112,
+      "views": 2555936,
+      "time": "2026-12-15T21:55:56Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2129157234160754870",
+      "url": "https://x.com/furukawakeigame/status/2129157234160754870",
+      "handle": "furukawakeigame",
+      "text": "伸びるプリンを食べるゲームを作りました\n#gamedev #ゲーム制作",
+      "likes": 19832,
+      "rts": 3120,
+      "replies": 98,
+      "views": 699902,
+      "time": "2026-12-05T10:13:37Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2133180045493719532",
+      "url": "https://x.com/moya_vc/status/2133180045493719532",
+      "handle": "moya_vc",
+      "text": "ゲーム『オーケストラで好きなときにシンバルを鳴らそう』を公開しました。\n\n後半、とんでもない展開が待っています。\nぜひ、ボスを倒してください。\n\nhttps://kimyou-museum.com/cymbal/\n\n#シンバル鳴らそう",
+      "likes": 14995,
+      "rts": 2539,
+      "replies": 37,
+      "views": 1438895,
+      "time": "2026-12-16T12:38:50Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2130968093853945926",
+      "url": "https://x.com/TomozoP/status/2130968093853945926",
+      "handle": "TomozoP",
+      "text": "トングでパンを威嚇して追い込むゲームつくりました",
+      "likes": 6613,
+      "rts": 2695,
+      "replies": 21,
+      "views": 465169,
+      "time": "2026-12-10T10:09:19Z",
+      "query": "ゲーム"
+    }
+  ]
+}
