@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T23:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2133336382059987103",
+      "url": "https://x.com/sd_bt/status/2133336382059987103",
+      "handle": "sd_bt",
+      "text": "★☆お知らせ☆★\n\n#船津稜雅(3号車 #リョウガ)＆ #村田祐基(5号車 #ユーキ) \n『Samsung Galaxy Z Fold8・Samsung Galaxy S26 Ultra』\n広告出演決定✨\n\n▼公式YouTubeより順次動画公開👀\nhttps://www.youtube.com/@samsungjpn",
+      "likes": 1941,
+      "rts": 403,
+      "replies": 1,
+      "views": 19954,
+      "time": "2026-12-16T23:00:03Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133336371964289240",
+      "url": "https://x.com/akiko_lawson/status/2133336371964289240",
+      "handle": "akiko_lawson",
+      "text": "5日間限定の無料券チャレンジ(^^)\n今日はオリジナル菓子無料の2日目です♪\n\n1）このアカウントをフォロー\n2）この投稿をリポスト\n3）抽選で毎日1万名様に無料券！結果は自動でお知らせ",
+      "likes": 2020,
+      "rts": 9256,
+      "replies": 20,
+      "views": 61858,
+      "time": "2026-12-16T23:00:01Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133331492680130855",
+      "url": "https://x.com/mo_lunlun_gu/status/2133331492680130855",
+      "handle": "mo_lunlun_gu",
+      "text": "今朝もありがとうございました🎶\n何も準備できてなかった、新しいPCと仲良くなります\nピスタチオプレッツェル美味しかったので冬のお供におすすめです\n今夜も帰宅時間次第ですがVCR配信あったらよろしくお願いします！\n\n本日も微妙以下はやり過ごしてちょまのところに帰ってきてくださると嬉しいです！",
+      "likes": 1838,
+      "rts": 93,
+      "replies": 23,
+      "views": 26966,
+      "time": "2026-12-16T22:40:37Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133331015842385981",
+      "url": "https://x.com/kazamairohach/status/2133331015842385981",
+      "handle": "kazamairohach",
+      "text": "うおお(    ̀ʳ△ ̀)っ\n天気が悪い朝☔️☁️",
+      "likes": 1578,
+      "rts": 179,
+      "replies": 145,
+      "views": 26309,
+      "time": "2026-12-16T22:38:44Z",
+      "query": "日常"
+    }
+  ]
+}
