@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-16T00:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2132989087074136168",
+      "url": "https://x.com/p_kouhou/status/2132989087074136168",
+      "handle": "p_kouhou",
+      "text": "2027年2月18日(木)発売\n『ペルソナ４ リバイバル』\n「コスチュームバリエーション映像」公開🎉\n\nいつものバトルシーンとはひと味違った雰囲気を楽しんでくれよな！\n\n※Nintendo Switch™ 2 版は2027年5月20日発売予定です。\n#P4R",
+      "likes": 538,
+      "rts": 159,
+      "replies": 2,
+      "views": 12705,
+      "time": "2026-12-16T00:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132977000017183168",
+      "url": "https://x.com/AZKi_VDiVA/status/2132977000017183168",
+      "handle": "AZKi_VDiVA",
+      "text": "おはあずき☀️12月折り返しじゃ～！収録とお仕事頑張ってきます💨💨",
+      "likes": 2455,
+      "rts": 285,
+      "replies": 382,
+      "views": 29877,
+      "time": "2026-12-15T23:12:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132720004668010950",
+      "url": "https://x.com/veronhige/status/2132720004668010950",
+      "handle": "veronhige",
+      "text": "ニャーバランス！？",
+      "likes": 52858,
+      "rts": 4672,
+      "replies": 18,
+      "views": 729509,
+      "time": "2026-12-15T06:10:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132309795390828767",
+      "url": "https://x.com/nekoneko_karin/status/2132309795390828767",
+      "handle": "nekoneko_karin",
+      "text": "ずっと撫でれそう",
+      "likes": 57292,
+      "rts": 5388,
+      "replies": 90,
+      "views": 663874,
+      "time": "2026-12-14T03:00:46Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132068021263077562",
+      "url": "https://x.com/__aprt/status/2132068021263077562",
+      "handle": "__aprt",
+      "text": "いっけなーい\n\n遅刻、色欲、強欲、嫉妬、憤怒、暴食、怠惰、\n傲慢",
+      "likes": 67946,
+      "rts": 5090,
+      "replies": 95,
+      "views": 1213347,
+      "time": "2026-12-13T11:00:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
