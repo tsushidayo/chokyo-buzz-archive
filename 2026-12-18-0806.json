@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T23:06:53.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2132689476929695879",
+      "url": "https://x.com/zaramexsato/status/2132689476929695879",
+      "handle": "zaramexsato",
+      "text": "今クリームシチューは日本にしかないってツイートを見て震えてる\n嘘だ、あんなに「ぼく西洋からきたよ！」って顔してるのに日本食だったの\n第二のナポリタンじゃん",
+      "likes": 70101,
+      "rts": 6964,
+      "replies": 200,
+      "views": 3067622,
+      "time": "2026-12-15T04:09:29Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133535916362961164",
+      "url": "https://x.com/otani_emiri/status/2133535916362961164",
+      "handle": "otani_emiri",
+      "text": "みりにゃになでなでされる動画",
+      "likes": 51500,
+      "rts": 4522,
+      "replies": 379,
+      "views": 915197,
+      "time": "2026-12-17T12:12:56Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133487618138800519",
+      "url": "https://x.com/Ex_Albio/status/2133487618138800519",
+      "handle": "Ex_Albio",
+      "text": "登録者60万人ありがとうございます！！！！！！！！！！！\n\nなんとか目標達成できて超嬉しい🤗\n\nまだまだみんなと全力で進んでいくから今後ともよろしくお願いします🙇‍♂️🙌💪",
+      "likes": 47102,
+      "rts": 4469,
+      "replies": 631,
+      "views": 466357,
+      "time": "2026-12-17T09:01:01Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133563606046507063",
+      "url": "https://x.com/maegamiga_nagai/status/2133563606046507063",
+      "handle": "maegamiga_nagai",
+      "text": "山手線止まってて動かないし作業員達の準備体操を眺めることしかできない",
+      "likes": 25573,
+      "rts": 1222,
+      "replies": 27,
+      "views": 692838,
+      "time": "2026-12-17T14:02:58Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133687478427259033",
+      "url": "https://x.com/nino_honmono/status/2133687478427259033",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 19050,
+      "rts": 940,
+      "replies": 1962,
+      "views": 150947,
+      "time": "2026-12-17T22:15:11Z",
+      "query": "日常"
+    },
+    {
+      "id": "2131714907234259264",
+      "url": "https://x.com/kaomanddai/status/2131714907234259264",
+      "handle": "kaomanddai",
+      "text": "高市お膝元の奈良駅前で高市やめろデモやってました",
+      "likes": 56123,
+      "rts": 14472,
+      "replies": 330,
+      "views": 1637488,
+      "time": "2026-12-12T11:36:53Z",
+      "query": "日常"
+    }
+  ]
+}
