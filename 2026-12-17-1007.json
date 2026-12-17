@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T01:07:06.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133351531374428254",
+      "url": "https://x.com/natalie_mu/status/2133351531374428254",
+      "handle": "natalie_mu",
+      "text": "Snow Man佐久間大介\nダークメイクでコンテンポラリーダンス\nめちゃコミック新レーベルCM公開◻︎◼\ufe0e\n🔗https://natalie.mu/music/news/703217\n\n#SnowMan #佐久間大介",
+      "likes": 1304,
+      "rts": 427,
+      "replies": 1,
+      "views": 21262,
+      "time": "2026-12-17T00:00:15Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133343931215819007",
+      "url": "https://x.com/anime_chiikawa/status/2133343931215819007",
+      "handle": "anime_chiikawa",
+      "text": "🌼#ちいかわ占い🌼\n\nきょうの占い１位は『おうし座』💫\nラッキーパーソンは「個性的な人」🌈\n\n▼2位以下のランキングはこちらをチェック\nhttps://mezamashi.media/feature/chiikawa-fortune-daily\n\n#アニメちいかわ\n#ちいかわ",
+      "likes": 949,
+      "rts": 125,
+      "replies": 3,
+      "views": 41188,
+      "time": "2026-12-16T23:30:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133366578326761949",
+      "url": "https://x.com/milk_info/status/2133366578326761949",
+      "handle": "milk_info",
+      "text": "／\nこのあと放送📣\n＼\n本日12月17日(木)10:20～放送\nNHK Eテレ「NHK高校講座 ベーシック英語」に\nM!LKより #曽野舜太 がレギュラー出演します！\n\nぜひ、お楽しみに！\n@NHK_ETV\n#nhketv\n#MILK",
+      "likes": 769,
+      "rts": 57,
+      "replies": 1,
+      "views": 22132,
+      "time": "2026-12-17T01:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133366575155855723",
+      "url": "https://x.com/TDR_PR/status/2133366575155855723",
+      "handle": "TDR_PR",
+      "text": "ミステリアスアイランドで任務にあたる、ネモ船長のクルーたちのとある1日をご紹介🔍\nみなさんもミステリアスアイランドを訪れた際には、ぜひどんな1日を過ごしたか教えてくださいね✨",
+      "likes": 646,
+      "rts": 152,
+      "replies": 0,
+      "views": 17247,
+      "time": "2026-12-17T01:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133352730064228787",
+      "url": "https://x.com/mh_now/status/2133352730064228787",
+      "handle": "mh_now",
+      "text": "／\nモンハンNow 新シーズン開幕！記念キャンペーン 1日目\n＼\n\nモンハンNowオリジナルグッズやゲーム内で使えるアイテムが当たる！✨\n🎁12/17~12/20まで毎日1回応募可能！\n\n参加方法\n①@mh_now をフォロー\n②この投稿をリポスト\nその場で結果が届く！\n\n⏰12/20 23:59まで毎日開催！",
+      "likes": 267,
+      "rts": 898,
+      "replies": 5,
+      "views": 15667,
+      "time": "2026-12-17T00:05:01Z",
+      "query": "エンタメ"
+    }
+  ]
+}
