@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T03:05:11.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133395992930349428",
+      "url": "https://x.com/Stray_Kids_JP/status/2133395992930349428",
+      "handle": "Stray_Kids_JP",
+      "text": "Stray Kids、STAYのための盛りだくさんプレゼント..今日(17日) 新譜発売\n\nhttps://m.entertain.naver.com/home/article/109/0005654511",
+      "likes": 532,
+      "rts": 58,
+      "replies": 1,
+      "views": 33140,
+      "time": "2026-12-17T02:56:55Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133396530283614605",
+      "url": "https://x.com/urwataru/status/2133396530283614605",
+      "handle": "urwataru",
+      "text": "本日は盤外編で失礼します\n#カードゲームうさぎ \n#アニマルウォーズ",
+      "likes": 578,
+      "rts": 244,
+      "replies": 22,
+      "views": 15828,
+      "time": "2026-12-17T02:59:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133393480319963540",
+      "url": "https://x.com/Carpofficial_pr/status/2133393480319963540",
+      "handle": "Carpofficial_pr",
+      "text": "先程、現役ドラフトで加入する泉投手が球場に到着しました！⚾️\n\nこのあと、入団会見が行われます！\n\n#広島東洋カープ #泉圭輔 投手",
+      "likes": 629,
+      "rts": 144,
+      "replies": 6,
+      "views": 11623,
+      "time": "2026-12-17T02:46:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133385377239154984",
+      "url": "https://x.com/n0ah_kurumi/status/2133385377239154984",
+      "handle": "n0ah_kurumi",
+      "text": "おはょぉー₍ᐮ•✍•ᐮ₎◞ ̑̑",
+      "likes": 1206,
+      "rts": 57,
+      "replies": 166,
+      "views": 21989,
+      "time": "2026-12-17T02:14:44Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133393106410295630",
+      "url": "https://x.com/AzurPromilia_JP/status/2133393106410295630",
+      "handle": "AzurPromilia_JP",
+      "text": "【メンテナンス終了のお知らせ】\nメンテナンスが終了いたしました。\nご協力いただき、ありがとうございました。\n\n▼ メンテナンス協力のお礼\n秘虹晶×300\n※ゲーム内メールよりお受け取りください。\n\n▼ アップデート内容\nhttps://azurpromilia.jp/news/5341\n\n#アズールプロミリア #アズプロ",
+      "likes": 559,
+      "rts": 185,
+      "replies": 5,
+      "views": 17107,
+      "time": "2026-12-17T02:45:27Z",
+      "query": "エンタメ"
+    }
+  ]
+}
