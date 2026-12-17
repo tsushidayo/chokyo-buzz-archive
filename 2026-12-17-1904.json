@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T10:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2130996775272198642",
+      "url": "https://x.com/omoti_hsn/status/2130996775272198642",
+      "handle": "omoti_hsn",
+      "text": "このgif永遠に見れるくらい好き",
+      "likes": 73829,
+      "rts": 4496,
+      "replies": 79,
+      "views": 1338986,
+      "time": "2026-12-10T12:03:17Z",
+      "query": "生活"
+    },
+    {
+      "id": "2133466612955333009",
+      "url": "https://x.com/DECO27/status/2133466612955333009",
+      "handle": "DECO27",
+      "text": "お祝いありがとうございました\n40歳だ！！！！！！",
+      "likes": 45462,
+      "rts": 3861,
+      "replies": 519,
+      "views": 611917,
+      "time": "2026-12-17T07:37:33Z",
+      "query": "生活"
+    },
+    {
+      "id": "2131855080613912595",
+      "url": "https://x.com/Samurai55fu/status/2131855080613912595",
+      "handle": "Samurai55fu",
+      "text": "社長が出てきました！",
+      "likes": 173253,
+      "rts": 16656,
+      "replies": 354,
+      "views": 5033362,
+      "time": "2026-12-12T20:53:53Z",
+      "query": "生活"
+    },
+    {
+      "id": "2133396766020223063",
+      "url": "https://x.com/uni_mugi_hachi/status/2133396766020223063",
+      "handle": "uni_mugi_hachi",
+      "text": "子猫が心配でミルク中も隣にいる先住猫",
+      "likes": 10149,
+      "rts": 856,
+      "replies": 13,
+      "views": 121605,
+      "time": "2026-12-17T03:00:00Z",
+      "query": "生活"
+    },
+    {
+      "id": "2133443316352184609",
+      "url": "https://x.com/Osaka_Kaiyukan/status/2133443316352184609",
+      "handle": "Osaka_Kaiyukan",
+      "text": "ラッコフィギュア開幕～⛸\n \n審査員（飼育員）にしっかりアピールしてから… くるくるくるくるくるくる～🦦\n \n#ラッコは長いと5分ほど潜水できます\n#アリューシャン列島水槽\n#イマック",
+      "likes": 6352,
+      "rts": 875,
+      "replies": 10,
+      "views": 93770,
+      "time": "2026-12-17T06:04:58Z",
+      "query": "生活"
+    }
+  ]
+}
