@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T02:05:22.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2133343931215819007",
+      "url": "https://x.com/anime_chiikawa/status/2133343931215819007",
+      "handle": "anime_chiikawa",
+      "text": "🌼#ちいかわ占い🌼\n\nきょうの占い１位は『おうし座』💫\nラッキーパーソンは「個性的な人」🌈\n\n▼2位以下のランキングはこちらをチェック\nhttps://mezamashi.media/feature/chiikawa-fortune-daily\n\n#アニメちいかわ\n#ちいかわ",
+      "likes": 1218,
+      "rts": 150,
+      "replies": 3,
+      "views": 51199,
+      "time": "2026-12-16T23:30:03Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2133109879497806227",
+      "url": "https://x.com/McDonaldsJapan/status/2133109879497806227",
+      "handle": "McDonaldsJapan",
+      "text": "もしもティロリミックスが\nアニメになったら！？\n\nCV:\n高山みなみ\n三木眞一郎\n上田麗奈\n鵜澤正太郎\n伊駒ゆりえ",
+      "likes": 7447,
+      "rts": 1755,
+      "replies": 33,
+      "views": 495131,
+      "time": "2026-12-16T08:00:01Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2132804221514952948",
+      "url": "https://x.com/onita1001/status/2132804221514952948",
+      "handle": "onita1001",
+      "text": "この絵描いた時たぶん350時間ぐらいかかったけど、アニメ背景出身の知り合いと話した時に、同じような絵をアニメ背景なら数日、速い人なら1日で描くという話を聞いてしまって自分にはアニメ背景は無理だと思ったし、あの業界には人知を超えた存在がいるということを知った。アニメ業界怖すぎる。",
+      "likes": 53421,
+      "rts": 3640,
+      "replies": 224,
+      "views": 1799466,
+      "time": "2026-12-15T11:45:26Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2133135796429607070",
+      "url": "https://x.com/YahooNewsTopics/status/2133135796429607070",
+      "handle": "YahooNewsTopics",
+      "text": "【「マキバオー」新作アニメが決定】\nhttps://news.yahoo.co.jp/pickup/6606479",
+      "likes": 14012,
+      "rts": 5107,
+      "replies": 174,
+      "views": 2030823,
+      "time": "2026-12-16T09:43:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2133140090352534003",
+      "url": "https://x.com/korinojoheki_pr/status/2133140090352534003",
+      "handle": "korinojoheki_pr",
+      "text": "🔷🧊❤️……❄️……❤️🧊🔷\nTVアニメ #氷の城壁\n予告公開\n\n🔷第26話「存在」\n\nクリスマス到来🎄\n小雪と湊はクリスマスデートで…\nhttps://www.youtube.com/watch?v=02SHuxEaRoE&feature=youtu.be\n\n❄️毎週木曜 よる11時56分からTBS系28局にて全国同時放送\nAT-Xは毎週日曜よる10時30分～",
+      "likes": 7729,
+      "rts": 917,
+      "replies": 12,
+      "views": 260107,
+      "time": "2026-12-16T10:00:04Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2133366569153749490",
+      "url": "https://x.com/GAME_KNIVES_OUT/status/2133366569153749490",
+      "handle": "GAME_KNIVES_OUT",
+      "text": "／˳ᐧ˚ \n🍀荒野行動×TVアニメ「ブラッククローバー」\n　　コラボ開始！\n＼˚ᐧ˳\n\nアスタ、ユノとノエルが荒野に来たら…!?\n一体どうなる？🤔\n\n3人を招待すると\nコラボガチャ×10を無料GET！\n\nフォロー＆RPで抽選5名様に\nアマギフ2000円分をプレゼント！🎁",
+      "likes": 326,
+      "rts": 554,
+      "replies": 251,
+      "views": 23828,
+      "time": "2026-12-17T01:00:00Z",
+      "query": "アニメ"
+    }
+  ]
+}
