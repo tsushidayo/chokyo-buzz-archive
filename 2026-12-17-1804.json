@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2133487371660230725",
+      "url": "https://x.com/snowman_ssw/status/2133487371660230725",
+      "handle": "snowman_ssw",
+      "text": "文化放送『Snow Manの素のまんま』\n本日夜9時より放送です！\n\n⛄️今夜のメンバー⛄️\n\n#宮舘涼太\n#渡辺翔太\nの２人です！\n今週は文化放送スペシャルウィーク！\nぜひリアルタイムでお楽しみください！❤️💙\n\n放送中は #素のまんま でポストして一緒に盛り上がりましょう！",
+      "likes": 1200,
+      "rts": 299,
+      "replies": 0,
+      "views": 11528,
+      "time": "2026-12-17T09:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133487368137302154",
+      "url": "https://x.com/granbluefantasy/status/2133487368137302154",
+      "handle": "granbluefantasy",
+      "text": "【グランブルーファンタジー】いまは遠い、あの空からのメッセージ。 本日の差出人はラジエルです。 #グラブル",
+      "likes": 1054,
+      "rts": 438,
+      "replies": 7,
+      "views": 22037,
+      "time": "2026-12-17T09:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133487364194304443",
+      "url": "https://x.com/McDonaldsJapan/status/2133487364194304443",
+      "handle": "McDonaldsJapan",
+      "text": "「明日12/18(金)16時30分、\n倍バーガーとのコラボ動画\n見よー？」",
+      "likes": 1239,
+      "rts": 445,
+      "replies": 15,
+      "views": 35075,
+      "time": "2026-12-17T09:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133486776228688087",
+      "url": "https://x.com/reissuerecords/status/2133486776228688087",
+      "handle": "reissuerecords",
+      "text": "━━━━━━━━━━━━━\n米津玄師 2026 TOUR / GHOST\n━━━━━━━━━━━━━\nツアー14本目、Kアリーナ横浜にて\n国内ファイナルを迎えます。\n\n長野から走り続けたGHOSTツアー\n今夜が国内最後のステージです。\n\nお越しの皆さま、\n最高の夜にしましょう。\n\n#米津玄師2026TOUR_GHOST",
+      "likes": 3080,
+      "rts": 743,
+      "replies": 97,
+      "views": 23931,
+      "time": "2026-12-17T08:57:40Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133479159431401721",
+      "url": "https://x.com/lanlan_sub/status/2133479159431401721",
+      "handle": "lanlan_sub",
+      "text": "もしもし、らんです。\n\nまだしたまぶたのけいれんがつづいてます。\n\nかなしいです。\n\nしゃっくりがむげんにつづくくらいいやです。\n\nらんでした。",
+      "likes": 1647,
+      "rts": 254,
+      "replies": 203,
+      "views": 12654,
+      "time": "2026-12-17T08:27:24Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133466612955333009",
+      "url": "https://x.com/DECO27/status/2133466612955333009",
+      "handle": "DECO27",
+      "text": "お祝いありがとうございました\n40歳だ！！！！！！",
+      "likes": 25442,
+      "rts": 2343,
+      "replies": 366,
+      "views": 293476,
+      "time": "2026-12-17T07:37:33Z",
+      "query": "エンタメ"
+    }
+  ]
+}
