@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-17T19:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133627234623873180",
+      "url": "https://x.com/Vamp_Kuzu/status/2133627234623873180",
+      "handle": "Vamp_Kuzu",
+      "text": "配信見てくれた人ありがとう\n中型ヒリつきやべえな一生初見で楽しめる\n明日こそ大型チーター成功させるぞ",
+      "likes": 3274,
+      "rts": 383,
+      "replies": 184,
+      "views": 64921,
+      "time": "2026-12-17T18:15:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133626192578421174",
+      "url": "https://x.com/BIG_Tsukahara/status/2133626192578421174",
+      "handle": "BIG_Tsukahara",
+      "text": "そろそろ限界だから明日の配信開始の時ちょっと時間ください注意喚起",
+      "likes": 1226,
+      "rts": 100,
+      "replies": 24,
+      "views": 47258,
+      "time": "2026-12-17T18:11:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133626133627425169",
+      "url": "https://x.com/Lauren_iroas/status/2133626133627425169",
+      "handle": "Lauren_iroas",
+      "text": "本日もありがとうございました\nなんか仲間強くないですか？",
+      "likes": 2784,
+      "rts": 395,
+      "replies": 114,
+      "views": 45549,
+      "time": "2026-12-17T18:11:25Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133625670265934207",
+      "url": "https://x.com/Kanae_2434/status/2133625670265934207",
+      "handle": "Kanae_2434",
+      "text": "今日もみんながんばってた！\nうれしいね\nあしたはぼくもがんばろう",
+      "likes": 2816,
+      "rts": 343,
+      "replies": 115,
+      "views": 49401,
+      "time": "2026-12-17T18:09:35Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133624709430628756",
+      "url": "https://x.com/Vamp_Kuzu/status/2133624709430628756",
+      "handle": "Vamp_Kuzu",
+      "text": "#Kuzuart に #VCRSTORY がついている投稿はVCR内で使わせて頂く場合がございます良ければ良ければ",
+      "likes": 2916,
+      "rts": 369,
+      "replies": 17,
+      "views": 76645,
+      "time": "2026-12-17T18:05:46Z",
+      "query": "エンタメ"
+    }
+  ]
+}
