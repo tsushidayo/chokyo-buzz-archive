@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T15:14:25.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2133577967787823178",
+      "url": "https://x.com/suchi_paint/status/2133577967787823178",
+      "handle": "suchi_paint",
+      "text": "す ち 、 起 き ま し た 。\n\nおはよ。\n\n#すちくん誕生日だよおきて2026",
+      "likes": 4223,
+      "rts": 2025,
+      "replies": 471,
+      "views": 27738,
+      "time": "2026-12-17T15:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133577066549571835",
+      "url": "https://x.com/reco_thursday/status/2133577066549571835",
+      "handle": "reco_thursday",
+      "text": "/\n#吉田仁人 の  #レコメン！\n24時からは、全国ネット放送🌈✨🌈✨\n\\\n\n木曜人の皆さんに、ブース内の仁人くんをの様子をお届け👀💕\n\nここからも皆さんで #レコメン！ \nPOSTして一緒に盛り上げお願いします📱✨\nhttps://radiko.jp/share/?t=20261217240000&sid=QRR",
+      "likes": 5198,
+      "rts": 981,
+      "replies": 23,
+      "views": 43970,
+      "time": "2026-12-17T14:56:27Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133573822133768596",
+      "url": "https://x.com/ado1024imokenp/status/2133573822133768596",
+      "handle": "ado1024imokenp",
+      "text": "皆様お待たせしました。\n\nSnoop Dogg、Tori Kelly、Official髭男dismの藤原聡さんと私（何故？）\nによるメインテーマ\n「STRANGER THAN HEAVEN」\nの配信がスタートいたしました。\nhttps://strangerthanheaven.lnk.to/STHSGJPPu  \n\nリリックビデオも公開されております\nhttps://www.youtube.com/watch?si=CEng2rzth1iHcDtI&v=U38-9iHDxKo&feature=youtu.be",
+      "likes": 5118,
+      "rts": 1101,
+      "replies": 152,
+      "views": 91966,
+      "time": "2026-12-17T14:43:33Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133572236871090601",
+      "url": "https://x.com/nogizaka46/status/2133572236871090601",
+      "handle": "nogizaka46",
+      "text": "【ブログ更新 岡本姫奈】 お誕生日でした！  #hinadaniblog\nhttps://www.nogizaka46.com/s/n46/diary/detail/105093?ima=3713\n#乃木坁46 #岡本姫奈",
+      "likes": 3624,
+      "rts": 593,
+      "replies": 33,
+      "views": 70625,
+      "time": "2026-12-17T14:37:15Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133487618138800519",
+      "url": "https://x.com/Ex_Albio/status/2133487618138800519",
+      "handle": "Ex_Albio",
+      "text": "登録者60万人ありがとうございます！！！！！！！！！！！\n\nなんとか目標達成できて超嬉しい🤗\n\nまだまだみんなと全力で進んでいくから今後ともよろしくお願いします🙇‍♂️🙌💪",
+      "likes": 41012,
+      "rts": 4092,
+      "replies": 605,
+      "views": 388229,
+      "time": "2026-12-17T09:01:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133453040246280233",
+      "url": "https://x.com/oricon/status/2133453040246280233",
+      "handle": "oricon",
+      "text": "日曜夕方に東京都心で初雪の可能性\n12月に1cm以上の積雪なら22年ぶり\nhttps://www.oricon.co.jp/article/3470263/?utm_source=Twitter&utm_medium=social&ref_cd=jstw003\n⠀\n12/20(日)は朝から雨が降り、夕方以降は次第に雪に変わる可能性。1cm以上の積雪が観測されれば12月としては22年ぶりとなる。路面の凍結などに要注意。",
+      "likes": 11227,
+      "rts": 4533,
+      "replies": 34,
+      "views": 1458954,
+      "time": "2026-12-17T06:43:37Z",
+      "query": "エンタメ"
+    }
+  ]
+}
