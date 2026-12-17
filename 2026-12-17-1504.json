@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "猫",
+  "genres": [
+    "猫"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T06:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133396766020223063",
+      "url": "https://x.com/uni_mugi_hachi/status/2133396766020223063",
+      "handle": "uni_mugi_hachi",
+      "text": "子猫が心配でミルク中も隣にいる先住猫",
+      "likes": 5580,
+      "rts": 477,
+      "replies": 9,
+      "views": 65621,
+      "time": "2026-12-17T03:00:00Z",
+      "query": "猫"
+    },
+    {
+      "id": "2133175869967659309",
+      "url": "https://x.com/uni_mugi_hachi/status/2133175869967659309",
+      "handle": "uni_mugi_hachi",
+      "text": "先住猫から離れなくなった2匹の保護猫",
+      "likes": 30717,
+      "rts": 2377,
+      "replies": 32,
+      "views": 529774,
+      "time": "2026-12-16T12:22:14Z",
+      "query": "猫"
+    },
+    {
+      "id": "2131726039487594527",
+      "url": "https://x.com/shizuwarahinata/status/2131726039487594527",
+      "handle": "shizuwarahinata",
+      "text": "猫の毛繕い、ずっと見てられる…",
+      "likes": 59988,
+      "rts": 5503,
+      "replies": 91,
+      "views": 1071180,
+      "time": "2026-12-12T12:21:08Z",
+      "query": "猫"
+    },
+    {
+      "id": "2133075968055292101",
+      "url": "https://x.com/kane199903/status/2133075968055292101",
+      "handle": "kane199903",
+      "text": "子猫がこうやってこっち見てる〜🐱",
+      "likes": 6823,
+      "rts": 1124,
+      "replies": 37,
+      "views": 145237,
+      "time": "2026-12-16T05:45:16Z",
+      "query": "猫"
+    },
+    {
+      "id": "2133418326013747436",
+      "url": "https://x.com/Aouri_cp/status/2133418326013747436",
+      "handle": "Aouri_cp",
+      "text": "この顔で1番凶暴な実家猫",
+      "likes": 4861,
+      "rts": 701,
+      "replies": 421,
+      "views": 34048,
+      "time": "2026-12-17T04:25:40Z",
+      "query": "猫"
+    }
+  ]
+}
