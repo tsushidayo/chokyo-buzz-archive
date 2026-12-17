@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-17T08:08:07.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2133472842331443256",
+      "url": "https://x.com/TravisJapan_cr/status/2133472842331443256",
+      "handle": "TravisJapan_cr",
+      "text": "⋰ アーカイブ公開 ⋱\n\n2026.12.16 に行われた\nYouTube生配信アーカイブを公開いたしました🌈\n\nTravis Japan 4th Album 'Jewelry Basket' \n㊗️発売記念生配信\n https://www.youtube.com/live/FiZcqK0OtRw\n\n是非何度でもご覧ください💃 ˎˊ˗\n\n #TravisJapan #トラジャ #JewelryBasket",
+      "likes": 903,
+      "rts": 262,
+      "replies": 4,
+      "views": 12238,
+      "time": "2026-12-17T08:02:18Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133472767164952959",
+      "url": "https://x.com/iD7Mng_Ogami/status/2133472767164952959",
+      "handle": "iD7Mng_Ogami",
+      "text": "【ゲーム情報】\n『HELLO！レインボーシティ！！虎於』ログインボーナスを実施中！\nログインボーナスでは、ラジオの冒頭部分をお届け＆ラジオチケットをプレゼント！\nチケットを使うとラジオの続きを聴くことができちゃいます！\n12/17~12/24の開催期間中にぜひログインしてみてくださいね！\n#アイナナ",
+      "likes": 158,
+      "rts": 58,
+      "replies": 0,
+      "views": 12806,
+      "time": "2026-12-17T08:02:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133472712769319046",
+      "url": "https://x.com/ArknightsStaff/status/2133472712769319046",
+      "handle": "ArknightsStaff",
+      "text": "【#統合戦略】\nテーマ「堕落者の黒流樹海」の開催を記念し、特設サイトを公開！2027年1月6日（水）15:59までに冒険の記録をシェアして賞品を獲得しよう！\n\n▼ここから参加！\nhttps://blackflowofdrowningseekers.arknights.jp/\n\n※詳細及び注意事項はキャンペーンサイトをご確認ください。\n#アークナイツ",
+      "likes": 294,
+      "rts": 173,
+      "replies": 0,
+      "views": 17127,
+      "time": "2026-12-17T08:01:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133472633169850801",
+      "url": "https://x.com/spalik_jp/status/2133472633169850801",
+      "handle": "spalik_jp",
+      "text": "＼✨❄️ハッピーホリデー❄️✨／\nスパークライダーからの\nホリデーメッセージをお届けします✉️💫\n\n今日届けてくれたのは…\n🍿ラスカ！\n\nルミナステアにも\n贈り物が届いているようです🎁✨\n.🕴 ⋅ ˖⊥ ₊ ⟡ ⋆.🕴 ⋅ ˖⊥ ₊ ⟡ ⋆\n🎄今すぐルミナステアへ！\nhttps://apps.apple.com/jp/app/%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%82%B9%E3%83%91%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%B3%E3%82%AF-%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA/id6760274605\n#スパリク #ディズニー",
+      "likes": 2906,
+      "rts": 1090,
+      "replies": 0,
+      "views": 30384,
+      "time": "2026-12-17T08:01:28Z",
+      "query": "エンタメ"
+    }
+  ]
+}
