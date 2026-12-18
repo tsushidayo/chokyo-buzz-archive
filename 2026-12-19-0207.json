@@ -1,0 +1,78 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常",
+    "ペット",
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-18T17:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133925265965457682",
+      "url": "https://x.com/Nintendo/status/2133925265965457682",
+      "handle": "Nintendo",
+      "text": "宮本です。映画『ゼルダの伝説』のNintendo Directを12月22日（火）23時より配信します。\nこのダイレクトでは、初めて実写映画として描かれる「ゼルダの伝説」の世界を、初公開の映像でご紹介します。お時間のある方はぜひご覧ください。\nhttps://www.nintendo.com/zelda-movie/us/index.html?utm_source=twitter&utm_medium=social&utm_content=20261218&utm_campaign=zelda-movie",
+      "likes": 58919,
+      "rts": 19079,
+      "replies": 305,
+      "views": 2603355,
+      "time": "2026-12-18T14:00:04Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133175869967659309",
+      "url": "https://x.com/uni_mugi_hachi/status/2133175869967659309",
+      "handle": "uni_mugi_hachi",
+      "text": "先住猫から離れなくなった2匹の保護猫",
+      "likes": 42593,
+      "rts": 3248,
+      "replies": 41,
+      "views": 707453,
+      "time": "2026-12-16T12:22:14Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133834654104924454",
+      "url": "https://x.com/sakanaction/status/2133834654104924454",
+      "handle": "sakanaction",
+      "text": "12/31(木)19:20から放送\n第77回NHK紅白歌合戦\n\nサカナクションが披露する曲目が決定しました。\n「夜の踊り子」「新宝島」の2曲お送りします。\n\n▼番組特設サイト\nhttps://www.nhk.or.jp/kouhaku/?cid=khhk-artistpr-khhp-2612-kyokumoku\n\n#NHK紅白 #紅白歌合戦",
+      "likes": 28189,
+      "rts": 5435,
+      "replies": 144,
+      "views": 618313,
+      "time": "2026-12-18T08:00:00Z",
+      "query": "日常"
+    },
+    {
+      "id": "2133535916362961164",
+      "url": "https://x.com/otani_emiri/status/2133535916362961164",
+      "handle": "otani_emiri",
+      "text": "みりにゃになでなでされる動画",
+      "likes": 71139,
+      "rts": 5785,
+      "replies": 476,
+      "views": 1680323,
+      "time": "2026-12-17T12:12:56Z",
+      "query": "日常"
+    },
+    {
+      "id": "2132792142351540607",
+      "url": "https://x.com/jirosan77/status/2132792142351540607",
+      "handle": "jirosan77",
+      "text": "大渋滞を引き起こすストーブ",
+      "likes": 25007,
+      "rts": 1980,
+      "replies": 28,
+      "views": 318652,
+      "time": "2026-12-15T10:57:26Z",
+      "query": "日常"
+    }
+  ]
+}
