@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-18T13:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133910671490531655",
+      "url": "https://x.com/livedoornews/status/2133910671490531655",
+      "handle": "livedoornews",
+      "text": "【速報】北海道で最大震度5強の地震が発生 津波の被害の心配なし\nhttps://news.livedoor.com/article/detail/33097777/\n\n21時54分頃、北海道東方沖を震源とする地震があった。地震の規模はM7.2、最大震度5強を北海道で観測している。この地震により、日本の沿岸では若干の海面変動があるかもしれないが、被害の心配はない。",
+      "likes": 654,
+      "rts": 668,
+      "replies": 18,
+      "views": 98138,
+      "time": "2026-12-18T13:02:04Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133910687890207150",
+      "url": "https://x.com/NDMA_bousai/status/2133910687890207150",
+      "handle": "NDMA_bousai",
+      "text": "【地震情報】18日21時55分頃、根室地方中部で震度5強の地震がありました。今後の情報に注意してください。強い揺れのあった地域の皆さんは落ち着いて行動してください。",
+      "likes": 464,
+      "rts": 387,
+      "replies": 3,
+      "views": 51532,
+      "time": "2026-12-18T13:02:08Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133910620986904808",
+      "url": "https://x.com/earthquake_jp/status/2133910620986904808",
+      "handle": "earthquake_jp",
+      "text": "■■気象庁情報■■18日　21時55分頃　北海道東方沖（N43.7/E147）にて　最大震度5強（M7.2）の地震が発生。　震源の深さは40km。#saigai #jishin #earthquake",
+      "likes": 166,
+      "rts": 205,
+      "replies": 0,
+      "views": 39638,
+      "time": "2026-12-18T13:01:52Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133910560676933973",
+      "url": "https://x.com/tenkijp_jishin/status/2133910560676933973",
+      "handle": "tenkijp_jishin",
+      "text": "18日21時55分頃、北海道で最大震度5強を観測する地震がありました。震源地は北海道東方沖、M7.2。若干の海面変動があるかもしれませんが被害の心配はありません。 https://earthquake.tenki.jp/bousai/earthquake/detail/2026/12/18/2026-12-18-21-55-08.html #jishin #地震  #alert",
+      "likes": 182,
+      "rts": 325,
+      "replies": 3,
+      "views": 27377,
+      "time": "2026-12-18T13:01:38Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2133910385074061716",
+      "url": "https://x.com/livedoornews/status/2133910385074061716",
+      "handle": "livedoornews",
+      "text": "【津波情報 2026年12月18日】\n津波予報（若干の海面変動）を発表しました。\n［震源に関する情報］\n21時54分頃、北海道東方沖を震源とする地震。震源の深さは約40km、地震の規模はM7.2と推定。",
+      "likes": 172,
+      "rts": 131,
+      "replies": 4,
+      "views": 44203,
+      "time": "2026-12-18T13:00:56Z",
+      "query": "ニュース"
+    }
+  ]
+}
