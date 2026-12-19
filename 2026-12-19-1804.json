@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-19T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2134212264085655724",
+      "url": "https://x.com/uma_musu/status/2134212264085655724",
+      "handle": "uma_musu",
+      "text": "【#ぱかライブTV ゲストクイズ！①】\n#ウマ娘 のモチーフ馬に深く関わる現役調教師が、スタジオゲストに登場予定！\n\nヒント「栗東所属」\n\nぜひ、予想をリプライで書いてくださいね♪",
+      "likes": 635,
+      "rts": 300,
+      "replies": 36,
+      "views": 36443,
+      "time": "2026-12-19T09:00:30Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134212155918696661",
+      "url": "https://x.com/Cho_KaguyaHime/status/2134212155918696661",
+      "handle": "Cho_KaguyaHime",
+      "text": "╭━━━━━━━━╮\n　#ツクヨミ感謝祭\n　開催まで1週間🥞\n╰━ｖ━━━━━━╯\n\n…から時間は少し遡り、かぐや復活ライブの1週間前。\n\n本番を控えたかぐや・彩葉・ヤチヨは、\n深夜の研究所で準備をしていた。\n\n▽リプライから3人の会話を覗いてみる",
+      "likes": 1781,
+      "rts": 935,
+      "replies": 13,
+      "views": 28371,
+      "time": "2026-12-19T09:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134212189976428899",
+      "url": "https://x.com/shirakamifubuki/status/2134212189976428899",
+      "handle": "shirakamifubuki",
+      "text": "そろそろはじまんぼーう！\n白上の結末は……如何に！？！？",
+      "likes": 716,
+      "rts": 145,
+      "replies": 118,
+      "views": 20557,
+      "time": "2026-12-19T09:00:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134212189049471119",
+      "url": "https://x.com/kazamairohach/status/2134212189049471119",
+      "handle": "kazamairohach",
+      "text": "📢本日20時配信\n\n#ホロ幸運研究所 風真いろは視点👀\nhttps://www.youtube.com/live/9E0QAdJiYIo?feature=share\n\nマイクラきかくきちゃ！！！\n\nここで使わずどこで使うんだ！！運！！",
+      "likes": 702,
+      "rts": 178,
+      "replies": 68,
+      "views": 14386,
+      "time": "2026-12-19T09:00:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134212162134646894",
+      "url": "https://x.com/NARUTO_kousiki/status/2134212162134646894",
+      "handle": "NARUTO_kousiki",
+      "text": "『NARUTO-ナルト- SHADOW RISING』\n⠀\n岸本斉史先生よりコメントが到着✉️\n⠀\n2027年、週刊少年ジャンプにて週刊連載予定！\n#PROJECT_RASENGAN #NARUTO",
+      "likes": 788,
+      "rts": 392,
+      "replies": 1,
+      "views": 15123,
+      "time": "2026-12-19T09:00:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134212157617414593",
+      "url": "https://x.com/Anime_W_Trigger/status/2134212157617414593",
+      "handle": "Anime_W_Trigger",
+      "text": "◤◢◤コラボカフェ開催決定‼ ◢◤◢\n\n2027年1月27日（水）より、スイーツパラダイス8店舗にて\nコラボカフェの開催が決定しました☕\n※店舗により開催期間が異なります。\n\n冬がテーマのイラストを使用したグッズやオリジナルメニューを\n展開しますのでお楽しみに！\n\n▼詳細はこちら！\nhttps://t.co/5jEoKbp6pO\n\n#ワールドトリガー　＃スイパラ",
+      "likes": 826,
+      "rts": 302,
+      "replies": 0,
+      "views": 13708,
+      "time": "2026-12-19T09:00:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
