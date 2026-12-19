@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-19T05:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2131228524359077930",
+      "url": "https://x.com/fromsoftware_pr/status/2131228524359077930",
+      "handle": "fromsoftware_pr",
+      "text": "新作アクションゲーム『ARMORED CORE PRISONER’S VIGIL』を発表いたしました。2027年発売予定です。ご期待いただければ幸いです。",
+      "likes": 200670,
+      "rts": 86683,
+      "replies": 1811,
+      "views": 8993750,
+      "time": "2026-12-11T03:24:11Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2133493202619613307",
+      "url": "https://x.com/hitomise_com/status/2133493202619613307",
+      "handle": "hitomise_com",
+      "text": "寿司を握るゲームを作りました\n\nhttps://se-n.com/sushisho/",
+      "likes": 8645,
+      "rts": 1287,
+      "replies": 56,
+      "views": 3666547,
+      "time": "2026-12-17T09:23:12Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2132060967957897558",
+      "url": "https://x.com/denfaminicogame/status/2132060967957897558",
+      "handle": "denfaminicogame",
+      "text": "【90%オフ】宇宙探索サバイバルゲーム『ASTRONEER』が“300円台”で買えるセールが開催中。最大4人マルチにも対応の人気作\nhttps://news.denfaminicogamer.jp/news/261213g\n\n未知の惑星を探索し、基地を建てたり物資を集めたりしながら調査・開拓を進めていく。探索中は謎めいた建造物やアーティファクトが見つかることも",
+      "likes": 20911,
+      "rts": 4496,
+      "replies": 23,
+      "views": 4362037,
+      "time": "2026-12-13T10:32:01Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2132048194662191567",
+      "url": "https://x.com/AUTOMATONJapan/status/2132048194662191567",
+      "handle": "AUTOMATONJapan",
+      "text": "最大8人協力・“カジノ掘り出し”ギャンブルゲーム『アンダーグラウンドカジノ』発表＋Steam体験版配信。土の下に眠る「地下カジノ」を採掘、“爆発不可避”のマシンでチップ稼ぎ\nhttps://automaton-media.com/articles/newsjp/20261213-484766/\n『ウーマンコミュニケーション』開発者の新作",
+      "likes": 10183,
+      "rts": 1447,
+      "replies": 5,
+      "views": 1359948,
+      "time": "2026-12-13T09:41:15Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134054031245074705",
+      "url": "https://x.com/famitsu/status/2134054031245074705",
+      "handle": "famitsu",
+      "text": "ヴァンサバ開発者の4人対戦アクションゲーム『Vampire Party』がSteamで配信開始。21日1時まで無料なのでとりあえず貰っとけ！\nhttps://www.famitsu.com/article/202612/97923\n\nソロでも遊べるけど、フレンドとギャーギャー言いながらサクッとユルく遊ぶのがベスト。あと多分ヴァンパイアはいない",
+      "likes": 5001,
+      "rts": 1653,
+      "replies": 18,
+      "views": 524405,
+      "time": "2026-12-18T22:31:44Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134122696816611760",
+      "url": "https://x.com/iD7Mng_Ogami/status/2134122696816611760",
+      "handle": "iD7Mng_Ogami",
+      "text": "【ゲーム情報】\nMEZZO\"の新曲『Trust』パフォーマンス映像をチラ見せ…！\n\nフル版は【12/22(火) 0時】より、YouTubeにてプレミア公開予定です！\n🔗 https://www.youtube.com/watch?v=0izo5r21Y8k&feature=youtu.be\n\n12/22 17:00より、連動イベント開催＆限定ストーリー『Trust』をお届け！\n#アイナナ",
+      "likes": 6933,
+      "rts": 3048,
+      "replies": 7,
+      "views": 156031,
+      "time": "2026-12-19T03:04:35Z",
+      "query": "ゲーム"
+    }
+  ]
+}
