@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "総合",
+  "genres": [
+    "総合"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-19T21:05:32.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134390385745244270",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2134390385745244270",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "筋トレ中に猫が真横に来て座るのまじ可愛い",
+      "likes": 2039,
+      "rts": 153,
+      "replies": 115,
+      "views": 28975,
+      "time": "2026-12-19T20:48:17Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134379654387814834",
+      "url": "https://x.com/ProjectRED_Toei/status/2134379654387814834",
+      "handle": "ProjectRED_Toei",
+      "text": "⚔️『鉄火ノ超理人 #メシアガレイド』🍚\n❖──────────❖\n🍳今週のメニュー①🍽️\nさぁ、召し上がれ！\n✨メインビジュアル大解禁✨\n❖──────────❖\n\n新時代の《クッキングヒーロー》が爆誕!!🍣\n\n【PROJECT R.E.D.】第3弾🔥 \n『鉄火ノ超理人メシアガレイド』\n2027年2月21日(日)より \nテレビ朝日系にてオーダーアップ！",
+      "likes": 2806,
+      "rts": 1465,
+      "replies": 31,
+      "views": 61930,
+      "time": "2026-12-19T20:05:39Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134352679405289557",
+      "url": "https://x.com/Kanae_2434/status/2134352679405289557",
+      "handle": "Kanae_2434",
+      "text": "色々な人に助けられる一日でしたな。\nイグナス買えたし利確もできて嬉し〜〜！\n\nまたあしたもたのしみ",
+      "likes": 3741,
+      "rts": 328,
+      "replies": 136,
+      "views": 71569,
+      "time": "2026-12-19T18:18:27Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134351694767300718",
+      "url": "https://x.com/Vamp_Kuzu/status/2134351694767300718",
+      "handle": "Vamp_Kuzu",
+      "text": "配信見てくれた人ありがとう\n今日も学びが熱かった明日は20キルか",
+      "likes": 5184,
+      "rts": 407,
+      "replies": 194,
+      "views": 96805,
+      "time": "2026-12-19T18:14:33Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134350700813697498",
+      "url": "https://x.com/stylishnoob/status/2134350700813697498",
+      "handle": "stylishnoob",
+      "text": "俺は　銀色の稲妻だ‼️",
+      "likes": 4270,
+      "rts": 438,
+      "replies": 20,
+      "views": 103233,
+      "time": "2026-12-19T18:10:36Z",
+      "query": "総合"
+    }
+  ]
+}
