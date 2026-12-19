@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-19T15:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134302793167155389",
+      "url": "https://x.com/boc_chama/status/2134302793167155389",
+      "handle": "boc_chama",
+      "text": "🥜🍟🍲🍙ヒロ誕生日おめでとう🌭🍡🥟🍕\n\n#HBDヒロ\n#BUMPOFCHICKEN\n#RatioClavis\n#BOC30th",
+      "likes": 2622,
+      "rts": 658,
+      "replies": 85,
+      "views": 17087,
+      "time": "2026-12-19T15:00:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134302789648183712",
+      "url": "https://x.com/nijisanji_app/status/2134302789648183712",
+      "handle": "nijisanji_app",
+      "text": "【#月ノ美兎 オリジナル楽曲リリース🐰】\n月ノ美兎(@MitoTsukino)のオリジナル楽曲\n「無限の光が1秒遅れて届く」が、本日12/20(日)0:00より各種音楽配信サービスにて順次リリース開始！\n\n▼各配信サイトはこちら！\nhttps://linkco.re/g0YBH9st",
+      "likes": 2001,
+      "rts": 554,
+      "replies": 0,
+      "views": 75421,
+      "time": "2026-12-19T15:00:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134302757032997317",
+      "url": "https://x.com/MitoTsukino/status/2134302757032997317",
+      "handle": "MitoTsukino",
+      "text": "✨月ノ美兎 新曲配信✨\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n　　『無限の光が1秒遅れて届く』\n＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿\n\n　　作詞・作曲・編曲：フロクロ\n   衣装デザイン・ジャケット:Kaneni\n\n各サブスク配信▶︎https://linkco.re/g0YBH9st",
+      "likes": 1746,
+      "rts": 711,
+      "replies": 21,
+      "views": 25643,
+      "time": "2026-12-19T15:00:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134302755380510998",
+      "url": "https://x.com/hasunosora_SIC/status/2134302755380510998",
+      "handle": "hasunosora_SIC",
+      "text": "🪷 #藤島慈生誕祭2026🪷\n　 📢拡散希望📢\n⚡緊急プレミア公開⚡\n 🎶リリックビデオ🎶\n  ✋ハロめぐ讃歌🎙\n\n⏱2026年12月20日（日）\n10分後の0:10より緊急プレミア公開！\n　　Coming soone......\n\nhttps://www.youtube.com/watch?v=PRGmqzSxylQ&feature=youtu.be\n\n#蓮ノ空 #lovelive",
+      "likes": 1649,
+      "rts": 1388,
+      "replies": 6,
+      "views": 39610,
+      "time": "2026-12-19T15:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134302752788644046",
+      "url": "https://x.com/boc_official_/status/2134302752788644046",
+      "handle": "boc_official_",
+      "text": "HAPPY BIRTHDAY HIRO!!\nGuitarの増川弘明が47歳の誕生日を迎えました。",
+      "likes": 3300,
+      "rts": 844,
+      "replies": 57,
+      "views": 24087,
+      "time": "2026-12-19T15:00:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
