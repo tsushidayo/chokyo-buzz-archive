@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-20T07:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134544639839572397",
+      "url": "https://x.com/nijisanji_app/status/2134544639839572397",
+      "handle": "nijisanji_app",
+      "text": "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n　　　   にじさんじ Girls Idol Festival\n　　〜虹をつないで、未来を見つけて〜\n　　　　 　 本日17:00開演！\n　　┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧\n\nにじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜Prism Stageは\nいよいよ本日12月20日(日)17:00スタート🎉\n\n会場や配信で皆さんをお待ちしています！\n\n🌈チケット詳細\nhttps://t.co/toJZsKf3bG\n※購入期限：2027年1月5日(火) 23:59まで\n\n🌈メイン配信(ニコニコ生放送)\nhttps://t.co/ij2W8aYRr5\n\n🌈ライブ冒頭(YouTube)\nhttps://t.co/xXG8OHbhDd\n\n🌈特設サイト\nhttps://t.co/LYW5DMNhYW\n\n#にじきみ_Prism",
+      "likes": 986,
+      "rts": 286,
+      "replies": 1,
+      "views": 49300,
+      "time": "2026-12-20T07:01:14Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134544565365522798",
+      "url": "https://x.com/super_beaver/status/2134544565365522798",
+      "handle": "super_beaver",
+      "text": "【情報解禁！】\n\n#SUPERBEAVER\n\n2027年1月9日(土)放送開始\nテレビ朝日系TVアニメ\n『#あかね喋』第2期\n\nオープニング・エンディング\n主題歌担当決定！㊗\n\nOP「魅せられてしまった」\nED「ひとに」\n🎬https://www.youtube.com/watch?v=xTfYOaa6gck&feature=youtu.be\n\nSG『#魅せられてしまった』\n2月24日(水)リリース！\nhttps://sp.super-beaver.com",
+      "likes": 993,
+      "rts": 220,
+      "replies": 14,
+      "views": 15116,
+      "time": "2026-12-20T07:00:56Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134544713520922940",
+      "url": "https://x.com/granbluefantasy/status/2134544713520922940",
+      "handle": "granbluefantasy",
+      "text": "【グランブルーファンタジー】現在実施中の緊急メンテナンスにつきまして、サービス再開は12/21 14:00を予定しております。尚、プレイ開始から1時間程度は動作が重く感じられます。キャッシュがのるまでの最大でも1時間程度起きる症状となりますため予めご了承ください。詳しくは明日12時頃に公式サイトにて告知を行いますのでそちらをご覧ください。#グラブル",
+      "likes": 1486,
+      "rts": 1282,
+      "replies": 18,
+      "views": 35331,
+      "time": "2026-12-20T07:01:32Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134544420737630348",
+      "url": "https://x.com/priconne_redive/status/2134544420737630348",
+      "handle": "priconne_redive",
+      "text": "レジェンドオブアストルムのモンスター解析！\n　\n今回はコッコロとシオリのレンジャーコンビに代わって、\nアカリとヨリがやぎ座の魔星獣・アルゲティを解析してくれるようです！\n\n#コッコロとシオリのモンスター解析\n#アカリとヨリのモンスター解析\n#プリコネR",
+      "likes": 146,
+      "rts": 49,
+      "replies": 2,
+      "views": 10165,
+      "time": "2026-12-20T07:00:22Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134544419617755602",
+      "url": "https://x.com/Blue_ArchiveJP/status/2134544419617755602",
+      "handle": "Blue_ArchiveJP",
+      "text": "💎ブルアカプレゼントキャンペーン💎\n\n肥田イクミ役 #山根綺 さんのサイン入り色紙を抽選で1名様にプレゼント！\n\n🔹応募方法\n@Blue_ArchiveJP をフォロー！\nこのツイートをRT🔁で応募！\n\n🔹締め切り\n2026年12月27日(日)まで\n\n#ブルアカ",
+      "likes": 1165,
+      "rts": 1881,
+      "replies": 5,
+      "views": 44840,
+      "time": "2026-12-20T07:00:22Z",
+      "query": "アニメ"
+    }
+  ]
+}
