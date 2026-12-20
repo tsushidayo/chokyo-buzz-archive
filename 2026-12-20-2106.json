@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-20T12:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134557192888238328",
+      "url": "https://x.com/takechiyo_shiba/status/2134557192888238328",
+      "handle": "takechiyo_shiba",
+      "text": "散歩から無事帰ってきた",
+      "likes": 45380,
+      "rts": 4591,
+      "replies": 96,
+      "views": 697343,
+      "time": "2026-12-20T07:51:07Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134615085637345610",
+      "url": "https://x.com/fukura_p/status/2134615085637345610",
+      "handle": "fukura_p",
+      "text": "春菊って何だっけ？と思って検索し始めてしまった",
+      "likes": 2160,
+      "rts": 142,
+      "replies": 11,
+      "views": 62899,
+      "time": "2026-12-20T11:41:10Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134605635417493521",
+      "url": "https://x.com/teruto_sub/status/2134605635417493521",
+      "handle": "teruto_sub",
+      "text": "雪だるま作りに外出たけど雪足りなくて今これ",
+      "likes": 3225,
+      "rts": 615,
+      "replies": 354,
+      "views": 29908,
+      "time": "2026-12-20T11:03:37Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2132442148935233904",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2132442148935233904",
+      "handle": "MotokiOhmoriMGA",
+      "text": "今年は間違えませんでした。",
+      "likes": 104490,
+      "rts": 8668,
+      "replies": 4038,
+      "views": 2109052,
+      "time": "2026-12-14T11:46:41Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134616695721648633",
+      "url": "https://x.com/amano_konoa/status/2134616695721648633",
+      "handle": "amano_konoa",
+      "text": "サンタさんだよー！🎄🎁🎅\n #ニアジョイ",
+      "likes": 2780,
+      "rts": 470,
+      "replies": 108,
+      "views": 23350,
+      "time": "2026-12-20T11:47:34Z",
+      "query": "エンタメ"
+    }
+  ]
+}
