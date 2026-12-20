@@ -1,0 +1,112 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-20T04:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 8,
+  "posts": [
+    {
+      "id": "2127733749265916169",
+      "url": "https://x.com/vyaPudzd1E54661/status/2127733749265916169",
+      "handle": "vyaPudzd1E54661",
+      "text": "【誕生日、当てます】\n誕生日を質問に答えるだけで当てるゲームを公開しました。 366分の1、当てられるか試してみてください。\n\nhttps://nkworks-games.com/tanjoubi/\n\n#誕生日当てます #gamedev #ブラウザゲーム",
+      "likes": 66268,
+      "rts": 7341,
+      "replies": 325,
+      "views": 27541751,
+      "time": "2026-12-01T11:57:11Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2129157234160754870",
+      "url": "https://x.com/furukawakeigame/status/2129157234160754870",
+      "handle": "furukawakeigame",
+      "text": "伸びるプリンを食べるゲームを作りました\n#gamedev #ゲーム制作",
+      "likes": 19812,
+      "rts": 3116,
+      "replies": 98,
+      "views": 703803,
+      "time": "2026-12-05T10:13:37Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2133528227222335960",
+      "url": "https://x.com/TomozoP/status/2133528227222335960",
+      "handle": "TomozoP",
+      "text": "麻雀でゾンビ倒すゲームを公開しました",
+      "likes": 5120,
+      "rts": 1827,
+      "replies": 26,
+      "views": 640494,
+      "time": "2026-12-17T11:42:23Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2133488045898846546",
+      "url": "https://x.com/pokapokagames/status/2133488045898846546",
+      "handle": "pokapokagames",
+      "text": "3匹のハムスターをなでて仲良くなるゲームを作りました\n\n#ゲーム制作 #gamedev #ハムスターをなでるだけ",
+      "likes": 4431,
+      "rts": 1478,
+      "replies": 15,
+      "views": 285133,
+      "time": "2026-12-17T09:02:43Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134423537272459758",
+      "url": "https://x.com/ururupyon12/status/2134423537272459758",
+      "handle": "ururupyon12",
+      "text": "『グランド・セフト・ちいかわ 』\n\nこんなゲームあったら絶対やる！\nうさぎは何やってるのーw\n\n※非公式ファン制作のAI動画です。",
+      "likes": 4265,
+      "rts": 628,
+      "replies": 70,
+      "views": 388981,
+      "time": "2026-12-19T23:00:01Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134488915780456689",
+      "url": "https://x.com/jpapachannel/status/2134488915780456689",
+      "handle": "jpapachannel",
+      "text": "🍑配信でやってたゲーム公開🍑\n\n実際に届いたコメントを見て、#からぴち の何の動画か当てるゲームです！\n\n「あー！この動画懐かしい！！」ってなったら、サムネを押すとそのまま動画も見れるよ✨\n\n対戦機能も追加したからぜひ遊んでみてね〜‼️\n\nhttps://pichigames.jp/",
+      "likes": 2847,
+      "rts": 491,
+      "replies": 182,
+      "views": 27604,
+      "time": "2026-12-20T03:19:49Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134484649070264613",
+      "url": "https://x.com/Saiki_Supadari/status/2134484649070264613",
+      "handle": "Saiki_Supadari",
+      "text": "12/21(月)20:00より、#イマーシブ脱出ゲーム　\n「スリナム刑務所 ―最後の脱出者―」に板ザンさんと挑戦させていただくぞ！\n脱獄映画を数多に見てた俺に任せてくれ！\n絶対脱出するぞ！\n\n 視聴はこちらから！\n ニコニコ生放送：https://live.nicovideo.jp/watch/lv351501580\n YouTube：https://www.youtube.com/live/jgtzr70Acm8\n\n #PR",
+      "likes": 1917,
+      "rts": 364,
+      "replies": 30,
+      "views": 57806,
+      "time": "2026-12-20T03:02:51Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134468839920591045",
+      "url": "https://x.com/uma_musu/status/2134468839920591045",
+      "handle": "uma_musu",
+      "text": "【みつけて！うまミニ間違い探し(Hard)】\nダイワスカーレットとウオッカの間違い探し、正解はこちら！\n10個の間違い、すべて見つけられましたでしょうか？\nぜひ答え合わせをしてみてくださいね！\n\n#ウマ娘 #ゲームウマ娘",
+      "likes": 2823,
+      "rts": 618,
+      "replies": 10,
+      "views": 129531,
+      "time": "2026-12-20T02:00:02Z",
+      "query": "ゲーム"
+    }
+  ]
+}
