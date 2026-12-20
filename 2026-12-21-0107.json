@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-20T16:07:26.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2134179014776651931",
+      "url": "https://x.com/animejujutsu/status/2134179014776651931",
+      "handle": "animejujutsu",
+      "text": "◤￣￣￣￣￣￣￣￣￣￣￣￣￣￣◥\n　TVアニメ『#呪術廻戦』第4期\n　　「#死滅回游 後編」PV第1弾\n　　　2027年10月放送決定!!\n◣＿＿＿＿＿＿＿＿＿＿＿＿＿＿◢\n\nオマエも噛み潰してみろ 不幸(おれ)をよ\n\nhttps://www.youtube.com/watch?v=p8uEJBTwXoc&feature=youtu.be",
+      "likes": 311712,
+      "rts": 88339,
+      "replies": 1159,
+      "views": 25222769,
+      "time": "2026-12-19T06:48:22Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134536009258057731",
+      "url": "https://x.com/GundimG/status/2134536009258057731",
+      "handle": "GundimG",
+      "text": "このアニメOPぶっ飛んでて好き",
+      "likes": 12048,
+      "rts": 731,
+      "replies": 68,
+      "views": 1725843,
+      "time": "2026-12-20T06:26:57Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2133107876701077600",
+      "url": "https://x.com/HuI4L4TYWq88899/status/2133107876701077600",
+      "handle": "HuI4L4TYWq88899",
+      "text": "マジでアニメ史に残るSAOの神作画戦闘シーン絶対これ",
+      "likes": 7570,
+      "rts": 758,
+      "replies": 36,
+      "views": 619814,
+      "time": "2026-12-16T07:52:03Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134621108867649564",
+      "url": "https://x.com/uma_musu/status/2134621108867649564",
+      "handle": "uma_musu",
+      "text": "【アニメ『うまゆる ふるげ～と！』情報】\n配信スケジュールの都合により、最終回の配信予定日を2027年4月に変更させていただきます。\n\nギネス世界記録™「ゲーム原作のショートアニメシリーズに登場するセリフのあるキャラクター最多数」への挑戦日も2027年4月へ！\n\n#ウマ娘 #アニメウマ娘 #うまゆる",
+      "likes": 8964,
+      "rts": 2430,
+      "replies": 30,
+      "views": 421089,
+      "time": "2026-12-20T12:05:06Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134624754736980365",
+      "url": "https://x.com/araki_jojo/status/2134624754736980365",
+      "handle": "araki_jojo",
+      "text": "#ジャンプフェスタ2027 閉幕しました。お越しいただいた皆様、ありがとうございました！\n\n2027年は原作40周年&アニメ15周年。\n連載中の第９部『The JOJOLands』、\nアニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』 を引き続き、よろしくお願い申し上げます。\n\n#jojo #jojo_anime",
+      "likes": 2082,
+      "rts": 184,
+      "replies": 3,
+      "views": 60536,
+      "time": "2026-12-20T12:19:35Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134628009042989462",
+      "url": "https://x.com/official_yuta14/status/2134628009042989462",
+      "handle": "official_yuta14",
+      "text": "家庭教師ヒットマンREBORNアニメまじか😭\n青春や。\n舞台でベルフェゴールとジルやった時の。",
+      "likes": 3472,
+      "rts": 522,
+      "replies": 6,
+      "views": 66022,
+      "time": "2026-12-20T12:32:31Z",
+      "query": "アニメ"
+    }
+  ]
+}
