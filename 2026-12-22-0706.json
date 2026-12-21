@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T22:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2134785922684112977",
+      "url": "https://x.com/famima_now/status/2134785922684112977",
+      "handle": "famima_now",
+      "text": "💛💛毎日参加OK💛💛\nクリームたい焼きカスタードの無料クーポンが5万名様に当たる✨\n\n▼応募方法\n1️⃣ @famima_now をフォロー\n2️⃣ この投稿に「ファミマのクリームたい焼き」をつけて引用ポスト\n3️⃣ 自動返信で結果を確認！",
+      "likes": 26977,
+      "rts": 26217,
+      "replies": 3573,
+      "views": 5364038,
+      "time": "2026-12-20T23:00:01Z",
+      "query": "日常"
+    },
+    {
+      "id": "2134557192888238328",
+      "url": "https://x.com/takechiyo_shiba/status/2134557192888238328",
+      "handle": "takechiyo_shiba",
+      "text": "散歩から無事帰ってきた",
+      "likes": 178212,
+      "rts": 16972,
+      "replies": 365,
+      "views": 5178460,
+      "time": "2026-12-20T07:51:07Z",
+      "query": "日常"
+    },
+    {
+      "id": "2134232037028741445",
+      "url": "https://x.com/terunotsubuyaki/status/2134232037028741445",
+      "handle": "terunotsubuyaki",
+      "text": "カラオケ、「音程バーは出るけど採点はされないモード」があったら結構需要あると思うんだよな\nもうあるのかも",
+      "likes": 116363,
+      "rts": 2452,
+      "replies": 35,
+      "views": 7340191,
+      "time": "2026-12-19T10:19:04Z",
+      "query": "日常"
+    },
+    {
+      "id": "2134453734839095681",
+      "url": "https://x.com/Gekikawa_Dbts/status/2134453734839095681",
+      "handle": "Gekikawa_Dbts",
+      "text": "ファンサ♡",
+      "likes": 62117,
+      "rts": 7942,
+      "replies": 119,
+      "views": 1496147,
+      "time": "2026-12-20T01:00:01Z",
+      "query": "日常"
+    }
+  ]
+}
