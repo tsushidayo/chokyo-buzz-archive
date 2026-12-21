@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T18:05:19.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135071719446794673",
+      "url": "https://x.com/Kanae_2434/status/2135071719446794673",
+      "handle": "Kanae_2434",
+      "text": "深夜のこっそりファイター https://www.twitch.tv/kanae_2434",
+      "likes": 580,
+      "rts": 136,
+      "replies": 19,
+      "views": 25266,
+      "time": "2026-12-21T17:55:40Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135068490860253668",
+      "url": "https://x.com/kanae_iroiro/status/2135068490860253668",
+      "handle": "kanae_iroiro",
+      "text": "ちょっとだけあいおんやろかな",
+      "likes": 1357,
+      "rts": 157,
+      "replies": 72,
+      "views": 20245,
+      "time": "2026-12-21T17:42:50Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135067604087885912",
+      "url": "https://x.com/lulu_suzuhara/status/2135067604087885912",
+      "handle": "lulu_suzuhara",
+      "text": "明日！\nにじきみ振り返りと！\n復帰から一年の雑談配信したいのですが！\nにじきみ感想やスクショとか伝えたい事とか質問とか募集させてくださいっ✨✨\n\n既にたくさんコメント貰えてて本当に幸せいっぱいなのですが、、改めて明日の配信で読みたいです！\n\n#にじきみと鈴原\n↑こちらにぜひお願いします🫶",
+      "likes": 367,
+      "rts": 69,
+      "replies": 6,
+      "views": 10790,
+      "time": "2026-12-21T17:39:19Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135066654275227933",
+      "url": "https://x.com/makaino_sub/status/2135066654275227933",
+      "handle": "makaino_sub",
+      "text": "ヘリとりりむのイラストだいすき",
+      "likes": 1587,
+      "rts": 120,
+      "replies": 12,
+      "views": 18474,
+      "time": "2026-12-21T17:35:32Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135064111960699321",
+      "url": "https://x.com/yuzukichococh/status/2135064111960699321",
+      "handle": "yuzukichococh",
+      "text": "今目の前の段ボールの山の中から宝探してる。\n見つけたらみんなに報告するね",
+      "likes": 407,
+      "rts": 31,
+      "replies": 13,
+      "views": 13213,
+      "time": "2026-12-21T17:25:26Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135062511070400814",
+      "url": "https://x.com/batora324/status/2135062511070400814",
+      "handle": "batora324",
+      "text": "ほんとうに鬱エンドだけはやめてください",
+      "likes": 287,
+      "rts": 25,
+      "replies": 5,
+      "views": 20380,
+      "time": "2026-12-21T17:19:04Z",
+      "query": "VTuber"
+    }
+  ]
+}
