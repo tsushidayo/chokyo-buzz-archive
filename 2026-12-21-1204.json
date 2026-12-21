@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "トレンド",
+  "genres": [
+    "トレンド"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T03:04:25.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134785922684112977",
+      "url": "https://x.com/famima_now/status/2134785922684112977",
+      "handle": "famima_now",
+      "text": "💛💛毎日参加OK💛💛\nクリームたい焼きカスタードの無料クーポンが5万名様に当たる✨\n\n▼応募方法\n1️⃣ @famima_now をフォロー\n2️⃣ この投稿に「ファミマのクリームたい焼き」をつけて引用ポスト\n3️⃣ 自動返信で結果を確認！",
+      "likes": 9911,
+      "rts": 9563,
+      "replies": 1431,
+      "views": 1021165,
+      "time": "2026-12-20T23:00:01Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134423540476920081",
+      "url": "https://x.com/akiko_lawson/status/2134423540476920081",
+      "handle": "akiko_lawson",
+      "text": "5日間限定の無料券チャレンジ(^^)\n今日はオリジナル菓子無料の最終日です♪\n\n1）このアカウントをフォロー\n2）この投稿をリポスト\n3）抽選で毎日1万名様に無料券！結果は自動でお知らせ",
+      "likes": 45246,
+      "rts": 204525,
+      "replies": 410,
+      "views": 3382418,
+      "time": "2026-12-19T23:00:02Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134618268342309160",
+      "url": "https://x.com/teliga__/status/2134618268342309160",
+      "handle": "teliga__",
+      "text": "人は年に100回ᵂᵚᵤᵤするらしい\n残り10日間楽しみすぎる",
+      "likes": 136282,
+      "rts": 5725,
+      "replies": 123,
+      "views": 3009626,
+      "time": "2026-12-20T11:53:49Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2133535916362961164",
+      "url": "https://x.com/otani_emiri/status/2133535916362961164",
+      "handle": "otani_emiri",
+      "text": "みりにゃになでなでされる動画",
+      "likes": 78394,
+      "rts": 6243,
+      "replies": 491,
+      "views": 3788106,
+      "time": "2026-12-17T12:12:56Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134250742357885301",
+      "url": "https://x.com/mainichijpnews/status/2134250742357885301",
+      "handle": "mainichijpnews",
+      "text": "高市政権に抗議の声　国会前デモに駆けつけた訳は https://mainichi.jp/articles/20261219/k00/00m/040/178000c",
+      "likes": 38995,
+      "rts": 14735,
+      "replies": 271,
+      "views": 1604916,
+      "time": "2026-12-19T11:33:24Z",
+      "query": "トレンド"
+    }
+  ]
+}
