@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "総合",
+  "genres": [
+    "総合"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T13:11:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134952371608519011",
+      "url": "https://x.com/FRIDAY_twit/status/2134952371608519011",
+      "handle": "FRIDAY_twit",
+      "text": "《独占スクープインタビュー》「娘を返して」ちゃんみなが明かす「夫との離婚協議＆実娘連れ去り」\nhttps://friday.kodansha.co.jp/article/489838\n#フライデー #アーティスト #インタビュー #ちゃんみな",
+      "likes": 24580,
+      "rts": 2062,
+      "replies": 118,
+      "views": 5231500,
+      "time": "2026-12-21T10:01:25Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134982779242959175",
+      "url": "https://x.com/ado1024imokenp/status/2134982779242959175",
+      "handle": "ado1024imokenp",
+      "text": "すみません今ミスってYouTubeライブ開始しちゃった\n配信の予約をしたかっただけです",
+      "likes": 9690,
+      "rts": 599,
+      "replies": 373,
+      "views": 202447,
+      "time": "2026-12-21T12:02:15Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134943468866895960",
+      "url": "https://x.com/47news_official/status/2134943468866895960",
+      "handle": "47news_official",
+      "text": "【速報】三井住友信託銀でカード暗証番号流出か\nhttps://www.47news.jp/15412725.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+      "likes": 5245,
+      "rts": 4967,
+      "replies": 131,
+      "views": 1650053,
+      "time": "2026-12-21T09:26:02Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134785922684112977",
+      "url": "https://x.com/famima_now/status/2134785922684112977",
+      "handle": "famima_now",
+      "text": "💛💛毎日参加OK💛💛\nクリームたい焼きカスタードの無料クーポンが5万名様に当たる✨\n\n▼応募方法\n1️⃣ @famima_now をフォロー\n2️⃣ この投稿に「ファミマのクリームたい焼き」をつけて引用ポスト\n3️⃣ 自動返信で結果を確認！",
+      "likes": 23781,
+      "rts": 23120,
+      "replies": 3153,
+      "views": 4212115,
+      "time": "2026-12-20T23:00:01Z",
+      "query": "総合"
+    },
+    {
+      "id": "2134991612166250834",
+      "url": "https://x.com/daisuke_higedan/status/2134991612166250834",
+      "handle": "daisuke_higedan",
+      "text": "初の5大ドームツアーです\n1年間良い曲沢山作って美しいものに沢山触れて、しっかり準備してお待ちしてます\nドームで会いましょう🔥",
+      "likes": 4580,
+      "rts": 670,
+      "replies": 124,
+      "views": 38476,
+      "time": "2026-12-21T12:37:21Z",
+      "query": "総合"
+    }
+  ]
+}
