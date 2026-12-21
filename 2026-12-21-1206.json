@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "トレンド",
+  "genres": [
+    "トレンド"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T03:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134785922684112977",
+      "url": "https://x.com/famima_now/status/2134785922684112977",
+      "handle": "famima_now",
+      "text": "💛💛毎日参加OK💛💛\nクリームたい焼きカスタードの無料クーポンが5万名様に当たる✨\n\n▼応募方法\n1️⃣ @famima_now をフォロー\n2️⃣ この投稿に「ファミマのクリームたい焼き」をつけて引用ポスト\n3️⃣ 自動返信で結果を確認！",
+      "likes": 10010,
+      "rts": 9650,
+      "replies": 1434,
+      "views": 1029696,
+      "time": "2026-12-20T23:00:01Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134846382683181428",
+      "url": "https://x.com/granbluefantasy/status/2134846382683181428",
+      "handle": "granbluefantasy",
+      "text": "【グランブルーファンタジー】12/7(月)より実施中の緊急メンテナンスに関するご報告ならびにお詫びと補てんに関するお知らせを公開しました。詳しくは公式サイトをご確認ください。 ⇒ https://granbluefantasy.com/ja/news/9818/ #グラブル",
+      "likes": 1414,
+      "rts": 1506,
+      "replies": 32,
+      "views": 56762,
+      "time": "2026-12-21T03:00:15Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134846342757298227",
+      "url": "https://x.com/arashi5official/status/2134846342757298227",
+      "handle": "arashi5official",
+      "text": "本日よりPrime Videoにて配信スタート\n🕺🕺🕺🕺🕺\n\n🎬『ARASHI LIVE TOUR 2026\n「We are ARASHI - Prime Video Edition -」』\n\n嵐を応援してくれた\nすべてのみんなへ\nありがとう\n\n#嵐 #ARASHI\n#感謝カンゲキ雨嵐\n#WeareARASHI",
+      "likes": 6425,
+      "rts": 2035,
+      "replies": 64,
+      "views": 57704,
+      "time": "2026-12-21T03:00:06Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134282665239142697",
+      "url": "https://x.com/cobta/status/2134282665239142697",
+      "handle": "cobta",
+      "text": "北海道の人たちの反高市デモがガチすぎる。面構えが違う。",
+      "likes": 34133,
+      "rts": 10182,
+      "replies": 386,
+      "views": 310305,
+      "time": "2026-12-19T13:40:15Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2134250742357885301",
+      "url": "https://x.com/mainichijpnews/status/2134250742357885301",
+      "handle": "mainichijpnews",
+      "text": "高市政権に抗議の声　国会前デモに駆けつけた訳は https://mainichi.jp/articles/20261219/k00/00m/040/178000c",
+      "likes": 39000,
+      "rts": 14738,
+      "replies": 271,
+      "views": 1605429,
+      "time": "2026-12-19T11:33:24Z",
+      "query": "トレンド"
+    }
+  ]
+}
