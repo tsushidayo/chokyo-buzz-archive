@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T19:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135074935190233440",
+      "url": "https://x.com/ICHIZEN_RYUU/status/2135074935190233440",
+      "handle": "ICHIZEN_RYUU",
+      "text": "盛り合わせ🦊🦊🦊🦊\n#ブルアカ #BlueArchive",
+      "likes": 1645,
+      "rts": 177,
+      "replies": 1,
+      "views": 12109,
+      "time": "2026-12-21T18:08:26Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135066654275227933",
+      "url": "https://x.com/makaino_sub/status/2135066654275227933",
+      "handle": "makaino_sub",
+      "text": "ヘリとりりむのイラストだいすき",
+      "likes": 3451,
+      "rts": 196,
+      "replies": 13,
+      "views": 42156,
+      "time": "2026-12-21T17:35:32Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135071719446794673",
+      "url": "https://x.com/Kanae_2434/status/2135071719446794673",
+      "handle": "Kanae_2434",
+      "text": "深夜のこっそりファイター https://www.twitch.tv/kanae_2434",
+      "likes": 1224,
+      "rts": 219,
+      "replies": 22,
+      "views": 59710,
+      "time": "2026-12-21T17:55:40Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135068490860253668",
+      "url": "https://x.com/kanae_iroiro/status/2135068490860253668",
+      "handle": "kanae_iroiro",
+      "text": "ちょっとだけあいおんやろかな",
+      "likes": 2067,
+      "rts": 200,
+      "replies": 74,
+      "views": 31657,
+      "time": "2026-12-21T17:42:50Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135072843088179272",
+      "url": "https://x.com/tsuna_nekota/status/2135072843088179272",
+      "handle": "tsuna_nekota",
+      "text": "おやぷみ",
+      "likes": 667,
+      "rts": 17,
+      "replies": 65,
+      "views": 15806,
+      "time": "2026-12-21T18:00:08Z",
+      "query": "VTuber"
+    }
+  ]
+}
