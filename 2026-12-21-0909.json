@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-21T00:09:09.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2134124513810121000",
+      "url": "https://x.com/kb_anime_jp/status/2134124513810121000",
+      "handle": "kb_anime_jp",
+      "text": "━━━【情報解禁】━━━\n\nTVアニメ『カグラバチ』\n第1弾PV解禁！\n\n━━━━━━━━━━━━\n\n2027年4月3日から毎週土曜22:30\nテレ東系“ドアニ”枠ほかにて放送開始！\n※初回10分拡大放送\n\nABEMAにて地上波同時配信\n他配信プラットフォームでも配信開始！\n\n▶︎ https://www.youtube.com/watch?v=MF_lIdbXEMc&feature=youtu.be\n\n#カグラバチ \n#BachiAnime",
+      "likes": 62324,
+      "rts": 21402,
+      "replies": 223,
+      "views": 4784586,
+      "time": "2026-12-19T03:11:48Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134235543039066124",
+      "url": "https://x.com/chocoyaba/status/2134235543039066124",
+      "handle": "chocoyaba",
+      "text": "🎉✨ 2027年春TV放送決定✨🎉\n\n2027年春から\nショートアニメ『ちょこっとヤバシティ』のTV放送が決定しました！\n\n配信だけでなくTV放送もお見逃しなく！👀\n\n新作エピソードも鋭意制作中！\n\n#ちょこヤバ #まじめにヤバシティ",
+      "likes": 15232,
+      "rts": 3786,
+      "replies": 34,
+      "views": 566251,
+      "time": "2026-12-19T10:33:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134270022729998363",
+      "url": "https://x.com/hasunosora_SIC/status/2134270022729998363",
+      "handle": "hasunosora_SIC",
+      "text": "🪷#アニメ蓮ノ空🪷\n┏━━━━━━━━━━━┓\n　ストーリーティザー公開！\n┗━━━━━━━━━━━┛\nTVアニメ『ラブライブ！\n蓮ノ空女学院スクールアイドルクラブ』\n\nhttps://www.youtube.com/watch?v=5ejsy0KTY-Y&feature=youtu.be\n\nTOKYO MX・BS11ほかにて\n2027年1月10日(日)22時30分より放送開始！\n\nさらに、蓮ノ空公式YouTubeチャンネルでの\n地上波同時無料配信も実施！\n※各話1週間限定アーカイブあり\n\n是非ご覧くださいね✨\n\n#蓮ノ空 #lovelive #蓮ノ空生放送",
+      "likes": 10612,
+      "rts": 5083,
+      "replies": 35,
+      "views": 607796,
+      "time": "2026-12-19T12:50:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134445884779929742",
+      "url": "https://x.com/NetflixJP/status/2134445884779929742",
+      "handle": "NetflixJP",
+      "text": "好きなジャンプアニメは？\n\n#ジャンプフェスタ",
+      "likes": 3090,
+      "rts": 247,
+      "replies": 669,
+      "views": 290279,
+      "time": "2026-12-20T00:28:49Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134786012295651446",
+      "url": "https://x.com/anime_chiikawa/status/2134786012295651446",
+      "handle": "anime_chiikawa",
+      "text": "週の始まり月曜日✨\nお気に入りの場所で、ちょっとひと息つこう🍃\n\n#アニメちいかわ\n#ちいかわ",
+      "likes": 2344,
+      "rts": 340,
+      "replies": 1,
+      "views": 45609,
+      "time": "2026-12-20T23:00:22Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134793483366121911",
+      "url": "https://x.com/anime_chiikawa/status/2134793483366121911",
+      "handle": "anime_chiikawa",
+      "text": "🌼#ちいかわ占い🌼\n\nきょうの占い１位は『いて座』💫\nラッキーパーソンは「流行に敏感な友達」📱\n\n▼2位以下のランキングはこちらをチェック\nhttps://mezamashi.media/feature/chiikawa-fortune-daily\n\n#アニメちいかわ\n#ちいかわ",
+      "likes": 611,
+      "rts": 72,
+      "replies": 1,
+      "views": 25267,
+      "time": "2026-12-20T23:30:03Z",
+      "query": "アニメ"
+    }
+  ]
+}
