@@ -1,0 +1,52 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T20:05:37.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 3,
+  "posts": [
+    {
+      "id": "2135450589278695722",
+      "url": "https://x.com/oricon/status/2135450589278695722",
+      "handle": "oricon",
+      "text": "米津玄師、史上初記録を達成　10年連続「デジタル」1位【オリコンランキング】（写真 全2枚）\nhttps://www.oricon.co.jp/news/2501617/full/?utm_source=Twitter&utm_medium=social&ref_cd=tw_pic",
+      "likes": 738,
+      "rts": 143,
+      "replies": 22,
+      "views": 11905,
+      "time": "2026-12-22T19:01:09Z",
+      "query": "生活"
+    },
+    {
+      "id": "2135458069652066450",
+      "url": "https://x.com/KAGAYA_11949/status/2135458069652066450",
+      "handle": "KAGAYA_11949",
+      "text": "早起きの方は空をご覧ください。\n西に丸い月が沈んでゆくところです。\n一方、東にはひときわ明るい金星が昇りました。\nおはようございます。",
+      "likes": 319,
+      "rts": 65,
+      "replies": 5,
+      "views": 8350,
+      "time": "2026-12-22T19:30:53Z",
+      "query": "生活"
+    },
+    {
+      "id": "2135463197603967242",
+      "url": "https://x.com/lanlan_sub/status/2135463197603967242",
+      "handle": "lanlan_sub",
+      "text": "あ！いま、めがあったような？\n\nってのはきのせいです( ˙ꜳ˙ )\n\nあ！いま、わたしのぽすとみてくれた？\n\nってのもきのせいです( ˙ꜳ˙ )\n\nあ！いま、わたしのことかんがえてた？\n\nってのはきのせいじゃないかもです\n\nおやすみ",
+      "likes": 213,
+      "rts": 48,
+      "replies": 52,
+      "views": 3377,
+      "time": "2026-12-22T19:51:15Z",
+      "query": "生活"
+    }
+  ]
+}
