@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T23:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134485542234689681",
+      "url": "https://x.com/khreborn_anime/status/2134485542234689681",
+      "handle": "khreborn_anime",
+      "text": "◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤\n\n 『家庭教師ヒットマンREBORN!』\n      新プロジェクト始動────\n               アニメ制作決定！\n\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤\n\n#リボーン新アニメ決定\n\n原作・天野 明先生より\n新プロジェクト始動記念\n描き下ろしイラスト&手書きコメントが到着🔥",
+      "likes": 326917,
+      "rts": 162613,
+      "replies": 1734,
+      "views": 23075811,
+      "time": "2026-12-20T03:06:24Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135338449905553877",
+      "url": "https://x.com/akutan_bot/status/2135338449905553877",
+      "handle": "akutan_bot",
+      "text": "あんまり言われてないけど進撃の巨人の3期OP大好き\n\n#好きなアニメのOPを上げる",
+      "likes": 4611,
+      "rts": 466,
+      "replies": 46,
+      "views": 270834,
+      "time": "2026-12-22T11:35:33Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134510476675760312",
+      "url": "https://x.com/tokuno_yuji/status/2134510476675760312",
+      "handle": "tokuno_yuji",
+      "text": "まだアニメ化してない部分の漫画原作をAIでアニメ化しないで欲しい。それで満足するくらいなら僕はもうアニメを作らないので。。",
+      "likes": 93844,
+      "rts": 11158,
+      "replies": 818,
+      "views": 4920847,
+      "time": "2026-12-20T04:45:29Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134124513810121000",
+      "url": "https://x.com/kb_anime_jp/status/2134124513810121000",
+      "handle": "kb_anime_jp",
+      "text": "━━━【情報解禁】━━━\n\nTVアニメ『カグラバチ』\n第1弾PV解禁！\n\n━━━━━━━━━━━━\n\n2027年4月3日から毎週土曜22:30\nテレ東系“ドアニ”枠ほかにて放送開始！\n※初回10分拡大放送\n\nABEMAにて地上波同時配信\n他配信プラットフォームでも配信開始！\n\n▶︎ https://www.youtube.com/watch?v=MF_lIdbXEMc&feature=youtu.be\n\n#カグラバチ \n#BachiAnime",
+      "likes": 62946,
+      "rts": 21617,
+      "replies": 222,
+      "views": 4952028,
+      "time": "2026-12-19T03:11:48Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134952023158038998",
+      "url": "https://x.com/sitoras1414/status/2134952023158038998",
+      "handle": "sitoras1414",
+      "text": "未だこのイントロ超えるアニメのEDはないと思ってる",
+      "likes": 24925,
+      "rts": 2921,
+      "replies": 73,
+      "views": 989737,
+      "time": "2026-12-21T10:00:02Z",
+      "query": "アニメ"
+    }
+  ]
+}
