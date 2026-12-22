@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T19:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2134929366597378116",
+      "url": "https://x.com/AsagiRaika310/status/2134929366597378116",
+      "handle": "AsagiRaika310",
+      "text": "声は低いが、自己評価は高い低音女子\n#低音女子",
+      "likes": 16084,
+      "rts": 1200,
+      "replies": 91,
+      "views": 629820,
+      "time": "2026-12-21T08:30:00Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2134598814707372103",
+      "url": "https://x.com/Happa_Kuka/status/2134598814707372103",
+      "handle": "Happa_Kuka",
+      "text": "ガチな\" 低音女子 \"の生涯の疑問\n#低音女子 #VTuber準備中",
+      "likes": 2691,
+      "rts": 138,
+      "replies": 15,
+      "views": 158019,
+      "time": "2026-12-20T10:36:31Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135316674345893939",
+      "url": "https://x.com/ku_zu_mi_v/status/2135316674345893939",
+      "handle": "ku_zu_mi_v",
+      "text": "声が良いと一度でも言われたことのあるVTuber（配信者）は朗読配信（動画投稿）をぜひやるべき。\n青空文庫やらフリーの読み聞かせ等もあるので、最初はリップノイズとか気にしなくていいから読み間違えても良いから最後まで読み手として完走すれば１００点！！\n・ごんぎつね\n・手袋をかいに\n・ねずみの嫁入り\nこの辺は知名度もあって◎！！",
+      "likes": 2213,
+      "rts": 265,
+      "replies": 10,
+      "views": 160951,
+      "time": "2026-12-22T10:09:02Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135342294081610061",
+      "url": "https://x.com/hololivetv/status/2135342294081610061",
+      "handle": "hololivetv",
+      "text": "🧪#博衣こより 1stライブ🧪\n\nHakui Koyori 1st Live “Dream Spark”\nみるハコで期間限定配信決定🎉\n\n⏰配信期間\n2027年1月23日（土）11:00 ～ 2027年3月7日（日） 23:59\n\n🔽みるハコページ\nhttps://miruhaco.jp/archives/item2/828579/\n\n#夢煌めけこより\n#ホロライブ",
+      "likes": 1193,
+      "rts": 305,
+      "replies": 1,
+      "views": 67294,
+      "time": "2026-12-22T11:50:50Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2134936914377531690",
+      "url": "https://x.com/Ange_Katrina_/status/2134936914377531690",
+      "handle": "Ange_Katrina_",
+      "text": "\＼✨ショート動画投稿しました✨／  \n\n　　　事実を述べたまでです🐧\n\n🔻Shorts動画🔻\n人の恋路を邪魔するアンジュカトリーナ #にじさんじ #切り抜き\nhttps://www.youtube.com/shorts/pRGFJDxPfn0",
+      "likes": 1374,
+      "rts": 150,
+      "replies": 20,
+      "views": 47954,
+      "time": "2026-12-21T09:00:00Z",
+      "query": "VTuber"
+    }
+  ]
+}
