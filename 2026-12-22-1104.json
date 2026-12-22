@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T02:06:43.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2135193661315162252",
+      "url": "https://x.com/728_Storm/status/2135193661315162252",
+      "handle": "728_Storm",
+      "text": "／\n改めまして\n12th Single「Love Is Blind」🎤🌸\n発売決定 !!!!!!!📣\n＼\n\nメンバーからのコメントを\nぜひチェックしてください💌\n\nご予約はこちらから💿\n▶︎ https://naniwadanshi.lnk.to/LoveIsBlindTw\n\n#なにわ男子\n#LoveIsBlind",
+      "likes": 2120,
+      "rts": 567,
+      "replies": 0,
+      "views": 15823,
+      "time": "2026-12-22T02:00:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135193857742766555",
+      "url": "https://x.com/chiikawa_movie/status/2135193857742766555",
+      "handle": "chiikawa_movie",
+      "text": "🏝️.˚⊹⁺˙\n『#映画ちいかわ 人魚の島のひみつ』\nLINE公式スタンプ【第3弾】が登場！\n\n新年の挨拶をはじめ\n日常使いができる豊富なラインナップで\nトークをもっと盛り上げよう🌟\n\n🌺アニメーション／\nサウンド付きスタンプ・ボイス付きスタンプ \n販売中➡https://store.line.me/stickershop/product/38207\n\n🎬大ヒット上映中",
+      "likes": 573,
+      "rts": 182,
+      "replies": 2,
+      "views": 12865,
+      "time": "2026-12-22T02:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135193616561909863",
+      "url": "https://x.com/Equal_LOVE_12/status/2135193616561909863",
+      "handle": "Equal_LOVE_12",
+      "text": "【#イコラブメディア情報】\n\n📖本日発売📖\n\n小学館「美的 2027年2月号」\n\n＝LOVEが掲載されております⟡.·\nまた、表紙も務めさせていただきました💃 👒🗸 \n\n▼詳細\nhttps://equal-love.jp/news/detail/12392\n\nぜひ、チェックお願いします🩷.∘\n\n#美的\n#イコラブ\n@bitekicom",
+      "likes": 516,
+      "rts": 80,
+      "replies": 1,
+      "views": 12617,
+      "time": "2026-12-22T02:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135155860150288464",
+      "url": "https://x.com/ntv_DayDay/status/2135155860150288464",
+      "handle": "ntv_DayDay",
+      "text": "🎁𝗓𝗮a𝗶𝗓𝗮a𝗶.プレゼントキャンペーン🎁\n\n12/25（金）よる9時まで🕘\n\nAmazonギフトカード (デジタルコード)が毎週⃣4名様に当たる！\n\n📩参加方法📪\n1⃣@ntv_DayDayをフォロー\n2⃣この投稿を引用リポストで #DayDay. を付けて投稿\n\n感想や応援コメントも ぜひ💁🏻‍♀️💕\n\n#アマゾンギフトカード",
+      "likes": 409,
+      "rts": 313,
+      "replies": 23,
+      "views": 19732,
+      "time": "2026-12-21T23:30:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
