@@ -1,1 +1,88 @@
-PLACEHOLDER
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T18:04:58.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135295500102541453",
+      "url": "https://x.com/nhk_bknews/status/2135295500102541453",
+      "handle": "nhk_bknews",
+      "text": "カピバラもぽかぽか 冬至のゆず湯\nhttps://news.web.nhk/newsweb/na/nd-20261222de95772\n#nhk_video",
+      "likes": 29840,
+      "rts": 5982,
+      "replies": 30,
+      "views": 1131480,
+      "time": "2026-12-22T08:44:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135354140016746925",
+      "url": "https://x.com/kawako_futon/status/2135354140016746925",
+      "handle": "kawako_futon",
+      "text": "NHK、デモ報道されました！\n#議員定数削減反対",
+      "likes": 20385,
+      "rts": 7502,
+      "replies": 84,
+      "views": 263670,
+      "time": "2026-12-22T12:37:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135429030241608180",
+      "url": "https://x.com/unkochan1234567/status/2135429030241608180",
+      "handle": "unkochan1234567",
+      "text": "最近Twitter見てなかったんですけど、頭悪すぎるやつの巣窟になっているときいて興味が出てきたのでこれからは毎日ツイートしていきます。\nツイートと言う言葉ですら、古い言葉になってしまったのですね。\nこのリプライ欄はどうぞご自由にお使いください。",
+      "likes": 3227,
+      "rts": 405,
+      "replies": 179,
+      "views": 158167,
+      "time": "2026-12-22T17:35:29Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134785922684112977",
+      "url": "https://x.com/famima_now/status/2134785922684112977",
+      "handle": "famima_now",
+      "text": "💛💛毎日参加OK💛💛\nクリームたい焼きカスタードの無料クーポンが5万名様に当たる✨\n\n▼応募方法\n1️⃣ @famima_now をフォロー\n2️⃣ この投稿に「ファミマのクリームたい焼き」をつけて引用ポスト\n3️⃣ 自動返信で結果を確認！",
+      "likes": 30049,
+      "rts": 28938,
+      "replies": 3913,
+      "views": 8963638,
+      "time": "2026-12-20T23:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135389403333976346",
+      "url": "https://x.com/Suikoden_anime/status/2135389403333976346",
+      "handle": "Suikoden_anime",
+      "text": "🌟アニメ「#幻想水浣伝」🌟\nご視聴ありがとうございました！\n\n第12話　究極のレシピ！激烈料理対決！！\nイラスト：河野純子 さん\nエンドカード公開🙌\n\n次回もお楽しみにお待ちください。\n\nさらに、第12話で流れた特別回オープニング主題歌\nKoji Nakamura\n「まんがんぜんせきhao娘々 feat. ナナミ (CV.日原あゆみ)」\nこのあと12月23日(水)0:00より\nApple Music、Spotifyほかにて配信開始！\n\n#アニメ幻水 #AnimeSuikoden",
+      "likes": 2214,
+      "rts": 965,
+      "replies": 1,
+      "views": 46603,
+      "time": "2026-12-22T14:58:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135388241062990144",
+      "url": "https://x.com/t_miyata_kmf2/status/2135388241062990144",
+      "handle": "t_miyata_kmf2",
+      "text": "リチャードとアニメTシャツ着こなし対決した！笑\n最高に楽しかった！！\n\n俺はエミリアたん！！\n\n#宮田ニキ生",
+      "likes": 7722,
+      "rts": 912,
+      "replies": 40,
+      "views": 167237,
+      "time": "2026-12-22T14:53:24Z",
+      "query": "エンタメ"
+    }
+  ]
+}
