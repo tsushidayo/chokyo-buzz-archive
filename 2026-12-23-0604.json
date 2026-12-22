@@ -1,0 +1,66 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース・アニメ・政治",
+  "genres": [
+    "ニュース",
+    "アニメ",
+    "政治"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T21:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2135205434172838052",
+      "url": "https://x.com/YahooNewsTopics/status/2135205434172838052",
+      "handle": "YahooNewsTopics",
+      "text": "【マイナポータルに不正アクセス】\nhttps://news.yahoo.co.jp/pickup/6607163",
+      "likes": 24326,
+      "rts": 9435,
+      "replies": 703,
+      "views": 17661314,
+      "time": "2026-12-22T02:47:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2135295500102541453",
+      "url": "https://x.com/nhk_bknews/status/2135295500102541453",
+      "handle": "nhk_bknews",
+      "text": "カピバラもぽかぽか 冬至のゆず湯\nhttps://news.web.nhk/newsweb/na/nd-20261222de95772\n#nhk_video",
+      "likes": 31045,
+      "rts": 6205,
+      "replies": 31,
+      "views": 1197227,
+      "time": "2026-12-22T08:44:53Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2134485542234689681",
+      "url": "https://x.com/khreborn_anime/status/2134485542234689681",
+      "handle": "khreborn_anime",
+      "text": "◤◢◤◢◤◢◤◢◤◢◤◢◤◢◢\n\n 『家庭教師ヒットマンREBORN!』\n      新プロジェクト始動────\n               アニメ制作決定！\n\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢◢\n\n#リボーン新アニメ決定\n\n原作・天野 明先生より\n新プロジェクト始動記念\n描き下ろしイラスト&手書きコメントが到着🔥",
+      "likes": 326824,
+      "rts": 162580,
+      "replies": 1734,
+      "views": 23045599,
+      "time": "2026-12-20T03:06:24Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134175340704792993",
+      "url": "https://x.com/nbshm_/status/2134175340704792993",
+      "handle": "nbshm_",
+      "text": "国会前に5万人、視聴者数7.5万人、そして、全国各地で同日デモ。\nみんな怒ってるんだよ、今の政治に。\n\n#国会前集合1219 \n#民主主義まつり\n#議員定数削減反対",
+      "likes": 71931,
+      "rts": 24728,
+      "replies": 494,
+      "views": 2201370,
+      "time": "2026-12-19T06:33:46Z",
+      "query": "政治"
+    }
+  ]
+}
