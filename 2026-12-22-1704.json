@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "一般",
+  "genres": [
+    "一般"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T08:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2133535916362961164",
+      "url": "https://x.com/otani_emiri/status/2133535916362961164",
+      "handle": "otani_emiri",
+      "text": "みりにゃになでなでされる動画",
+      "likes": 78468,
+      "rts": 6259,
+      "replies": 493,
+      "views": 3806516,
+      "time": "2026-12-17T12:12:56Z",
+      "query": "一般"
+    },
+    {
+      "id": "2134282665239142697",
+      "url": "https://x.com/cobta/status/2134282665239142697",
+      "handle": "cobta",
+      "text": "北海道の人たちの反高市デモがガチすぎる。面構えが違う。",
+      "likes": 38408,
+      "rts": 11620,
+      "replies": 437,
+      "views": 357453,
+      "time": "2026-12-19T13:40:15Z",
+      "query": "一般"
+    },
+    {
+      "id": "2134187818767536610",
+      "url": "https://x.com/iwgpwweaew/status/2134187818767536610",
+      "handle": "iwgpwweaew",
+      "text": "20代、30代の多さにびっくり。\n\n#国会前集合1219",
+      "likes": 39934,
+      "rts": 12521,
+      "replies": 627,
+      "views": 483389,
+      "time": "2026-12-19T07:23:21Z",
+      "query": "一般"
+    },
+    {
+      "id": "2135279244939022767",
+      "url": "https://x.com/nino_honmono/status/2135279244939022767",
+      "handle": "nino_honmono",
+      "text": "うはっ！！\n皆ーおはよー",
+      "likes": 11387,
+      "rts": 754,
+      "replies": 1260,
+      "views": 100736,
+      "time": "2026-12-22T07:40:18Z",
+      "query": "一般"
+    },
+    {
+      "id": "2135222691716112795",
+      "url": "https://x.com/pekotaro930/status/2135222691716112795",
+      "handle": "pekotaro930",
+      "text": "散歩というのは、散歩をする前にはまだ散歩じゃない。\nでも、散歩を始めた瞬間、それはもう散歩なんです\nつまり、散歩をするということは、散歩を始めるということなんです",
+      "likes": 1609,
+      "rts": 287,
+      "replies": 12,
+      "views": 40038,
+      "time": "2026-12-22T03:55:34Z",
+      "query": "一般"
+    }
+  ]
+}
