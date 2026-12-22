@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-22T22:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135491820578554151",
+      "url": "https://x.com/startocountdown/status/2135491820578554151",
+      "handle": "startocountdown",
+      "text": "Netflixの\"あの音\"を、なにわ男子がカバー🎙\n\n個性豊かな「デデーン」をお届け中！\n\nエナジー溢れる関西Ver.で🐙\n┈✧✦┈┈┈┈┈┈┈┈┈┈┈┈\n今年の年越しはNetflixで！\n\nCOUNTDOWN CONCERT 2026-2027\nSTARTO to WORLD\n\n2026年12月31日 20:00\nNetflix独占ライブ配信\n\n🔔通知ONもお忘れなく",
+      "likes": 1741,
+      "rts": 583,
+      "replies": 5,
+      "views": 19757,
+      "time": "2026-12-22T21:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135488045851779168",
+      "url": "https://x.com/Aegroupofficial/status/2135488045851779168",
+      "handle": "Aegroupofficial",
+      "text": "／\n本日7:00からスタート🎉\nStationhead特別企画\n「この曲 聴いてAぇ 一緒にENJOYN！」\n＼\n\n朝の部は7:00〜9:00、夜の部は19:00〜21:40\n「冬に聴きたいぇぇ曲をENJOYN！」🎧\n\n📻Stationhead\nAぇ! group公式アカウントをフォロー＆通知オンでお待ちください\n🔗https://stationhead.com/aegroup0515\n\n✍️参加方法はこちら\nhttps://t.co/7apVryWlwD\n\n#Aぇǃgroup\n#この曲聴いてAぇ\n#Aぇと年末ENJOYN",
+      "likes": 1849,
+      "rts": 397,
+      "replies": 1,
+      "views": 33973,
+      "time": "2026-12-22T21:30:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135465398476906587",
+      "url": "https://x.com/ntv_midnight/status/2135465398476906587",
+      "handle": "ntv_midnight",
+      "text": "/／\n「夜の音」初の１時間スペシャル放送決定！\n\\＼\n\nAyumu Imazu×KAITO による\n今年大ヒットを記録した「結び」のコラボパフォーマンスを開示✨\nトークや2人の最新曲の豪華ライブも！\n\n放送は12月29日 23時59分から！お楽しみに🌕",
+      "likes": 3309,
+      "rts": 1015,
+      "replies": 45,
+      "views": 39295,
+      "time": "2026-12-22T20:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135450589278695722",
+      "url": "https://x.com/oricon/status/2135450589278695722",
+      "handle": "oricon",
+      "text": "米津玄師、史上初記録を達成　10年連続「デジタル」1位【オリコンランキング】（写真 全2枚）\nhttps://www.oricon.co.jp/news/2501617/full/?utm_source=Twitter&utm_medium=social&ref_cd=tw_pic",
+      "likes": 2536,
+      "rts": 424,
+      "replies": 62,
+      "views": 37436,
+      "time": "2026-12-22T19:01:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135429030241608180",
+      "url": "https://x.com/unkochan1234567/status/2135429030241608180",
+      "handle": "unkochan1234567",
+      "text": "最近Twitter見てなかったんですけど、頭悪すぎるやつの巣窟になっているときいて興味が出てきたのでこれからは毎日ツイートしていきます。\nツイートと言う言葉ですら、古い言葉になってしまったのですね。\nこのリプライ欄はどうぞご自由にお使いください。",
+      "likes": 8558,
+      "rts": 830,
+      "replies": 311,
+      "views": 781601,
+      "time": "2026-12-22T17:35:29Z",
+      "query": "エンタメ"
+    }
+  ]
+}
