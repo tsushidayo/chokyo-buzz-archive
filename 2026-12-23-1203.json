@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T03:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135556101202702813",
+      "url": "https://x.com/akiko_lawson/status/2135556101202702813",
+      "handle": "akiko_lawson",
+      "text": "【予告】1/5(火)からアニメ『僕のヒーローアカデミア』キャンペーン実施決定！\n対象商品を購入すると先着・数量限定でオリジナルグッズがもらえるほか、ヒロアカマンチョコの発売も♪\n楽しい企画が盛りだくさんです(^^)",
+      "likes": 2059,
+      "rts": 760,
+      "replies": 4,
+      "views": 154715,
+      "time": "2026-12-23T02:00:25Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135556003240292371",
+      "url": "https://x.com/BTR_anime/status/2135556003240292371",
+      "handle": "BTR_anime",
+      "text": "一番くじ アニメ「ぼっち・ざ・ろっく！」VOLUME ５🎸\n🔗https://1kuji.com/products/bocchitherock5\n📅2027年1月8日(金) 販売開始予定\n#結束バンド のメンバー＆廣井きくりが「ジャージメイド」姿に✨\n描きおろしイラストを使用したアイテムのご購入はこちら💫🔽\n🛒https://on-line.1kuji.com/Form/Product/ProductDetail.aspx?pid=sap_0000008428&bid=IP00006329",
+      "likes": 3320,
+      "rts": 684,
+      "replies": 8,
+      "views": 72582,
+      "time": "2026-12-23T02:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135540896510705992",
+      "url": "https://x.com/keroro_anime/status/2135540896510705992",
+      "handle": "keroro_anime",
+      "text": "アニメ『ケロロ軍曹☆』新作アイテムがヴィレッジヴァンガードで発売\n新規描きおこしイラストはケロロ小隊が大集合であります！！\n\n🛒ご購入はこちらから\n👉 https://vvstore.jp/feature/detail/22523\n\nケロロ小隊がヴィレッジヴァンガード侵略！？\n\n#ケロロ軍曹",
+      "likes": 583,
+      "rts": 117,
+      "replies": 0,
+      "views": 21704,
+      "time": "2026-12-23T01:00:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134952023158038998",
+      "url": "https://x.com/sitoras1414/status/2134952023158038998",
+      "handle": "sitoras1414",
+      "text": "未だこのイントロ超えるアニメのEDはないと思ってる",
+      "likes": 25437,
+      "rts": 2962,
+      "replies": 76,
+      "views": 1039802,
+      "time": "2026-12-21T10:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2131766272841105859",
+      "url": "https://x.com/FutsunoKeionbu/status/2131766272841105859",
+      "handle": "FutsunoKeionbu",
+      "text": "━━━━━━━━━━━━\n\n     『ふつうの軽音部』\n       TVアニメ化決定！\n        2027年7月放送🎸\n\n━━━━━━━━━━━━\n\nギターを買う。物語が始まる。\n\n#ふつうの軽音部",
+      "likes": 151651,
+      "rts": 50269,
+      "replies": 505,
+      "views": 11083526,
+      "time": "2026-12-12T15:01:00Z",
+      "query": "アニメ"
+    }
+  ]
+}
