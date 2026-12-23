@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": ["アニメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-23T00:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135516369483673654",
+      "url": "https://x.com/unkochan1234567/status/2135516369483673654",
+      "handle": "unkochan1234567",
+      "text": "みんなおはよう　ちゅ",
+      "likes": 6701,
+      "rts": 705,
+      "replies": 365,
+      "views": 226557,
+      "time": "2026-12-22T23:22:33Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135518460004458924",
+      "url": "https://x.com/indegnasen210/status/2135518460004458924",
+      "handle": "indegnasen210",
+      "text": "おい、俺何でもできるぜ。一緒に何でも行けるぞ。",
+      "likes": 2104,
+      "rts": 216,
+      "replies": 19,
+      "views": 70595,
+      "time": "2026-12-22T23:30:51Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135521758140944753",
+      "url": "https://x.com/pioneertaku84/status/2135521758140944753",
+      "handle": "pioneertaku84",
+      "text": "臨時国会は今日、閉会日を迎えた。定数削減法案は参考人質疑に続けて発議者への質疑を行う。ただし、法案提出会派は質問に立たないという。昨日の委員会会議録の未定稿さえまだ間に合っていない。\nどこまでも審議を蔑ろにしておいて、「議員の数ではなく国会審議の質だ」とはよく言えたものだ。\n\n採決など認められない。断固廃案に！\n#議員定数削減反対\n#比例定数削減反対",
+      "likes": 2199,
+      "rts": 1032,
+      "replies": 60,
+      "views": 12133,
+      "time": "2026-12-22T23:43:57Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135518254227730474",
+      "url": "https://x.com/anime_chiikawa/status/2135518254227730474",
+      "handle": "anime_chiikawa",
+      "text": "🌼#ちいかわ占い🌼\n\nきょうの占い１位は『さそり座』💫\nラッキーパーソンは「出身地が遠い人」🗾\n\n▼2位以下のランキングはこちらをチェック\nhttps://mezamashi.media/feature/chiikawa-fortune-daily\n\n#アニメちいかわ\n#ちいかわ",
+      "likes": 575,
+      "rts": 79,
+      "replies": 0,
+      "views": 22583,
+      "time": "2026-12-22T23:30:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135525801772597574",
+      "url": "https://x.com/milk_info/status/2135525801772597574",
+      "handle": "milk_info",
+      "text": "／\n#Spotify 「This Is M!LK」\n限定スペシャルボイスメッセージ更新✨\n＼\n\nM!LKの楽曲まとめプレイリスト\n「This Is M!LK」で聴く事ができる\n限定メンバーボイスが更新されました！\n\nぜひ楽曲とともに聞いてみてください🎧\nhttps://open.spotify.com/playlist/37i9dQZF1DX8aHYBd4oXIu\n\nそして、\n現在「#ウシ活！プレイリスト保存キャンペーン」が実施中です！\n対象のプレイリストをライブラリ追加＆ご応募いただいた方全員に\n【「ザッツ！超開運」待受画像】をプレゼント🎁\nぜひ、ご参加ください📱\nhttps://t.co/9WduPtC6Bd\n\n📆応募期間：2027年1月3日(日)23:59まで\n\n@SpotifyJP\n#MILK",
+      "likes": 1072,
+      "rts": 163,
+      "replies": 1,
+      "views": 23724,
+      "time": "2026-12-23T00:00:01Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135525095523418519",
+      "url": "https://x.com/sakurazaka46/status/2135525095523418519",
+      "handle": "sakurazaka46",
+      "text": "現在放送中の\nTBS「ラヴィット！」に\n\n#勝又春 が\n生出演しています🐰✨\n\nぜひご覧ください🌸\n#ラヴィット #櫻坂46\nhttps://www.tbs.co.jp/loveit/",
+      "likes": 687,
+      "rts": 130,
+      "replies": 5,
+      "views": 13943,
+      "time": "2026-12-22T23:57:13Z",
+      "query": "アニメ"
+    }
+  ]
+}
