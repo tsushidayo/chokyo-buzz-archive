@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T12:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135661698262438016",
+      "url": "https://x.com/anime_shingeki/status/2135661698262438016",
+      "handle": "anime_shingeki",
+      "text": "◥◣アニメ「進撃の巨人」OAD公開◢◤ 　\n\n本日12月23日(水)19:00～\n悔いなき選択\nをプレミア公開⚔\n\n＊12月30日までの期間限定公開\n＊日本国内のみの公開となります\n\nhttps://www.youtube.com/watch?v=MfR6qnqeI5I&feature=youtu.be\n\n#shingeki #進撃の巨人 #aot #attackontitan",
+      "likes": 3031,
+      "rts": 930,
+      "replies": 1,
+      "views": 195024,
+      "time": "2026-12-23T09:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134179014776651931",
+      "url": "https://x.com/animejujutsu/status/2134179014776651931",
+      "handle": "animejujutsu",
+      "text": "◤￣￣￣￣￣￣￣￣￣￣￣￣◥\n　TVアニメ『#呪術廻戦』第4期\n　　「#死滅回游 後編」PV第1弾\n　　　2027年10月放送決定!!\n◣＿＿＿＿＿＿＿＿＿＿＿＿◢\n\nオマエも噛み潰してみろ 不幸(おれ)をよ\n\nhttps://www.youtube.com/watch?v=p8uEJBTwXoc&feature=youtu.be",
+      "likes": 318381,
+      "rts": 90003,
+      "replies": 1179,
+      "views": 26711936,
+      "time": "2026-12-19T06:48:22Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134124513810121000",
+      "url": "https://x.com/kb_anime_jp/status/2134124513810121000",
+      "handle": "kb_anime_jp",
+      "text": "━━━【情報解禁】━━━\n\nTVアニメ『カグラバチ』\n第1弾PV解禁！\n\n━━━━━━━━━━━━\n\n2027年4月3日から毎週土曜22:30\nテレ東系“ドアニ”枠ほかにて放送開始！\n※初回10分拡大放送\n\nABEMAにて地上波同時配信\n他配信プラットフォームでも配信開始！\n\n▶︎ https://www.youtube.com/watch?v=MF_lIdbXEMc&feature=youtu.be\n\n#カグラバチ \n#BachiAnime",
+      "likes": 62995,
+      "rts": 21632,
+      "replies": 222,
+      "views": 4969411,
+      "time": "2026-12-19T03:11:48Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134485542234689681",
+      "url": "https://x.com/khreborn_anime/status/2134485542234689681",
+      "handle": "khreborn_anime",
+      "text": "◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n 『家庭教師ヒットマンREBORN!』\n      新プロジェクト始動────\n               アニメ制作決定！\n\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\n#リボーン新アニメ決定\n\n原作・天野 明先生より\n新プロジェクト始動記念\n描き下ろしイラスト&手書きコメントが到着🔥",
+      "likes": 327468,
+      "rts": 162806,
+      "replies": 1743,
+      "views": 23279476,
+      "time": "2026-12-20T03:06:24Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134952023158038998",
+      "url": "https://x.com/sitoras1414/status/2134952023158038998",
+      "handle": "sitoras1414",
+      "text": "未だこのイントロ超えるアニメのEDはないと思ってる",
+      "likes": 26732,
+      "rts": 3070,
+      "replies": 77,
+      "views": 1108861,
+      "time": "2026-12-21T10:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135676813967810741",
+      "url": "https://x.com/haimiya_senpai/status/2135676813967810741",
+      "handle": "haimiya_senpai",
+      "text": "────🤍🐺🤍────\n『灰宮先輩は怖くてかわいい』\n#アニラン2027 ノミネート❕\n────🤍🐺🤍────\n\n『#灰宮先輩 』が アニメ化してほしいマンガランキング2027にノミネートされました🤍\n応援よろしくお願いします🫶\n\n投票フォームはこちら👇\nhttps://anime-japan.jp/activities/ajranking/vote/\n\n#AJ2027 #アニメジャパン",
+      "likes": 5012,
+      "rts": 800,
+      "replies": 20,
+      "views": 60114,
+      "time": "2026-12-23T10:00:06Z",
+      "query": "アニメ"
+    }
+  ]
+}
