@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T18:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135658238016397797",
+      "url": "https://x.com/denfaminicogame/status/2135658238016397797",
+      "handle": "denfaminicogame",
+      "text": "レトロな茶葉缶を小さなおうちに作りかえるゲーム『Tiny Tea Tin』の雰囲気が良すぎる。ジオラマ感覚で家具を配置しかわいい部屋づくり\nhttps://news.denfaminicogamer.jp/news/2612232r\n\n住人は読書や編み物など部屋の中で思い思いの時間を過ごす。古い品を修理したり自分でデコったりしたアイテムを飾ることも可能",
+      "likes": 4587,
+      "rts": 1218,
+      "replies": 5,
+      "views": 251013,
+      "time": "2026-12-23T08:46:17Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2135516483124187545",
+      "url": "https://x.com/kamecch/status/2135516483124187545",
+      "handle": "kamecch",
+      "text": "お風呂のビーズをすくい取るゲーム作りました\n欲張りすぎると沈みます🫧\nhttps://kamegame.app/oke/\n#個人開発 #桶すくい",
+      "likes": 4526,
+      "rts": 420,
+      "replies": 11,
+      "views": 920069,
+      "time": "2026-12-22T23:23:00Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2135328006784885134",
+      "url": "https://x.com/amatsusae54/status/2135328006784885134",
+      "handle": "amatsusae54",
+      "text": "【あなたはちゃんと見分けられますか？】\n\nりんごに紛れて流れてくる\"異変りんご\"を見分けて仕分けるブラウザゲームを作りました🍎\nちなみにかなり難しいです。\n\n🔗 https://ihen-ringo-kojo.pages.dev/\n\n#異変りんご工場 #ゲーム制作",
+      "likes": 1596,
+      "rts": 188,
+      "replies": 10,
+      "views": 355953,
+      "time": "2026-12-22T10:54:03Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2134489899684471070",
+      "url": "https://x.com/game_start_llc/status/2134489899684471070",
+      "handle": "game_start_llc",
+      "text": "終末世界探索ドット絵ゲーム\n\"Pixel Post-Apocalypse\" \n『終末サバイバル』\nリリースしました！\n拡散だけでも！\nよろしくお願いします！",
+      "likes": 1228,
+      "rts": 360,
+      "replies": 16,
+      "views": 49111,
+      "time": "2026-12-20T03:23:43Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2135772423635296346",
+      "url": "https://x.com/Kaisei_2434/status/2135772423635296346",
+      "handle": "Kaisei_2434",
+      "text": "配信見てくれてありがとう！\nカード使う時の道筋を考えるのが本当に楽しいゲームでした！\nそしてそれがハマった瞬間のドパが最高っていうね✋\nファムさんまたどこかで😌",
+      "likes": 767,
+      "rts": 97,
+      "replies": 38,
+      "views": 24386,
+      "time": "2026-12-23T16:20:01Z",
+      "query": "ゲーム"
+    }
+  ]
+}
