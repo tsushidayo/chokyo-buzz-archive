@@ -1,1 +1,64 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T16:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2135766164613783808",
+      "url": "https://x.com/ado1024imokenp/status/2135766164613783808",
+      "handle": "ado1024imokenp",
+      "text": "明日（今日）20:00〜サイレントヒルの配信ですが、なんかせっかくなので夕方に別のゲームの配信をやろうかなと考えています",
+      "likes": 1550,
+      "rts": 201,
+      "replies": 164,
+      "views": 44383,
+      "time": "2026-12-23T15:55:08Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135757743252205679",
+      "url": "https://x.com/ado1024imokenp/status/2135757743252205679",
+      "handle": "ado1024imokenp",
+      "text": "#Adoの歌ってみたアルバムその2 \n収録曲から\nEGO-WRAPPIN'様の「くちばしにチェリー」\nMVが公開されました🍒🐦️\n\nhttps://www.youtube.com/watch?v=D01v6U-3TfY&feature=youtu.be\n\nIllustration : おどり様(@odori_kusimiya)\nMovie : Cymo様(@Re_lightnovel)\n\nぜひうっせぇわでデビューする前に収録したデモの音源と聴き比べてお楽しみください✨️",
+      "likes": 3469,
+      "rts": 531,
+      "replies": 69,
+      "views": 70477,
+      "time": "2026-12-23T15:21:41Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135759838680637863",
+      "url": "https://x.com/tenken_official/status/2135759838680637863",
+      "handle": "tenken_official",
+      "text": "/／\nTVアニメ『転生したら剣でした』\n 第三期制作決定！🐱️⚔️ \n\\uff3c\n\n第12話「最後の晩餐はカレーでした」\nTOKYO MXにてご視聴ありがとうございました✨\n\nそして、第三期の制作が決定！\nフランと師匠の冒険は、まだまだ続きます🐾\n今後の続報をお楽しみに！\n\n#転剣 #転生したら剣でした",
+      "likes": 965,
+      "rts": 426,
+      "replies": 6,
+      "views": 18242,
+      "time": "2026-12-23T15:30:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135767392202432769",
+      "url": "https://x.com/monst_mixi/status/2135767392202432769",
+      "handle": "monst_mixi",
+      "text": "💜*。妲己 真獣神化。*💜\n12/24（木）0時より「妲己」の真獣神化が可能に✨\nクリスマス仕様も真獣神化🎄\n\n新たな姿をゲーム内でチェックしよう👀\n\n▼詳細\nhttps://www.monster-strike.com/news/20261224_1.html\n#モンスト #MerryChristmas",
+      "likes": 599,
+      "rts": 149,
+      "replies": 7,
+      "views": 29603,
+      "time": "2026-12-23T16:00:01Z",
+      "query": "アニメ"
+    }
+  ]
+}
