@@ -1,0 +1,110 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "音楽",
+  "genres": [
+    "音楽"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T20:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2135819463903899947",
+      "url": "https://x.com/reissuerecords/status/2135819463903899947",
+      "handle": "reissuerecords",
+      "text": "━━━━━━━━━━━
+ 米津玄師「IRIS OUT」
+ オリコン年間ランキング2026
+ ストリーミング  1位💥
+━━━━━━━━━━━
+米津玄師コメント
+https://www.youtube.com/watch?si=BuhumXXyrJNPDVuS&v=srXwyGR7qjo&feature=youtu.be
+
+#米津玄師 #IRISOUT #チェンソーマン",
+      "likes": 770,
+      "rts": 177,
+      "replies": 26,
+      "views": 16539,
+      "time": "2026-12-23T19:26:56Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2135815436570882214",
+      "url": "https://x.com/reissuerecords/status/2135815436570882214",
+      "handle": "reissuerecords",
+      "text": "━━━━━━━━━━━
+  米津玄師「IRIS OUT」 
+  オリコン 2026 
+━━━━━━━━━━━ 
+オリコン年間ランキング2026
+ストリーミングランキング  1位💥
+
+https://www.oricon.co.jp/special/77107/6/
+
+年間首位に輝きました
+たくさん聴いて頂き、ありがとうございます！
+
+見る https://www.youtube.com/watch?v=LmZD-TU96q4&feature=youtu.be
+聴く https://t.co/Muppx4zU0h 
+
+#米津玄師 #IRISOUT #チェンソーマン",
+      "likes": 842,
+      "rts": 168,
+      "replies": 25,
+      "views": 13535,
+      "time": "2026-12-23T19:10:56Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2135817718334960043",
+      "url": "https://x.com/oricon/status/2135817718334960043",
+      "handle": "oricon",
+      "text": "🏆️オリコン年間ランキング2026 発表❗️
+#オリコン2026
+ 
+🔸デジタルシングル（単曲）
+1位 嵐
+2位 Snow Man
+3位 Snow Man
+4位 Number_i
+5位 米津玄師
+6位 M!LK
+7位 King Gnu
+8位 Snow Man
+9位 Mrs. GREEN APPLE
+10位 Number_i
+ 
+🔻作品名＆詳細
+https://www.oricon.co.jp/special/77107/7/
+ 
+#嵐",
+      "likes": 596,
+      "rts": 222,
+      "replies": 2,
+      "views": 10160,
+      "time": "2026-12-23T19:20:00Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2135654448210878888",
+      "url": "https://x.com/Pokemon_cojp/status/2135654448210878888",
+      "handle": "Pokemon_cojp",
+      "text": "第77回NHK紅白歌合戦にポケモンの出演が決定！
+「キュートなキューたい」をCUTIE STREETさん・ILLITさんと披露するよ。
+また、ポケモン30周年の歴史をギュッと詰め込んだスペシャルミックスをお届け！
+さらに、ポケモンたちがステージに大集合⁉︎
+お楽しみに！
+https://www.nhk.or.jp/kouhaku/index.html",
+      "likes": 17423,
+      "rts": 4526,
+      "replies": 90,
+      "views": 1215090,
+      "time": "2026-12-23T08:31:13Z",
+      "query": "音楽"
+    }
+  ]
+}
