@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T08:06:47.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135646598919307565",
+      "url": "https://x.com/onenonly_tokyo/status/2135646598919307565",
+      "handle": "onenonly_tokyo",
+      "text": "／\nTVアニメ『#彼方から』第2クールオープニング主題歌決定🎉\n＼\n\nONE N' ONLYの新曲『Light The Dark』が\nTVアニメ『彼方から』第2クールオープニング主題歌に決定しました‼️✨✨\n\n『Light The Dark』を使用した本PVも公開🎧\n🔗https://www.youtube.com/watch?v=PJ4aA6R8LNM&feature=youtu.be\n\n皆さまぜひチェックしてください🐶🔥\n\n＜OA＞\n2027年1月3日(日)24:00より\nTOKYO MX、ABCテレビ、WOWOW、AT-Xにて順次スタート\n\n[公式HP]\n🔗https://t.co/3BzxwdZNIr\n\n@kanatakara_anm\n#ワンエン #ONENONLY",
+      "likes": 1855,
+      "rts": 458,
+      "replies": 2,
+      "views": 17768,
+      "time": "2026-12-23T08:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135631497851965534",
+      "url": "https://x.com/BTR_anime/status/2135631497851965534",
+      "handle": "BTR_anime",
+      "text": "ヤマハ「PACIFICA BOCCHI EDITION」が再登場！\nアニメ『ぼっち・ざ・ろっく！』第12話で後藤ひとりが購入したPACIFICAを、パーツや塗装など細部に至るまで再現した特別仕様モデル！\n\nロゴ入りオリジナルギグバッグ付きで、再び抽選販売を実施します。\n※2025年10月発売モデルと同仕様です。\n\n▼詳細はこちら https://t.co/XQpm7XGzFL\n#ぼっち・ざ・ろっく #PACIFICABOCCHIEDITION #PACIFICA",
+      "likes": 2161,
+      "rts": 464,
+      "replies": 4,
+      "views": 59395,
+      "time": "2026-12-23T07:00:01Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135631531502628877",
+      "url": "https://x.com/yamahaguitar_jp/status/2135631531502628877",
+      "handle": "yamahaguitar_jp",
+      "text": "【大好評につき再販決定】\n\nこの度、PACIFICA BOCCHI EDITION(正式名：PACIFICA611V BTR LTD) を再度抽選販売いたします。\n\n✅アニメ「ぼっち・ざ・ろっく！」12話で後藤ひとりが購入した仕様の再現した限定モデル。\n✅ピックアップ構成やカラー・ネック塗装など細かい部分も通常モデルから変更しています。\n✅オリジナルギグバッグ付き。\n\n📢第一次抽選・販売方法📢\nアニプレックスオンラインにて抽選販売\n\n📅本日〜1/7(木)23:59 まで第一次抽選受付👇\nhttps://t.co/OLLzF28YVj\n\n#PACIFICABOCCHIEDITION #PACIFICA\n#ぼっち・ざ・ろっく",
+      "likes": 882,
+      "rts": 241,
+      "replies": 1,
+      "views": 25973,
+      "time": "2026-12-23T07:00:09Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135646602748473357",
+      "url": "https://x.com/shintenianime/status/2135646602748473357",
+      "handle": "shintenianime",
+      "text": "【開催情報】\nアニメ『新テニスの王子様』フェア “THE PRINCE OF IDOL”開催決定！\n王子様たちが魅せる\"ファンサ\"の描きおろし新商品が登場！購入特典もございます♪\n■開催場所：全国アニメイト、アニメイト通販、ムービック通販\n\n詳細はこちら→https://tenipuri.jp/news/?p=20202\n\n#テニプリ",
+      "likes": 557,
+      "rts": 274,
+      "replies": 0,
+      "views": 10904,
+      "time": "2026-12-23T08:00:03Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135624043177128318",
+      "url": "https://x.com/dengekionline/status/2135624043177128318",
+      "handle": "dengekionline",
+      "text": "【アリスギア×銀河特急 ミルキー☆サブウェイ】チハルとマキナの専用ギア設定画を先行公開\nhttps://dengekionline.com/article/202612/94922\n\n12月24日から『アリス・ギア・アイギス』でアニメ『銀河特急 ミルキー☆サブウェイ』とのコラボ開催！",
+      "likes": 260,
+      "rts": 157,
+      "replies": 0,
+      "views": 12080,
+      "time": "2026-12-23T06:30:24Z",
+      "query": "アニメ"
+    }
+  ]
+}
