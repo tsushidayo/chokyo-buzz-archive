@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T22:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "or",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135854211661275300",
+      "url": "https://x.com/NetflixJP/status/2135854211661275300",
+      "handle": "NetflixJP",
+      "text": "Netflixの\"あの音\"を、Snow Manがカバー🎙\n\n個性豊かな「デデーン」をお届け中！\n\n渋めに決めたと思いきや...?\n┈✧✦┈┈┈┈┈┈┈┈┈┈┈\n今年の年越しはNetflixで！\n\nCOUNTDOWN CONCERT 2026-2027\nSTARTO to WORLD\n\n2026年12月31日 20:00\nNetflix独占ライブ配信\n\n@startocountdown",
+      "likes": 1021,
+      "rts": 445,
+      "replies": 1,
+      "views": 15351,
+      "time": "2026-12-23T21:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135854209329422571",
+      "url": "https://x.com/startocountdown/status/2135854209329422571",
+      "handle": "startocountdown",
+      "text": "Netflixの\"あの音\"を、Snow Manがカバー🎙\n\n個性豊かな「デデーン」をお届け中！\n\n渋めに決めたと思いきや...?\n┈✧✦┈┈┈┈┈┈┈┈┈┈┈\n今年の年越しはNetflixで！\n\nCOUNTDOWN CONCERT 2026-2027\nSTARTO to WORLD\n\n2026年12月31日 20:00\nNetflix独占ライブ配信",
+      "likes": 2581,
+      "rts": 1073,
+      "replies": 2,
+      "views": 24584,
+      "time": "2026-12-23T21:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135851758320767418",
+      "url": "https://x.com/Vamp_Kuzu/status/2135851758320767418",
+      "handle": "Vamp_Kuzu",
+      "text": "配信見てくれた人ありがとう\n明日は飛行場で奮迅キャンセル中パンタゲコン奮迅昇竜して利確していけたらいいな",
+      "likes": 2562,
+      "rts": 204,
+      "replies": 109,
+      "views": 49760,
+      "time": "2026-12-23T21:35:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135850435806482715",
+      "url": "https://x.com/Aegroupofficial/status/2135850435806482715",
+      "handle": "Aegroupofficial",
+      "text": "／\nこのあと7:00からスタート🗣\nStationhead特別企画\n「この曲 聴いてAぇ 一緒にENJOYN！」\n＼\n\n朝の部は7:00〜9:00、夜の部は19:00〜21:40\n「クリスマスイヴをみんなでENJOYN！」🎄\n\n📻Stationhead\nAぇ! group公式アカウントをフォロー＆通知オンでお待ちください\n🔗https://stationhead.com/aegroup0515\n\n✍参加方法はこちら\nhttps://t.co/7apVryWTmb\n\n🎁スタンプラリー\nスタンプ画像は毎日夜のStationhead放送終了後に公式Xにて公開します👀\n\n#Aぇǃgroup\n#この曲聴いてAぇ\n#Aぇと年末ENJOYN",
+      "likes": 1268,
+      "rts": 257,
+      "replies": 0,
+      "views": 26175,
+      "time": "2026-12-23T21:30:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135849427546042588",
+      "url": "https://x.com/YahooNewsTopics/status/2135849427546042588",
+      "handle": "YahooNewsTopics",
+      "text": "【King Gnu 4年ぶり紅白出場へ】\nhttps://news.yahoo.co.jp/pickup/6607383",
+      "likes": 1288,
+      "rts": 297,
+      "replies": 7,
+      "views": 73828,
+      "time": "2026-12-23T21:26:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
