@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T01:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2135541226221044167",
+      "url": "https://x.com/TDR_PR/status/2135541226221044167",
+      "handle": "TDR_PR",
+      "text": "✨25周年をお祝いする、光り輝くクリスマス✨\n\n東京ディズニーシー・ホテルミラコスタ®のクリスマスツリーには、ジュビリーブルーのリボンとアニバーサリーを祝うミッキーマウスとミニーマウスの姿が🎄💙\n各ディズニーホテルの個性豊かなクリスマスの装飾もぜひチェックしてくださいね🎁🌟\n\nくわしくはこちら",
+      "likes": 582,
+      "rts": 74,
+      "replies": 0,
+      "views": 15921,
+      "time": "2026-12-23T01:01:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135541021299876065",
+      "url": "https://x.com/AORINGOHUZIN/status/2135541021299876065",
+      "handle": "AORINGOHUZIN",
+      "text": "／\n🔴 #紅白歌合戦 ⚪\nオープニング企画メドレーに参加決定📣\n＼\n⁣\n12月31日(木)19:20から放送の\n「第77回NHK紅白歌合戦」にて\nオープニング企画『こえていこう、歌とともに。』SPメドレーに参加します🍏\n⁣\nMrs. GREEN APPLEは\n『上を向いて歩こう』を歌唱させていただきます👞\n⁣\n皆さま、オープニングからぜひご覧ください👀\n⁣\n▼紅白歌合戦HP\nhttps://t.co/uwDMD7Ei8U\n⁣\n#MrsGREENAPPLE\n#NHK紅白",
+      "likes": 1481,
+      "rts": 322,
+      "replies": 30,
+      "views": 16727,
+      "time": "2026-12-23T01:00:30Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135540906526994776",
+      "url": "https://x.com/EBiDAN_official/status/2135540906526994776",
+      "handle": "EBiDAN_official",
+      "text": "／\nお知らせ📣\n＼\n\nNHK「#第77回NHK紅白歌合戦」の\nSPオープニングに #EBiDAN の出演が決定いたしました❗\n\n豪華アーティストの皆さまとのコラボレーション、どうぞご期待ください‼\n\n🔗第77回NHK紅白歌合戦\nhttps://www.nhk.or.jp/kouhaku/index.html\n\n📺12月31日(木)午後7:20〜\nお見逃しなく👀\n\n@nhk_kouhaku\n\n#NHK紅白\n#紅白歌合戦",
+      "likes": 2020,
+      "rts": 468,
+      "replies": 1,
+      "views": 16270,
+      "time": "2026-12-23T01:00:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135540908430917693",
+      "url": "https://x.com/onenonly_tokyo/status/2135540908430917693",
+      "handle": "onenonly_tokyo",
+      "text": "FCブース情報💁🏻\n本日開催！\nONE N' ONLY「Merry XmaSWAG 2026 〜メガホリ〜」大阪公演DAY2🐙🐙\n\n実施内容\n⚫️「SWAG」会員限定抽選会\n⚫️CHECK IN POINT ＆ STAMP\n⚠️公演のチケットをお持ちの方のみ\n⚠️【本日1部公演】終演後のFCブース受付はございません。\n⚠️FCブースは終日場外のため、1部公演のみご来場のお客様は、必ず入場前にお引き換えください。\n⚠️1日1回のみです。\n\n▼FCブース受付詳細\nhttps://t.co/GFkb1eCnG5\n\nぜひ、お立ち寄りください🐶\n\n#ワンエン #ONENONLY",
+      "likes": 698,
+      "rts": 125,
+      "replies": 0,
+      "views": 10389,
+      "time": "2026-12-23T01:00:03Z",
+      "query": "エンタメ"
+    }
+  ]
+}
