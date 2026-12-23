@@ -1,0 +1,100 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "政治",
+  "genres": [
+    "政治"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T14:11:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2135712988476985650",
+      "url": "https://x.com/pioneertaku84/status/2135712988476985650",
+      "handle": "pioneertaku84",
+      "text": "衆院議員定数削減が可決された。自民、維新、国民民主の3党が、党利党略で談合のうえ強行。\n人口減少に合わせた削減という根拠は崩れ、最後は何を聞いても「公約の実現で政治不信解消」としか言わず。\n民意をはき違え、「改革」といえば定数削減しか案がない、民主主義破壊の愚策を断固糾弾する。",
+      "likes": 23322,
+      "rts": 7934,
+      "replies": 271,
+      "views": 176623,
+      "time": "2026-12-23T12:23:50Z",
+      "query": "政治"
+    },
+    {
+      "id": "2135632818730655817",
+      "url": "https://x.com/giyuyuchan520/status/2135632818730655817",
+      "handle": "giyuyuchan520",
+      "text": "ごめん国会中継見てたんだけど、委員長もうなんかやばいよ。質疑も討論もありまくりなのに無しと見なしてどんどん進む。最後なんて「異議無しとみなして採決に〜賛成多数で可決と〜｢野党の皆様みんな異議ありって反論してたのに全てガン無視して強行採決したわ。資料も出せないのになんで可決すんだい",
+      "likes": 59527,
+      "rts": 21563,
+      "replies": 111,
+      "views": 719144,
+      "time": "2026-12-23T07:05:16Z",
+      "query": "政治"
+    },
+    {
+      "id": "2135738320655425696",
+      "url": "https://x.com/kentaro_fujii/status/2135738320655425696",
+      "handle": "kentaro_fujii",
+      "text": "鈴木が別班だったら面白いなってとこから考え始めた第5話です。",
+      "likes": 2021,
+      "rts": 463,
+      "replies": 25,
+      "views": 30269,
+      "time": "2026-12-23T14:04:30Z",
+      "query": "政治"
+    },
+    {
+      "id": "2135737508965298328",
+      "url": "https://x.com/kentaro_fujii/status/2135737508965298328",
+      "handle": "kentaro_fujii",
+      "text": "こういうのを考える独特の業務が年々増えています。",
+      "likes": 2285,
+      "rts": 365,
+      "replies": 21,
+      "views": 42777,
+      "time": "2026-12-23T14:01:16Z",
+      "query": "政治"
+    },
+    {
+      "id": "2135735296994287664",
+      "url": "https://x.com/indegnasen210/status/2135735296994287664",
+      "handle": "indegnasen210",
+      "text": "後もう少し、後もう少しで回復する。\nおしりが痛いよ。",
+      "likes": 2493,
+      "rts": 259,
+      "replies": 79,
+      "views": 60047,
+      "time": "2026-12-23T13:52:29Z",
+      "query": "政治"
+    },
+    {
+      "id": "2135738567003693398",
+      "url": "https://x.com/Kanae_2434/status/2135738567003693398",
+      "handle": "Kanae_2434",
+      "text": "＃9 折り返しの９日目！ | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/qT9Zc0EK5rk?si=aJSa1mRmrfQ1ffl5 @YouTubeより",
+      "likes": 1423,
+      "rts": 356,
+      "replies": 38,
+      "views": 44586,
+      "time": "2026-12-23T14:05:29Z",
+      "query": "政治"
+    },
+    {
+      "id": "2135739702645039468",
+      "url": "https://x.com/Vamp_Kuzu/status/2135739702645039468",
+      "handle": "Vamp_Kuzu",
+      "text": "【VCR STORY】ジッポマン【GTA】#7 https://www.youtube.com/live/-zkF-bLn19A?si=YFGcVJjUiJqxF_uG @YouTubeより",
+      "likes": 857,
+      "rts": 252,
+      "replies": 24,
+      "views": 29556,
+      "time": "2026-12-23T14:09:59Z",
+      "query": "政治"
+    }
+  ]
+}
