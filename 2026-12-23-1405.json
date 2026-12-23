@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-23T05:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135599748795269282",
+      "url": "https://x.com/PacificleagueTV/status/2135599748795269282",
+      "handle": "PacificleagueTV",
+      "text": "【球団発表】\n千葉ロッテは、#佐藤都志也 選手の背番号が「３２」から「２２」に変更となることを発表しました。\n\n佐藤都志也選手コメント\n「背番号を変更させていただくことになりました。マリーンズの正捕手のイメージのある番号。この番号をいただけて光栄です。身が引き締まる思い。この番号に恥じない結果を追い求めてやっていきたいと思います」\n\n#chibalotte",
+      "likes": 606,
+      "rts": 118,
+      "replies": 4,
+      "views": 15873,
+      "time": "2026-12-23T04:53:52Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2135600206377062481",
+      "url": "https://x.com/mwamjapan/status/2135600206377062481",
+      "handle": "mwamjapan",
+      "text": "[業務連絡]\n\nリブちゃんしっかり防寒してくださいね\n冬毛だから大丈夫だと思いますけど\n\nby staff",
+      "likes": 582,
+      "rts": 77,
+      "replies": 23,
+      "views": 10246,
+      "time": "2026-12-23T04:55:41Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2135375265169805567",
+      "url": "https://x.com/mainichi/status/2135375265169805567",
+      "handle": "mainichi",
+      "text": "「小さな声」切り捨てるな　衆院定数削減法案にNO！\nhttps://mainichi.jp/articles/20261222/k00/00m/040/411000c\n\n成立すれば、女性議員や小政党の議員減少などにつながり多様な民意が国会に反映されなくなるとして、1000人を超える人たち、国会議事堂に隣接する議員会館前で廃案を求めて反対の声を上げました。",
+      "likes": 21868,
+      "rts": 9729,
+      "replies": 290,
+      "views": 448508,
+      "time": "2026-12-22T14:01:51Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2135572110798115307",
+      "url": "https://x.com/47news_official/status/2135572110798115307",
+      "handle": "47news_official",
+      "text": "【速報】自民、定数削減法案の採決と緊急上程提案\nhttps://www.47news.jp/15421127.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+      "likes": 1422,
+      "rts": 1283,
+      "replies": 230,
+      "views": 197437,
+      "time": "2026-12-23T03:04:02Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2135556508356399246",
+      "url": "https://x.com/nhk_news/status/2135556508356399246",
+      "handle": "nhk_news",
+      "text": "俳優クリント・イーストウッドさん死去 96歳 米複数メディア\nhttps://news.web.nhk/newsweb/na/nd-20261223de96070 #nhk_news",
+      "likes": 8630,
+      "rts": 6305,
+      "replies": 155,
+      "views": 447368,
+      "time": "2026-12-23T02:02:02Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2135596800329527522",
+      "url": "https://x.com/hakuikoyori/status/2135596800329527522",
+      "handle": "hakuikoyori",
+      "text": "たっっっくさん感想ポストしてくださってるみたいでやっぱり検索パンクしてるみたい(ᵁ •̥ ̫ •̥ ᵁ)\n\n今回もいいねはXが出してきたランダムガチャ形式になってます！\nされた、されてない気にしないでね🥹\n\nみーーーーーーーんなに「いいね」っ🫶\n\n#夢煌めけこより",
+      "likes": 1237,
+      "rts": 327,
+      "replies": 132,
+      "views": 18720,
+      "time": "2026-12-23T04:42:09Z",
+      "query": "ニュース"
+    }
+  ]
+}
