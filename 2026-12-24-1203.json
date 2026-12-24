@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T03:04:33.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135932300726882494",
+      "url": "https://x.com/TokyoGiants/status/2135932300726882494",
+      "handle": "TokyoGiants",
+      "text": "#菅野智之 投手と選手契約を結ぶことについて合意しました✨\n\n 「またジャイアンツのユニフォームを着てプレーできることを大変嬉しく思います。僕の目標はただ一つ、日本一です。世界で磨いてきたものを全てぶつけて、読売巨人軍、ジャイアンツファンの皆さんに結果で恩返しできるように全力で戦い抜きます」",
+      "likes": 2977,
+      "rts": 973,
+      "replies": 24,
+      "views": 24598,
+      "time": "2026-12-24T02:55:18Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135930885631602803",
+      "url": "https://x.com/KAGAYA_11949/status/2135930885631602803",
+      "handle": "KAGAYA_11949",
+      "text": "満天の星のもと、シリウスがともる自然のクリスマスツリー。\nクリスマスの壁紙にお使いください。\n（以前、北海道にて撮影。スマートフォン用です。加工したり他の人に配布したりはしないでくださいね。リポストはうれしいです）\nみなさま、メリークリスマス!",
+      "likes": 1088,
+      "rts": 366,
+      "replies": 5,
+      "views": 12456,
+      "time": "2026-12-24T02:49:41Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135930562473074809",
+      "url": "https://x.com/houshoumarine/status/2135930562473074809",
+      "handle": "houshoumarine",
+      "text": "🏴‍☠️このあと19時から🏴‍☠️\n\n👑宝鐘マリン2026年買ってよかったベストバイ👑\n\nみこちとノエちゃんとオフコラボで良さを実演して布教します✨\n\nサプライズも用意しようかな✨\n#宝鐘マリンベストバイ2026\n\n【待機所】\nhttps://www.youtube.com/live/rkNI893vDgA?feature=share",
+      "likes": 2035,
+      "rts": 643,
+      "replies": 175,
+      "views": 34488,
+      "time": "2026-12-24T02:48:24Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135930213024579616",
+      "url": "https://x.com/hakuikoyori/status/2135930213024579616",
+      "handle": "hakuikoyori",
+      "text": "／\n　🧪本日このあと20:20からは！🧪\n　🎄 #ホロクリスマス歌枠リレー 🎄\n＼\n\nソロライブ終わりで喉が疲れてますが😭\n頑張って歌います！！🎤🎶\n\nまだ何歌うか決まってない！ｗ\n\nリオナ、ニコたん、大好きな企画を今年やってくれてありがとう！✨\n🔽\nhttps://www.youtube.com/watch?v=rGVsNBqIIXw\n\n#こより実験中",
+      "likes": 671,
+      "rts": 208,
+      "replies": 49,
+      "views": 17441,
+      "time": "2026-12-24T02:47:01Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135929735897317703",
+      "url": "https://x.com/nijisanji_app/status/2135929735897317703",
+      "handle": "nijisanji_app",
+      "text": "ྸྸ࿀　   ✦ ✧ ✦   　࿀ྸྸ\n　　　#不破湊_2ndLIVE\n　応援のぼり この後受付開始！\nྸྸ࿀　   ✦ ✧ ✦   　࿀ྸྸ\n\n2027年3月3日(水)に日本武道館にて開催の \n不破湊 2nd LIVE “VORTEX”の\n「応援のぼり」の先着受付が本日12:00から開始！\n\n✧受付期間\n12月24日(木)12:00〜2027年1月14日(木)12:00\n\n✧詳細はこちら\nhttps://t.co/4Stnhq0sLc\n\nぜひご参加ください！",
+      "likes": 908,
+      "rts": 99,
+      "replies": 0,
+      "views": 73673,
+      "time": "2026-12-24T02:45:07Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2135929400856330530",
+      "url": "https://x.com/SerAph_Sub/status/2135929400856330530",
+      "handle": "SerAph_Sub",
+      "text": "昨晩ソファでテレビを見ていた。\nライオンくんがテレビ台の横で寝ていた。\n御手洗に行こうと席を立った。\nライオンくんが顔を上げた。\n寝癖で顔の形が変形していた。\n御手洗に行くのをやめた。\n冬毛、いいね👍",
+      "likes": 2027,
+      "rts": 373,
+      "replies": 81,
+      "views": 15048,
+      "time": "2026-12-24T02:43:47Z",
+      "query": "VTuber"
+    }
+  ]
+}
