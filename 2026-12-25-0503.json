@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "クリスマス",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T20:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136178149251838339",
+      "url": "https://x.com/nomnii/status/2136178149251838339",
+      "handle": "nomnii",
+      "text": "今年も何とか仕事納め出来ました！！\n\nなので、初のカイザーはぴば！\nそれでは皆様良いお年を！⚽️",
+      "likes": 3385,
+      "rts": 1169,
+      "replies": 33,
+      "views": 28482,
+      "time": "2026-12-24T19:12:13Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136160862075556185",
+      "url": "https://x.com/avashaka/status/2136160862075556185",
+      "handle": "avashaka",
+      "text": "どわ！",
+      "likes": 4837,
+      "rts": 181,
+      "replies": 65,
+      "views": 113347,
+      "time": "2026-12-24T18:03:32Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136160677194805476",
+      "url": "https://x.com/Kanae_2434/status/2136160677194805476",
+      "handle": "Kanae_2434",
+      "text": "僕たちは仲間だよな。\n今日も見てくれてありがとね～～！！\n明日またクリスマス",
+      "likes": 4774,
+      "rts": 533,
+      "replies": 195,
+      "views": 68297,
+      "time": "2026-12-24T18:02:48Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136162461304967173",
+      "url": "https://x.com/Lauren_iroas/status/2136162461304967173",
+      "handle": "Lauren_iroas",
+      "text": "メリークリスマスでしたありがとうございました\nリベンジしてえええええええええ",
+      "likes": 4876,
+      "rts": 571,
+      "replies": 135,
+      "views": 57034,
+      "time": "2026-12-24T18:09:53Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136159239064486018",
+      "url": "https://x.com/tbs_animation/status/2136159239064486018",
+      "handle": "tbs_animation",
+      "text": "❀⋆.*:･．\n　　 #CLANNAD 全22話\n　　　　再放送決定\n　　　　　　　　　⋆.*:･°❀\n「この学校は、好きですか」\n\nアニメ放送20周年を記念して\nシリーズの原点である「CLANNAD」全22話が\nTBSにて再放送決定。\n\n│ 2027年1月14日（木）深夜1:28～\n│ TBSにて毎週2話ずつ放送\n\n#アニメCLANNAD20周年",
+      "likes": 3408,
+      "rts": 1562,
+      "replies": 17,
+      "views": 83424,
+      "time": "2026-12-24T17:57:05Z",
+      "query": "クリスマス"
+    }
+  ]
+}
