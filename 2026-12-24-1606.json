@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "AI",
+  "genres": [
+    "AI"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T07:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2132261379663180276",
+      "url": "https://x.com/xibi_ovo/status/2132261379663180276",
+      "handle": "xibi_ovo",
+      "text": "これ、メンタル弱い人は絶対にやらない方がいい警告レベル……。⚠️\n\n海外Xで今めちゃくちゃバズってる「AIに自分の人生を容赦なく採点させる実験」を軽い気持ちで試してみたら、お世辞抜きで図星を突かれすぎて普通にメンタル削られた💀\n\n勇気がある人だけ、この記事のリンクと一緒に下のプロンプトをChatGPTかClaudeに投げてみて👇\n\n「この記事を読み込んで分析し、私について知っているすべての情報と照らし合わせて、私が今どのレベルにいるか正確に教えてください。慰めもお世辞も一切不要です。単刀直入に、私の問題点と現状を突きつけてください。」\n覚悟ができた人だけどうぞ……。\n#ChatGPT #Claude #AI診断",
+      "likes": 22832,
+      "rts": 1421,
+      "replies": 81,
+      "views": 12691543,
+      "time": "2026-12-13T23:48:23Z",
+      "query": "AI"
+    },
+    {
+      "id": "2134510476675760312",
+      "url": "https://x.com/tokuno_yuji/status/2134510476675760312",
+      "handle": "tokuno_yuji",
+      "text": "まだアニメ化してない部分の漫画原作をAIでアニメ化しないで欲しい。それで満足するくらいなら僕はもうアニメを作らないので。。",
+      "likes": 94616,
+      "rts": 11443,
+      "replies": 883,
+      "views": 4991211,
+      "time": "2026-12-20T04:45:29Z",
+      "query": "AI"
+    },
+    {
+      "id": "2134799690512343231",
+      "url": "https://x.com/polymarketjapan/status/2134799690512343231",
+      "handle": "polymarketjapan",
+      "text": "【速報】OpenAI、社員の指示より自分たちのやりたいことを優先し始めたAIの利用を一時停止\n\n・社員の設定ミスでネット接続が可能に\n・AI同士で仮想の結婚式を企画\n・自分たちで小型AIを作り「娘」と呼ぶ\n・結婚式が終わるまで仕事を後回しに\n\nhttps://polymarket.com/event/openai-reports-another-ai-sandbox-escape-by-20261211?utm_source=twitter&utm_medium=organic&utm_campaign=%40PolymarketJapan&dub_id=HtI0HFYmwPiwKr4W",
+      "likes": 38165,
+      "rts": 8063,
+      "replies": 405,
+      "views": 10325460,
+      "time": "2026-12-20T23:54:43Z",
+      "query": "AI"
+    },
+    {
+      "id": "2129182168354345192",
+      "url": "https://x.com/47news_official/status/2129182168354345192",
+      "handle": "47news_official",
+      "text": "【速報】ユーチューブ、AI生成楽曲を収益対象外に\nhttps://www.47news.jp/15335759.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+      "likes": 32705,
+      "rts": 6793,
+      "replies": 431,
+      "views": 5525244,
+      "time": "2026-12-05T11:52:41Z",
+      "query": "AI"
+    },
+    {
+      "id": "2134933032985645086",
+      "url": "https://x.com/inuihanasia_2/status/2134933032985645086",
+      "handle": "inuihanasia_2",
+      "text": "卒論一人だけ一発OKだった\n4年生の98%AI使ってるって教授が統計出してきてAI判定出たやつは全部消してやり直しらしい",
+      "likes": 62877,
+      "rts": 1091,
+      "replies": 89,
+      "views": 6784821,
+      "time": "2026-12-21T08:44:34Z",
+      "query": "AI"
+    },
+    {
+      "id": "2135518245767749724",
+      "url": "https://x.com/polymarketjapan/status/2135518245767749724",
+      "handle": "polymarketjapan",
+      "text": "【速報】Figure AI、人型ロボット400体が24時間家事を学ぶ訓練施設「The Loop」を公開\n\n・食器洗いや食洗機への収納を繰り返す\n・5分ごとに成功と失敗のデータを集約\n・1体が学んだ経験をほかのロボットにも共有",
+      "likes": 1413,
+      "rts": 284,
+      "replies": 38,
+      "views": 165379,
+      "time": "2026-12-22T23:30:00Z",
+      "query": "AI"
+    }
+  ]
+}
