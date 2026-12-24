@@ -1,0 +1,136 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T04:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 10,
+  "posts": [
+    {
+      "id": "2135945329195524551",
+      "url": "https://x.com/Ema_Aizawa/status/2135945329195524551",
+      "handle": "Ema_Aizawa",
+      "text": "おはよ！",
+      "likes": 754,
+      "rts": 31,
+      "replies": 149,
+      "views": 14703,
+      "time": "2026-12-24T03:47:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135335448293912902",
+      "url": "https://x.com/turi2018/status/2135335448293912902",
+      "handle": "turi2018",
+      "text": "約一年ぶりの投稿になります。",
+      "likes": 325579,
+      "rts": 32764,
+      "replies": 1237,
+      "views": 14150415,
+      "time": "2026-12-22T11:23:38Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135933514964963415",
+      "url": "https://x.com/ggene_eternal/status/2135933514964963415",
+      "handle": "ggene_eternal",
+      "text": "／\nジージェネエターナル\n『Gのレコンギスタ』参戦まで\nあと7日！\n＼\n\n​最大5万円分のえらべるPay® ​\nが合計500名に当たる＆Wチャンスつき🎁\n参加でプロモーションコードが必ずもらえる！\n\n▼参加方法\n①本アカウントをフォロー\n②本ポストをリポスト\n③動画をタップで結果を確認👇️",
+      "likes": 1130,
+      "rts": 4284,
+      "replies": 9,
+      "views": 64942,
+      "time": "2026-12-24T03:00:08Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135899305814950059",
+      "url": "https://x.com/Sumida_Aquarium/status/2135899305814950059",
+      "handle": "Sumida_Aquarium",
+      "text": "今日はクリスマスイブですね🎄\nチンアナゴツリーでメリークリスマス🎄✨\n\n#MerryChristmas🎄",
+      "likes": 2194,
+      "rts": 501,
+      "replies": 10,
+      "views": 58362,
+      "time": "2026-12-24T00:44:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135873085911744517",
+      "url": "https://x.com/asahiinryo_jp/status/2135873085911744517",
+      "handle": "asahiinryo_jp",
+      "text": "もうすぐクリスマスだって？\n\n#クリスマスにはシャケを食え",
+      "likes": 2976,
+      "rts": 1304,
+      "replies": 19,
+      "views": 68759,
+      "time": "2026-12-23T23:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135875636359250057",
+      "url": "https://x.com/1pBu4HZ1LH76190/status/2135875636359250057",
+      "handle": "1pBu4HZ1LH76190",
+      "text": "【悲報】 左派さん嘘拡散\nオーストラリアのデモ動画を\n「憲法9条守れ」デモとして広める\n\nなお、今はポス消しに必死の模様",
+      "likes": 3283,
+      "rts": 1135,
+      "replies": 73,
+      "views": 96618,
+      "time": "2026-12-23T23:10:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135887930883481918",
+      "url": "https://x.com/YahooNewsTopics/status/2135887930883481918",
+      "handle": "YahooNewsTopics",
+      "text": "【サンタクロース 世界一周へ出発】\nhttps://news.yahoo.co.jp/pickup/6607398",
+      "likes": 19498,
+      "rts": 3628,
+      "replies": 45,
+      "views": 887700,
+      "time": "2026-12-23T23:59:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135944419371356428",
+      "url": "https://x.com/kazamairohach/status/2135944419371356428",
+      "handle": "kazamairohach",
+      "text": "まにあえ……いそげ……",
+      "likes": 1689,
+      "rts": 216,
+      "replies": 95,
+      "views": 27410,
+      "time": "2026-12-24T03:43:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135869308777676914",
+      "url": "https://x.com/YahooNewsTopics/status/2135869308777676914",
+      "handle": "YahooNewsTopics",
+      "text": "【ウクライナでXmas一時停戦始まる】\nhttps://news.yahoo.co.jp/pickup/6607387",
+      "likes": 6542,
+      "rts": 618,
+      "replies": 96,
+      "views": 817990,
+      "time": "2026-12-23T22:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135947841940185259",
+      "url": "https://x.com/usamirito_power/status/2135947841940185259",
+      "handle": "usamirito_power",
+      "text": "本日こちらにお邪魔します！！！！！",
+      "likes": 1410,
+      "rts": 279,
+      "replies": 29,
+      "views": 18100,
+      "time": "2026-12-24T03:57:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
