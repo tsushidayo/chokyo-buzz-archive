@@ -1,1 +1,88 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T13:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136081782923842047",
+      "url": "https://x.com/Lauren_iroas/status/2136081782923842047",
+      "handle": "Lauren_iroas",
+      "text": "配信ご視聴ありがとうございました！！\nグラフィックすごすぎるしキャラクターも皆良いし\nストーリーもこれから先めっちゃ気になるし超おもろかった！！！\n皆も是非これを機に白銀の城をプレイしてみてくれ！！\n\nゲームのDLはこちらから！\nhttps://silverpalace.elementagames.com/ja-jp/entrance?utm_source=roren&utm_medium=vod&utm_campaign=silver_ob&utm_term=game&utm_content=2434\n\n#白銀の城  #シルパレ #にじ探偵団シルパレへ #PR",
+      "likes": 2871,
+      "rts": 570,
+      "replies": 90,
+      "views": 59228,
+      "time": "2026-12-24T12:49:18Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136078465963381163",
+      "url": "https://x.com/ow_uruca/status/2136078465963381163",
+      "handle": "ow_uruca",
+      "text": "【病能探偵】どんなゲームなんだ 初見プレイ# 1 【うるか】【うるか】 https://www.youtube.com/live/1v8Zi8RmkfE?si=dbbQzXN0V_sZKip_ @YouTubeより",
+      "likes": 406,
+      "rts": 68,
+      "replies": 0,
+      "views": 30148,
+      "time": "2026-12-24T12:36:07Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136077108388700599",
+      "url": "https://x.com/famitsu/status/2136077108388700599",
+      "handle": "famitsu",
+      "text": "散らばった4160個の鉱物を片付けるゲーム『Sorted in the Stars』発表。自分のペースでゆったり調査＆仕分け\nhttps://www.famitsu.com/article/202612/98505\n\nほうきでまとめて掃き集めるもよし、ひとつずつ手に取って眺めるもよし。対応した星座ごとに仕分けよう。看板猫を撫でて癒されてもいい",
+      "likes": 135,
+      "rts": 60,
+      "replies": 0,
+      "views": 28441,
+      "time": "2026-12-24T12:30:43Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136075587106242716",
+      "url": "https://x.com/hajimesyacho/status/2136075587106242716",
+      "handle": "hajimesyacho",
+      "text": "メリークリスマス🎄！！！\nレベルファイブの日野社長と対談させていただきました！\nいろんなゲームの話ができて最高に幸せでした…",
+      "likes": 335,
+      "rts": 18,
+      "replies": 10,
+      "views": 23326,
+      "time": "2026-12-24T12:24:40Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136074903304761562",
+      "url": "https://x.com/mizuchimakomori/status/2136074903304761562",
+      "handle": "mizuchimakomori",
+      "text": "🌲鮫升先生のクリスマスプレゼント🎁\n\n／\n鮫升コモリノベルゲーム第2作目\n『青春コモリウタ』\n2027年春発売予定🩺\n＼\n\nASMRパートや、キミのお名前を呼んでくれるシステムがあったり…豪華なノベルゲームです✨\n\n🫧HP→https://seishun-komoriuta.cyberstep.com",
+      "likes": 733,
+      "rts": 214,
+      "replies": 54,
+      "views": 14744,
+      "time": "2026-12-24T12:21:57Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136073152601997478",
+      "url": "https://x.com/ggene_eternal/status/2136073152601997478",
+      "handle": "ggene_eternal",
+      "text": "／\nPLAY to WATCH\nGのレコンギスタ\nご視聴ありがとうございました！\n＼\n\nゲーム内でも『Gのレコンギスタ』をお楽しみください！\n\nもう一度見直したい方はこちら👇️\nhttps://www.youtube.com/@GUNDAM\n\n#ジージェネエターナル",
+      "likes": 306,
+      "rts": 76,
+      "replies": 0,
+      "views": 32616,
+      "time": "2026-12-24T12:15:00Z",
+      "query": "ゲーム"
+    }
+  ]
+}
