@@ -1,1 +1,76 @@
-PLACEHOLDER
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T16:08:27.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136127510035185811",
+      "url": "https://x.com/domoto_fc/status/2136127510035185811",
+      "handle": "domoto_fc",
+      "text": "【🔔お知らせ】\n「DOMOTO OFFICIAL FAN CLUB」会員限定 年越し生配信決定🎉\n2026年12月31日(木)23:45～予定\nDOMOTOと一緒に年越しのカウントダウンをして、デビュー30周年イヤーの幕開けを迎えましょう！\n\n#DOMOTO #DOMOTOFC\n#DOMOTO_どうもひつじ本です\n\n👇詳細はこちら\nhttps://domotofc.jp/news/detail/KQnsvufVHcWQgIlogqkp",
+      "likes": 1905,
+      "rts": 987,
+      "replies": 61,
+      "views": 19668,
+      "time": "2026-12-24T15:51:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136129777484644583",
+      "url": "https://x.com/houkaistarrail/status/2136129777484644583",
+      "handle": "houkaistarrail",
+      "text": "🎄❄*.·✧·.*━━━━━━━━━━━━━━━━━━━━*.·✧·.*❄🎄\n   #崩壊スターレイル キャンペーン\n  リポスト&フォローで     グッズが当たる！\n🎄❄*.·✧·.*━━━━━━━━━━━━━━━━━━━━*.·✧·.*❄🎄\n\n愛しき友へ\n\n希望と笑顔に満ちたステージは、もう準備万端。ほら、一緒に上がろうよ！\nキミと一緒に披露するマジックは、いつだって息ぴったりで完璧。\n今日はどんなサプライズを見せてくれるのかな？楽しみにしてるよ～！\n\n                                                                         アッハより\n\n▼キャンペーン：\n本アカウントをフォローして、ハッシュタグ #崩壊スターレイル をつけてこの投稿をリポストすると、グッズが当たるチャンスが！\n\n▼賞品一覧および当選者数\nコレクションフィギュア～列車歓迎茶会～（ランダム1種） × 20名様\nキーキャップシリーズ第1弾（ランダム1種） × 50名様\n\n▼ 締切：\n2026年12月28日 22:59（JST）\n▼注意事項：",
+      "likes": 2938,
+      "rts": 1509,
+      "replies": 53,
+      "views": 70262,
+      "time": "2026-12-24T16:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136130107324629465",
+      "url": "https://x.com/tsunomakiwatame/status/2136130107324629465",
+      "handle": "tsunomakiwatame",
+      "text": "12月29日　⏰21:00⏰\n\nやります.............................！！！！！！！！",
+      "likes": 420,
+      "rts": 148,
+      "replies": 56,
+      "views": 11516,
+      "time": "2026-12-24T16:01:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136129782907633829",
+      "url": "https://x.com/isakiriona/status/2136129782907633829",
+      "handle": "isakiriona",
+      "text": "⏰２５：００〜\n\n／\n#ホロクリスマス歌枠リレー 🎄\n儒鳥風亭らでんさん スタートっ▶️\n＼\n\nhttps://www.youtube.com/live/M2aw-gbleBY?si=qJwP3j_6Noy22Jbf",
+      "likes": 301,
+      "rts": 77,
+      "replies": 23,
+      "views": 11995,
+      "time": "2026-12-24T16:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136129179964105205",
+      "url": "https://x.com/reco_thursday/status/2136129179964105205",
+      "handle": "reco_thursday",
+      "text": "／\n#吉田仁人 の  #レコメン！\n爆裂！M!LK大喜利✍️✨\n＼\n\n次回は、\n『「好きすぎて滅！」と同じ響きの言葉を教えてください』\n\nで大喜利募集します✨\n\n件名は【大喜利】でお願いします📩\nメールはreco@joqr.net まで📩✨\n\n #レコメン",
+      "likes": 981,
+      "rts": 129,
+      "replies": 5,
+      "views": 15767,
+      "time": "2026-12-24T15:57:38Z",
+      "query": "エンタメ"
+    }
+  ]
+}
