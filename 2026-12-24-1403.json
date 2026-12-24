@@ -1,0 +1,112 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T05:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 8,
+  "posts": [
+    {
+      "id": "2135963286906532334",
+      "url": "https://x.com/hinatazaka46/status/2135963286906532334",
+      "handle": "hinatazaka46",
+      "text": "【ブログ更新☀️ 高井俐香】 あなたが望むならこの胸射通して\nhttps://www.hinatazaka46.com/s/official/diary/detail/72283?ima=0000 #日向坂46 #高井俐香",
+      "likes": 624,
+      "rts": 155,
+      "replies": 2,
+      "views": 11870,
+      "time": "2026-12-24T04:58:26Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135962598722166787",
+      "url": "https://x.com/shirakamifubuki/status/2135962598722166787",
+      "handle": "shirakamifubuki",
+      "text": "こちら匿名投稿になってなかったので💦\n改めて募集しますー！！！",
+      "likes": 658,
+      "rts": 122,
+      "replies": 90,
+      "views": 24305,
+      "time": "2026-12-24T04:55:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135960958283743672",
+      "url": "https://x.com/kikiraravivi/status/2135960958283743672",
+      "handle": "kikiraravivi",
+      "text": "#あずいろクリスマス会🎄\n\n手作りの唐揚げとポテトにケーキ…🤤♡\nご馳走様でした！！めーっちゃおいしかった！！\n\nこのあとも収録がんばるぞおおお\nヴィヴィもケーキの宣材写真撮らしてもらった🎂",
+      "likes": 1026,
+      "rts": 202,
+      "replies": 61,
+      "views": 13247,
+      "time": "2026-12-24T04:49:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135960302462386617",
+      "url": "https://x.com/Saotome_Berry/status/2135960302462386617",
+      "handle": "Saotome_Berry",
+      "text": "何ができるでしょうか🪄︎︎✨",
+      "likes": 1766,
+      "rts": 294,
+      "replies": 55,
+      "views": 14713,
+      "time": "2026-12-24T04:46:34Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135959974719471961",
+      "url": "https://x.com/jr_official_X/status/2135959974719471961",
+      "handle": "jr_official_X",
+      "text": "今日の『 #DayDay. 』に #ACEes より\n#浮所飛貴 が生出演いたしました👦🌱🤝�\n\nご覧いただいた皆さま、ありがとうございました☀️\n\n皆さま、素敵なクリスマスイブをお過ごしください🎄🦌⭐️",
+      "likes": 1251,
+      "rts": 238,
+      "replies": 3,
+      "views": 28431,
+      "time": "2026-12-24T04:45:16Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135899305814950059",
+      "url": "https://x.com/Sumida_Aquarium/status/2135899305814950059",
+      "handle": "Sumida_Aquarium",
+      "text": "今日はクリスマスイブですね🏰\nチンアナゴツリーでメリークリスマス🎄✨\n\n#MerryChristmas🎄",
+      "likes": 3087,
+      "rts": 693,
+      "replies": 11,
+      "views": 88233,
+      "time": "2026-12-24T00:44:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135873085911744517",
+      "url": "https://x.com/asahiinryo_jp/status/2135873085911744517",
+      "handle": "asahiinryo_jp",
+      "text": "もうすぐクリスマスだって？\n\n#クリスマスにはシャケを食え",
+      "likes": 5497,
+      "rts": 2213,
+      "replies": 41,
+      "views": 129437,
+      "time": "2026-12-23T23:00:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135946092730785973",
+      "url": "https://x.com/nagataksk/status/2135946092730785973",
+      "handle": "nagataksk",
+      "text": "セパタクローには始球式がある",
+      "likes": 7028,
+      "rts": 801,
+      "replies": 0,
+      "views": 81148,
+      "time": "2026-12-24T03:50:07Z",
+      "query": "エンタメ"
+    }
+  ]
+}
