@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T00:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2135696922962989547",
+      "url": "https://x.com/AZKAIsHomeVideo/status/2135696922962989547",
+      "handle": "AZKAIsHomeVideo",
+      "text": "あなたのスマホに残ってるいちばん謎な写真を送ってください\n\n※動画内で紹介させていただく場合がございます",
+      "likes": 9933,
+      "rts": 329,
+      "replies": 4506,
+      "views": 957888,
+      "time": "2026-12-23T11:20:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135714264304488459",
+      "url": "https://x.com/ryo_001339/status/2135714264304488459",
+      "handle": "ryo_001339",
+      "text": "12/25 クリスマス←キリスト教\n12/31 除夜の鐘←仏教\n1/1 初詣←神道\n\nなんやねんこの国",
+      "likes": 44058,
+      "rts": 2842,
+      "replies": 67,
+      "views": 539134,
+      "time": "2026-12-23T12:28:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133535916362961164",
+      "url": "https://x.com/otani_emiri/status/2133535916362961164",
+      "handle": "otani_emiri",
+      "text": "みりにゃになでなでされる動画",
+      "likes": 78520,
+      "rts": 6266,
+      "replies": 493,
+      "views": 3825334,
+      "time": "2026-12-17T12:12:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135888406337200420",
+      "url": "https://x.com/kp_official0523/status/2135888406337200420",
+      "handle": "kp_official0523",
+      "text": "映画『プリズム』\n\n本予告が公開されました！！🎬\n\n物語の世界観が詰まった映像となっています。\nぜひチェックしてみてください！\n\n3月5日の公開をお楽しみに！！\n\n#映画プリズム\n#KingandPrince\n#髙橋海人",
+      "likes": 1544,
+      "rts": 377,
+      "replies": 13,
+      "views": 21538,
+      "time": "2026-12-24T00:00:53Z",
+      "query": "エンタメ"
+    }
+  ]
+}
