@@ -1,0 +1,89 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "クリスマス",
+  "genres": [
+    "クリスマス",
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T15:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136115497569759431",
+      "url": "https://x.com/Tr0uT_2434/status/2136115497569759431",
+      "handle": "Tr0uT_2434",
+      "text": "みんなメリクリ\nバグルアップ\nシャケを食え",
+      "likes": 1212,
+      "rts": 215,
+      "replies": 56,
+      "views": 15558,
+      "time": "2026-12-24T15:03:16Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136115265532567974",
+      "url": "https://x.com/iLiFE_official/status/2136115265532567974",
+      "handle": "iLiFE_official",
+      "text": "⋆｡゛˚✩ 𝗠𝗲𝗿𝗿𝘆 𝗖𝗵𝗿𝗶𝘀𝘁𝗺𝗮𝘀 ✩˚｡⋆\n\n「プレゼント何がもらえるかなーむにゃむにゃ💤」\n\n#iLiFE #アイライフクリスマス2026",
+      "likes": 2957,
+      "rts": 560,
+      "replies": 67,
+      "views": 32669,
+      "time": "2026-12-24T15:02:21Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136114760974577766",
+      "url": "https://x.com/ensemble_stars/status/2136114760974577766",
+      "handle": "ensemble_stars",
+      "text": "【✧✧✧𝕀𝕒𝕟𝕟𝕦 𝔴𝕕𝕟𝕖𝕠𝕡𝕚𝕐𝕠✧✧✧】\n\n🎅ESサンタからのメリークリスマスプレゼント🎁\n\n🎫10連スカウトチケット×1\n💎ダイヤ×100\nESコイン×300\nなどをプレゼント！\n\n受け取り期限は12月26日24時まで❗\ufe0f\nクリスマスの特別な贈り物を、ぜひお受け取りください♪\n\n#あんスタ\"",
+      "likes": 2383,
+      "rts": 617,
+      "replies": 1,
+      "views": 58993,
+      "time": "2026-12-24T15:00:20Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136114728686473710",
+      "url": "https://x.com/yurionice_PR/status/2136114728686473710",
+      "handle": "yurionice_PR",
+      "text": "*･ﾟﾟ･*:.\uff61..\uff61.:*･'･*:.\uff61. .\uff61.:*･ﾟﾟ･*\n🎂HAPPY BIRTHDAY⛸\ufe0fVictor Nikiforov🎂\n*･ﾟﾟ･*:.\uff61..\uff61.:*･'･*:.\uff61. .\uff61.:*･ﾟﾟ･*\n\n本日12/25は、ヴィクトル・ニキフォロフの誕生日です❄\n\n『ユーリ!!! on ICE』10周年を記念して、\n本日から来年の勇利のお誕生日までの1年間、\n特別なバースデービジュアルで、キャラクターたちのお誕生日をお祝いしていきます✨\n\n#ヴィクトル誕生日\n#VictorNikiforov\n#yurionice",
+      "likes": 2478,
+      "rts": 980,
+      "replies": 10,
+      "views": 18639,
+      "time": "2026-12-24T15:00:13Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136088568041021516",
+      "url": "https://x.com/DaikiTsuneta/status/2136088568041021516",
+      "handle": "DaikiTsuneta",
+      "text": "白組優勝目指して頑張ります",
+      "likes": 45416,
+      "rts": 4271,
+      "replies": 580,
+      "views": 510315,
+      "time": "2026-12-24T13:16:15Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136069703756107968",
+      "url": "https://x.com/sugi_tea_sugi/status/2136069703756107968",
+      "handle": "sugi_tea_sugi",
+      "text": "あなたのクリスマスの予定を当てる\n「クリスマスの予定予想します」作りました\n\n予定がある人も、ない人も、ぜひ遊んでみてください\nhttps://xmas.sugitya.com",
+      "likes": 9619,
+      "rts": 930,
+      "replies": 80,
+      "views": 792546,
+      "time": "2026-12-24T12:01:18Z",
+      "query": "クリスマス"
+    }
+  ]
+}
