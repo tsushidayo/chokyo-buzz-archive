@@ -1,0 +1,52 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T01:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 3,
+  "posts": [
+    {
+      "id": "2135903285668122808",
+      "url": "https://x.com/milk_info/status/2135903285668122808",
+      "handle": "milk_info",
+      "text": "／\nこのあと放送📣\n＼\n本日12月24日(木)10:20～放送\nNHK Eテレ「NHK高校講座 ベーシック英語」に\nM!LKより #曽野舜太 がレギュラー出演します！\n\nぜひ、お楽しみに！\n@NHK_ETV\n#nhketv\n#MILK",
+      "likes": 779,
+      "rts": 46,
+      "replies": 0,
+      "views": 21612,
+      "time": "2026-12-24T01:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135901322260168793",
+      "url": "https://x.com/official__INI/status/2135901322260168793",
+      "handle": "official__INI",
+      "text": "[📢]\n\n12月28日(月) 17:30〜\n\n日本テレビ系\n「発表！#今年イチバン聴いた歌\n～年間ミュージックアワード2026～」\n\nジブリの名曲カバーステージ\n「やさしさに包まれたなら」に\n#藤牧京介 の歌唱参加が決定！\n\nぜひお見逃しなく🐶\n\n▼番組HP\nhttps://www.ntv.co.jp/music-award/\n\n@musicday_ntv\n#INI",
+      "likes": 1303,
+      "rts": 216,
+      "replies": 1,
+      "views": 19361,
+      "time": "2026-12-24T00:52:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135900513728385173",
+      "url": "https://x.com/YahooNewsTopics/status/2135900513728385173",
+      "handle": "YahooNewsTopics",
+      "text": "【菅野智之が巨人に電撃復帰へ】\nhttps://news.yahoo.co.jp/pickup/6607406",
+      "likes": 698,
+      "rts": 257,
+      "replies": 20,
+      "views": 64708,
+      "time": "2026-12-24T00:49:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
