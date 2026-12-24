@@ -1,0 +1,89 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "クリスマス",
+  "genres": [
+    "クリスマス",
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T18:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136046044794462230",
+      "url": "https://x.com/wp3qhjwap/status/2136046044794462230",
+      "handle": "wp3qhjwap",
+      "text": "#名古屋競馬\n\n名古屋から\n安定の狂気のクリスマスプレゼント",
+      "likes": 24085,
+      "rts": 5906,
+      "replies": 59,
+      "views": 841485,
+      "time": "2026-12-24T10:27:17Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136038697015583222",
+      "url": "https://x.com/mo_ntsea/status/2136038697015583222",
+      "handle": "mo_ntsea",
+      "text": "きっと今日、この映像内容に関わっている方々は家族と過ごすクリスマス、恋人と、1人で楽しむ、なんてことが予定にあったのではないだろうか。安全で当たり前に動かすのは当然なのだけれど、それも誰かの仕事で成り立ってる。感謝しかないです。画面越しからで申し訳ない。",
+      "likes": 19055,
+      "rts": 1630,
+      "replies": 37,
+      "views": 522229,
+      "time": "2026-12-24T09:58:05Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136040977320251710",
+      "url": "https://x.com/imoko_iimo/status/2136040977320251710",
+      "handle": "imoko_iimo",
+      "text": "🎄ﾀﾞｱﾝｼﾝｸﾝﾞ🕺ｻﾝﾀ🎄",
+      "likes": 25248,
+      "rts": 3613,
+      "replies": 121,
+      "views": 400413,
+      "time": "2026-12-24T10:07:09Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136030721538146595",
+      "url": "https://x.com/toyamacitykanko/status/2136030721538146595",
+      "handle": "toyamacitykanko",
+      "text": "＼ 今年もメリークリス鱒。 ／\n\n#クリスマスにはシャケを食え",
+      "likes": 9381,
+      "rts": 3137,
+      "replies": 66,
+      "views": 278806,
+      "time": "2026-12-24T09:26:24Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136119061893509144",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2136119061893509144",
+      "handle": "MotokiOhmoriMGA",
+      "text": "メリクリ🎄",
+      "likes": 35485,
+      "rts": 4208,
+      "replies": 2835,
+      "views": 271053,
+      "time": "2026-12-24T15:17:26Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136108080685576440",
+      "url": "https://x.com/MIYABlch/status/2136108080685576440",
+      "handle": "MIYABlch",
+      "text": "クリスマスに警察に確保されている柴犬がいる。\n\n東京中野坂上にて迷子の犬かな？\nちゃんと飼い主の元へ帰れたらいいな",
+      "likes": 10012,
+      "rts": 870,
+      "replies": 35,
+      "views": 236341,
+      "time": "2026-12-24T14:33:48Z",
+      "query": "クリスマス"
+    }
+  ]
+}
