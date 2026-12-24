@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136009111427023340",
+      "url": "https://x.com/nhk_kouhaku/status/2136009111427023340",
+      "handle": "nhk_kouhaku",
+      "text": "🔴第77回 #NHK紅白 ⚪\n\n━━━━━━━━━━━━━\n\n　　⚪白組　#KingGnu \n\n━━━━━━━━━━━━━\n\nKing Gnuの出場が決定しました👑🐂\n\n披露するのは、TVアニメ『呪術廻戦』の「死滅回游 前編」オープニングテーマ『AIZO』\n\nストリーミング累計再生回数2億を突破し\n2026年に発表された日本発の楽曲の中で\n最も海外で聴かれた曲にもなりました🎉\n\n日本から世界へ🌏\n海をこえて愛されるKing Gnuの音楽が #紅白歌合戦 のステージに響きます✨",
+      "likes": 15731,
+      "rts": 2978,
+      "replies": 56,
+      "views": 340735,
+      "time": "2026-12-24T08:00:31Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135978786261000517",
+      "url": "https://x.com/animejujutsu/status/2135978786261000517",
+      "handle": "animejujutsu",
+      "text": "／\n　　本日12月24日\n『#劇場版呪術廻戦0』\n　   公開から5周年\n＼\n\n「来たる12月24日!! 日没と同時に!!\n我々は百鬼夜行行う!!!」\n\nアニメ5周年を経て、劇場公開からも\n5年となりました!今まで作品を応援頂き\n本当にありがとうございます。\n\n2027年10月放送開始となる\nTVアニメ第4期「#死滅回游 後編」も\nどうぞよろしくお願いします!\n\n#呪術廻戦",
+      "likes": 16413,
+      "rts": 2751,
+      "replies": 18,
+      "views": 289371,
+      "time": "2026-12-24T06:00:01Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2135978790212001792",
+      "url": "https://x.com/hyakkano_anime/status/2135978790212001792",
+      "handle": "hyakkano_anime",
+      "text": "／\n  #アニメ100カノ\n ❤グッズ情報❤\n＼\n\n描き下ろしイラストから花園羽香里（CV.#本渡楓）をピックアップ💗\n\n「制服ギャル」テーマの描き下ろしイラストを使用したカーテンなど各種グッズが登場✨\n\n詳細はこちら👇\nhttps://www.hyakkano.com/goods/",
+      "likes": 1019,
+      "rts": 142,
+      "replies": 1,
+      "views": 17799,
+      "time": "2026-12-24T06:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136024105837285406",
+      "url": "https://x.com/kusuriya_PR/status/2136024105837285406",
+      "handle": "kusuriya_PR",
+      "text": "🍃⁺‧┈┈┈\n　   『#薬屋のひとりごと』\n　第3期好評放送＆配信中✨\n　　　　　　　 ┈┈┈‧⁺🐈˚.\n「なにか決定的に履き違えているような……」\n\nTVアニメ『薬屋のひとりごと』第3期\n毎週金曜よる11時～好評放送中📺\nhttps://kusuriyanohitorigoto.jp/season3/onair/",
+      "likes": 209,
+      "rts": 42,
+      "replies": 0,
+      "views": 8655,
+      "time": "2026-12-24T09:00:06Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136024097197027430",
+      "url": "https://x.com/anime_oshinoko/status/2136024097197027430",
+      "handle": "anime_oshinoko",
+      "text": "🌟MERRY CHRISTMAS 2026🌟\n\nTVアニメ【#推しの子】\n\n#クリスマス を記念して\nアクア＆ルビーを描いた\nクリスマスビジュアル＆\nここだけの新規ボイスを使用した\n特別動画を公開🌟🎄\n#MerryChristmas #メリークリスマス\n\n▼YouTubeはこちら▼",
+      "likes": 234,
+      "rts": 90,
+      "replies": 3,
+      "views": 6306,
+      "time": "2026-12-24T09:00:04Z",
+      "query": "アニメ"
+    }
+  ]
+}
