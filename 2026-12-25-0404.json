@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "クリスマス",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T19:04:21.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136164134173782219",
+      "url": "https://x.com/Vamp_Kuzu/status/2136164134173782219",
+      "handle": "Vamp_Kuzu",
+      "text": "メリークリスマス俺に幸あれ",
+      "likes": 7995,
+      "rts": 975,
+      "replies": 396,
+      "views": 88686,
+      "time": "2026-12-24T18:16:32Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136164056868467104",
+      "url": "https://x.com/Vamp_Kuzu/status/2136164056868467104",
+      "handle": "Vamp_Kuzu",
+      "text": "配信見てくれた人ありがとう\n大型利確祭り熱すぎる後はサーバールームか\nマッチョになってきたしそろそろ20キルいくか",
+      "likes": 3273,
+      "rts": 331,
+      "replies": 164,
+      "views": 58186,
+      "time": "2026-12-24T18:16:13Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136162619614790068",
+      "url": "https://x.com/hinano_tachiba7/status/2136162619614790068",
+      "handle": "hinano_tachiba7",
+      "text": "今日はいい一日だったな🎅\nメリークリスマス🎅",
+      "likes": 1437,
+      "rts": 77,
+      "replies": 68,
+      "views": 25706,
+      "time": "2026-12-24T18:10:31Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136162461304967173",
+      "url": "https://x.com/Lauren_iroas/status/2136162461304967173",
+      "handle": "Lauren_iroas",
+      "text": "メリークリスマスでしたありがとうございました\nリベンジしてええええええええ",
+      "likes": 3865,
+      "rts": 492,
+      "replies": 131,
+      "views": 45396,
+      "time": "2026-12-24T18:09:53Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136160961283444942",
+      "url": "https://x.com/Fuwa_Minato/status/2136160961283444942",
+      "handle": "Fuwa_Minato",
+      "text": "極上の学び\n明日はどうなるかな👶",
+      "likes": 2244,
+      "rts": 369,
+      "replies": 105,
+      "views": 43253,
+      "time": "2026-12-24T18:03:55Z",
+      "query": "クリスマス"
+    }
+  ]
+}
