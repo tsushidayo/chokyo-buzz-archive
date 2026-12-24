@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T06:06:37.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2135978842657579354",
+      "url": "https://x.com/enstars_music/status/2135978842657579354",
+      "handle": "enstars_music",
+      "text": "【お知らせ】\n\n本日より【ライブチャレンジ】を開催中💥\n課題曲は『Romantic Xday!』の難易度『Special』！\n\nリズムゲーム腕自慢必見の高難易度譜面です💪😅 \n正確なノーツさばきでランキング上位を目指そう！\n\n#あんスタ #あんスタライブチャレンジ",
+      "likes": 224,
+      "rts": 38,
+      "replies": 0,
+      "views": 18930,
+      "time": "2026-12-24T06:00:15Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135978833022959986",
+      "url": "https://x.com/poke_times/status/2135978833022959986",
+      "handle": "poke_times",
+      "text": "キラキラのイルミネーションをおすそわけ✨🎄✨",
+      "likes": 577,
+      "rts": 113,
+      "replies": 3,
+      "views": 30047,
+      "time": "2026-12-24T06:00:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135978791495180330",
+      "url": "https://x.com/FRIEREN_PR/status/2135978791495180330",
+      "handle": "FRIEREN_PR",
+      "text": "もう付き合っちゃえよという時にどうぞ。",
+      "likes": 830,
+      "rts": 166,
+      "replies": 12,
+      "views": 17808,
+      "time": "2026-12-24T06:00:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135978787984531609",
+      "url": "https://x.com/AORINGOHUZIN/status/2135978787984531609",
+      "handle": "AORINGOHUZIN",
+      "text": "【NEWS☕️】\n⁠\n「Ringo Jam Café」ドリンクスタンド 当日利用のご案内🥤\n⁠\n『SHIBUYA DRINK STAND』では、2026年12月25日(金)より、事前予約のないお客様も当日の空き状況に応じてご利用いただけます✨\n⁠\n当日利用をご希望の場合は、希望する時間枠の開始時刻10分前までにカフェ入口へお越しください。\n受付後、タイムスケジュールに沿ってご案内いたします。\n※事前予約のお客様を優先してご案内いたしますので、あらかじめご了承ください。\n⁠\n▼詳細はこちら\nhttps://t.co/2COCqxzooX\n⁠\n#MrsGREENAPPLE\n#RingoJamCafe",
+      "likes": 911,
+      "rts": 139,
+      "replies": 7,
+      "views": 18256,
+      "time": "2026-12-24T06:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135978786261000517",
+      "url": "https://x.com/animejujutsu/status/2135978786261000517",
+      "handle": "animejujutsu",
+      "text": "／\n　　本日12月24日\n『#劇場版呪術廻戦0』\n　   公開から5周年\n＼\n\n「来たる12月24日!! 日没と同時に!!\n我々は百鬼夜行行う!!!」\n\nアニメ5周年を経て、劇場公開からも\n5年となりました!今まで作品を応援頂き\n本当にありがとうございます。\n\n2027年10月放送開始となる\nTVアニメ第4期「#死滅回游 後編」も\nどうぞよろしくお願いします!\n\n#呪術廻戦",
+      "likes": 1076,
+      "rts": 259,
+      "replies": 1,
+      "views": 20236,
+      "time": "2026-12-24T06:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2135978780963622930",
+      "url": "https://x.com/Lauren_iroas/status/2135978780963622930",
+      "handle": "Lauren_iroas",
+      "text": "ミステリーアクションRPG\n#白銀の城 のゲームプレイリレー配信企画\n#にじ探偵団シルパレへ に参加します！\n自分の配信は今日の20時から！！！！\n\n🔻待機所\nhttps://www.youtube.com/live/62xEzfBakfY\n\n謎を、解きます\n\n#シルパレ #PR",
+      "likes": 1522,
+      "rts": 401,
+      "replies": 67,
+      "views": 23124,
+      "time": "2026-12-24T06:00:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
