@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-24T22:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136046044794462230",
+      "url": "https://x.com/wp3qhjwap/status/2136046044794462230",
+      "handle": "wp3qhjwap",
+      "text": "#名古屋競馬\n\n名古屋から\n安定の狂気のクリスマスプレゼント",
+      "likes": 25761,
+      "rts": 6221,
+      "replies": 62,
+      "views": 911075,
+      "time": "2026-12-24T10:27:17Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136040977320251710",
+      "url": "https://x.com/imoko_iimo/status/2136040977320251710",
+      "handle": "imoko_iimo",
+      "text": "🎄ﾀﾞｱﾝｼﾝｸﾝｸﾝｸ🕺ｻﾝﾀ🎄",
+      "likes": 26583,
+      "rts": 3793,
+      "replies": 125,
+      "views": 423631,
+      "time": "2026-12-24T10:07:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136108080685576440",
+      "url": "https://x.com/MIYABlch/status/2136108080685576440",
+      "handle": "MIYABlch",
+      "text": "クリスマスに警察に確保されている柴犬がいる。\n\n東京中野坂上にて迷子の犬かな？\nちゃんと飼い主の元へ帰れたらいいな",
+      "likes": 27450,
+      "rts": 2518,
+      "replies": 106,
+      "views": 683862,
+      "time": "2026-12-24T14:33:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2133535916362961164",
+      "url": "https://x.com/otani_emiri/status/2133535916362961164",
+      "handle": "otani_emiri",
+      "text": "みりにゃになでなでされる動画",
+      "likes": 78636,
+      "rts": 6269,
+      "replies": 493,
+      "views": 3849266,
+      "time": "2026-12-17T12:12:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136205280346087431",
+      "url": "https://x.com/Mst_com/status/2136205280346087431",
+      "handle": "Mst_com",
+      "text": "⋱𓃕❄︎𞩺𑀂𞩺❅*.*↟⍇*↟⋰\n\nミュージックステーション\n   SUPER LIVE 2026🕶🎅\n【タイムテーブル】解禁✨\n\n⋱☃︎⋰ ⋱ꓛ⋰ ⋱*ˊ ⋰ ⋱𓉜⋰\n\n豪華60組が生パフォーマンス🎶\n\n今日ごご4時30分〜\n6時間40分の生放送📺Ⓜ\n \n#MステSUPERLIVE\n#Xマスの夜は家に帰ってMステ",
+      "likes": 26640,
+      "rts": 9169,
+      "replies": 145,
+      "views": 688995,
+      "time": "2026-12-24T21:00:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
