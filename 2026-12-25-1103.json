@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-25T02:04:46.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136273144143077846",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2136273144143077846",
+      "handle": "MotokiOhmoriMGA",
+      "text": "大トリつとめさせていただきます！\n良き大晦日を！❤️🤍",
+      "likes": 14358,
+      "rts": 2461,
+      "replies": 1056,
+      "views": 127062,
+      "time": "2026-12-25T01:29:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136040977320251710",
+      "url": "https://x.com/imoko_iimo/status/2136040977320251710",
+      "handle": "imoko_iimo",
+      "text": "🎄ﾀﾞﾝｼﾝｸﾝｸﾞ🕺ｻﾝﾀ🎄",
+      "likes": 29490,
+      "rts": 4148,
+      "replies": 135,
+      "views": 478973,
+      "time": "2026-12-24T10:07:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136046044794462230",
+      "url": "https://x.com/wp3qhjwap/status/2136046044794462230",
+      "handle": "wp3qhjwap",
+      "text": "#名古屋競馬\n\n名古屋から\n安定の狂気のクリスマスプレゼント",
+      "likes": 31950,
+      "rts": 7372,
+      "replies": 72,
+      "views": 1165616,
+      "time": "2026-12-24T10:27:17Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136265550242496803",
+      "url": "https://x.com/tbs_loveit/status/2136265550242496803",
+      "handle": "tbs_loveit",
+      "text": "今年も『ラヴィット！』\n本当にありがとうございました🐰✨\n\n1月からも豪華企画が目白押し🌈\n\n1/4 開運イリュージョン💫\n1/6 つかみ-1GP🥇\n1/8 ラヴィット！福男決定戦🏃\u200d♂️ \n1/11 生中継・年末ジャンボ当選確認✨\n1/14 中村獅童参戦‼\n\n来年も朝から一緒に笑いましょう😄\n\n#ラヴィット",
+      "likes": 1419,
+      "rts": 406,
+      "replies": 20,
+      "views": 66486,
+      "time": "2026-12-25T00:59:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136278953656820030",
+      "url": "https://x.com/HANA__BRAVE/status/2136278953656820030",
+      "handle": "HANA__BRAVE",
+      "text": "『HANA 1st TOUR 2026 “Born to Bloom”』 \nツアーFINAL武道館公演\n\nプライムビデオで独占配信中\nhttps://www.amazon.co.jp/gp/video/detail/B0HTZNVHSD?ref_=atv_sr_fle_c_sr78dced_pvsearchresults_1_1  \n\n#プライムビデオでHANAライブ \n@PrimeVideo_JP \n\n#HANA #BorntoBloom",
+      "likes": 851,
+      "rts": 133,
+      "replies": 2,
+      "views": 14603,
+      "time": "2026-12-25T01:52:47Z",
+      "query": "エンタメ"
+    }
+  ]
+}
