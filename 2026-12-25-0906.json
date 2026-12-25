@@ -1,1 +1,64 @@
-$(cat /tmp/buzz_posts.json)
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "クリスマス",
+  "genres": [
+    "クリスマス"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-25T00:06:53.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2136250589403373979",
+      "url": "https://x.com/anime_chiikawa/status/2136250589403373979",
+      "handle": "anime_chiikawa",
+      "text": "⁙ 🦌 𝗠𝗲𝗿𝗿𝘆 𝗖𝗵𝗿𝗶𝘀𝘁𝗺𝗮𝘀 🛷👯* ❅\n\n今日は #クリスマス 🎅✨\n#ちいかわ たちは\n仲良くツリーを飾りつけ中🎄\n\nみんなも、素敵なクリスマスを\n過ごせますように🔔🌠\n\n#アニメちいかわ",
+      "likes": 953,
+      "rts": 183,
+      "replies": 0,
+      "views": 11184,
+      "time": "2026-12-25T00:00:04Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136250581702381799",
+      "url": "https://x.com/hinatazaka46/status/2136250581702381799",
+      "handle": "hinatazaka46",
+      "text": "ARENA TOUR「ひなくり2026」SPECIAL SITEにて、\n#日向坂46ファンクラブ 会員のみなさんにクリスマスプレゼントが届きました✨\n\n🎁ARENA TOUR「ひなくり2026」バックステージメイキング\n🎁ARENA TOUR「ひなくり2026」兵庫公演ヒストリー\n\nぜひSPECIAL SITEのアドベントカレンダーをチェックしてください🎄\n\nhttps://t.co/yRNoSbNqpO\n\n#日向坂46\n#日向坂46_ひなくり2026",
+      "likes": 501,
+      "rts": 124,
+      "replies": 2,
+      "views": 12074,
+      "time": "2026-12-25T00:00:02Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136250671137738819",
+      "url": "https://x.com/nijisanji_app/status/2136250671137738819",
+      "handle": "nijisanji_app",
+      "text": "どんな光よりも輝く君\n\n＼販売中のボイスのワンシーンを漫画でお届け／\nソフィア・ヴァレンタイン(@SophiaV214)と見たイルミネーション\n\n#漫画でにじさんじボイス\n#漫画が読めるハッシュタグ",
+      "likes": 554,
+      "rts": 53,
+      "replies": 2,
+      "views": 38164,
+      "time": "2026-12-25T00:00:24Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136250695976427660",
+      "url": "https://x.com/IdentityVJP/status/2136250695976427660",
+      "handle": "IdentityVJP",
+      "text": "12月25日はポストマン\nビクター・グランツの誕生日\n\n新雪を踏みしめ\n相棒と新しい足跡を作っていく。\n\n消える跡も、残る跡も\nかけがえのないメッセージだ。\n\n#IdentityV\n#第五人格\n#第五キャラの日",
+      "likes": 500,
+      "rts": 161,
+      "replies": 4,
+      "views": 11920,
+      "time": "2026-12-25T00:00:30Z",
+      "query": "クリスマス"
+    }
+  ]
+}
