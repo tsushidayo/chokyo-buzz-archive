@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "生活",
+  "genres": [
+    "生活"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-26T04:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136321460994236787",
+      "url": "https://x.com/daiantsuda/status/2136321460994236787",
+      "handle": "daiantsuda",
+      "text": "メリークリスマすーすすー",
+      "likes": 122275,
+      "rts": 7420,
+      "replies": 296,
+      "views": 2451207,
+      "time": "2026-12-25T04:41:41Z",
+      "query": "生活"
+    },
+    {
+      "id": "2136474614423331122",
+      "url": "https://x.com/aNo2mass/status/2136474614423331122",
+      "handle": "aNo2mass",
+      "text": "タモリさんがいつもMステでお会いしたとき話しかけてくれるのも、なぜかいつも隣の席が多かったのも、衣装引っ張って早着替えお手伝いしてくださったのも全部全部うれしかったし、いつもタモリさんはタモリさんなのがかっこよくて、たくさんパワーもらってた♪🎤また別のとこでも会いたい🕶️タモリさん40年、生放送お疲れ様でしたⓂ",
+      "likes": 18126,
+      "rts": 897,
+      "replies": 68,
+      "views": 282184,
+      "time": "2026-12-25T14:50:16Z",
+      "query": "生活"
+    },
+    {
+      "id": "2136530483324575806",
+      "url": "https://x.com/SAKANAICHIRO/status/2136530483324575806",
+      "handle": "SAKANAICHIRO",
+      "text": "さよならメリークリスマス。",
+      "likes": 3803,
+      "rts": 437,
+      "replies": 119,
+      "views": 32267,
+      "time": "2026-12-25T18:32:16Z",
+      "query": "生活"
+    },
+    {
+      "id": "2136409907129962751",
+      "url": "https://x.com/nikutaberuru/status/2136409907129962751",
+      "handle": "nikutaberuru",
+      "text": "マイナンバーカードを作る時に\n情報流出はしないと言っていた\n人たちは辞職してほしい。",
+      "likes": 26364,
+      "rts": 2907,
+      "replies": 90,
+      "views": 325779,
+      "time": "2026-12-25T10:33:09Z",
+      "query": "生活"
+    },
+    {
+      "id": "2135888184047452534",
+      "url": "https://x.com/kenmascooooking/status/2135888184047452534",
+      "handle": "kenmascooooking",
+      "text": "残ったクリスマスケーキを翌朝の朝ごはんにするのって、アリですか？",
+      "likes": 11042,
+      "rts": 204,
+      "replies": 245,
+      "views": 239510,
+      "time": "2026-12-24T00:00:00Z",
+      "query": "生活"
+    }
+  ]
+}
