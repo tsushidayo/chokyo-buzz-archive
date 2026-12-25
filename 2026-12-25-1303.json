@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "クリスマス",
+  "genres": [
+    "クリスマス"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-25T04:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136097077788557678",
+      "url": "https://x.com/2spcch/status/2136097077788557678",
+      "handle": "2spcch",
+      "text": "このクリスマスのGIFって、どうやって保存するの？🎄",
+      "likes": 12354,
+      "rts": 1169,
+      "replies": 104,
+      "views": 723824,
+      "time": "2026-12-24T13:50:04Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136057146265792835",
+      "url": "https://x.com/wghi_is_cat/status/2136057146265792835",
+      "handle": "wghi_is_cat",
+      "text": "メリィィィィーッ‼︎クリスマァァァァースッ‼︎🛷🐈‍⬛🐈‍⬛🐈🐈‍⬛💨💨💨💨\n\n#クリスマス",
+      "likes": 5953,
+      "rts": 1501,
+      "replies": 28,
+      "views": 119632,
+      "time": "2026-12-24T11:11:24Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2135903288474407232",
+      "url": "https://x.com/biyoudemo/status/2135903288474407232",
+      "handle": "biyoudemo",
+      "text": "クリスマス気合い入りすぎてる犬",
+      "likes": 80437,
+      "rts": 6581,
+      "replies": 51,
+      "views": 937843,
+      "time": "2026-12-24T01:00:01Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136110648446923209",
+      "url": "https://x.com/YahooNewsTopics/status/2136110648446923209",
+      "handle": "YahooNewsTopics",
+      "text": "【トナカイかと 聖夜にシカが店侵入】\nhttps://news.yahoo.co.jp/pickup/6607491",
+      "likes": 74927,
+      "rts": 12062,
+      "replies": 193,
+      "views": 3850481,
+      "time": "2026-12-24T14:44:00Z",
+      "query": "クリスマス"
+    },
+    {
+      "id": "2136257770685153614",
+      "url": "https://x.com/hirox246/status/2136257770685153614",
+      "handle": "hirox246",
+      "text": "首相は、会社員が平日毎日8時間働くのをご存知ない？\n今年、高市首相が国会に出席したのは76日。平均出席時間は３時間38分。",
+      "likes": 11954,
+      "rts": 2596,
+      "replies": 468,
+      "views": 498080,
+      "time": "2026-12-25T00:28:36Z",
+      "query": "クリスマス"
+    }
+  ]
+}
