@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-26T06:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136703687338942922",
+      "url": "https://x.com/ensemble_stars/status/2136703687338942922",
+      "handle": "ensemble_stars",
+      "text": "【お知らせ】\n\n🌟ESカウントダウンライブ『年越しあんさんぶる！！2026→2027』🌟\n『Music』アプリ内でキャンペーンTOPがオープンしました❗\n\n今年は「メンバーチェンジメドレー」をお届け🎶\n\n詳細は特設サイトをチェック！\nhttps://ensemble-stars.jp/countdown2026/\n\n#あんスタ #あんスタカバー楽曲予想",
+      "likes": 1957,
+      "rts": 864,
+      "replies": 0,
+      "views": 64678,
+      "time": "2026-12-26T06:00:31Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136703561773821967",
+      "url": "https://x.com/poke_times/status/2136703561773821967",
+      "handle": "poke_times",
+      "text": "＼毎週土曜日は #スペシャルパックサタデー ／\n\n┏━━━━━━━━━━━━━━━━━━━━━━━┓\n　旅をはじめるなら　最初の一歩は\n　みんな　一緒が　いいって\n┗━━━━━━━━━━━━━━━━━━━━━━━┛\n\nみなさんが最初の一歩を一緒に踏み出したポケモンは？\n\n#ポケポケ\nhttps://app.adjust.com/26dgd7wh",
+      "likes": 222,
+      "rts": 44,
+      "replies": 3,
+      "views": 26543,
+      "time": "2026-12-26T06:00:01Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136703560091931017",
+      "url": "https://x.com/FF_XIV_JP/status/2136703560091931017",
+      "handle": "FF_XIV_JP",
+      "text": "🔹❄️    #白銀のワンダラー    ❄️🔹\n\n新たなプレイヤータウン 「ファルガルズ」\n\n2月23日発売／2月19日アーリーアクセス開始\n予約受付中✨\n🌐 https://jp.finalfantasyxiv.com/evercold/ #FF14",
+      "likes": 106,
+      "rts": 34,
+      "replies": 0,
+      "views": 11527,
+      "time": "2026-12-26T06:00:01Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136703555830788588",
+      "url": "https://x.com/hololive_dreams/status/2136703555830788588",
+      "handle": "hololive_dreams",
+      "text": "/／\n「CM放映記念！お得なダイヤ」が登場✨\n\\＼\n\n#ホロドリ のテレビCM放映を記念して、\nダイヤが増量されたお得な商品を期間限定で販売🙌\n\n📅販売期間\n2026/12/26(土)11:00～2027/1/18(月)4:59\n\n※詳細はゲーム内のお知らせをご確認ください。",
+      "likes": 223,
+      "rts": 53,
+      "replies": 1,
+      "views": 10533,
+      "time": "2026-12-26T06:00:00Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136703650496123041",
+      "url": "https://x.com/stylishnoob/status/2136703650496123041",
+      "handle": "stylishnoob",
+      "text": "自由席余裕でツモれた",
+      "likes": 474,
+      "rts": 18,
+      "replies": 4,
+      "views": 13019,
+      "time": "2026-12-26T06:00:22Z",
+      "query": "ゲーム"
+    }
+  ]
+}
