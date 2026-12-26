@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-26T17:07:42.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136869834772373984",
+      "url": "https://x.com/shirakamifubuki/status/2136869834772373984",
+      "handle": "shirakamifubuki",
+      "text": "ストーリー面白すぎて本当に楽しかった…\n致死量の推しを浴びました、生きます。",
+      "likes": 527,
+      "rts": 106,
+      "replies": 149,
+      "views": 22663,
+      "time": "2026-12-26T17:00:44Z",
+      "query": "日常"
+    },
+    {
+      "id": "2136865619752735116",
+      "url": "https://x.com/SixTONESANNSat/status/2136865619752735116",
+      "handle": "SixTONESANNSat",
+      "text": "第350回 #SixTONESANN\n#田中樹 くん\n#松村北斗 くん✨\n\nケツから入店で報知飯を楽しんだ男が\n咳払いの犯人を探すめっちゃええっすねラジオ\nMerry Christmas🌲\n\n📻radiko\nhttps://radiko.jp/share/?sid=LFR&t=20261226233000\n\n本年もありがとうございました！\n良いお年をお迎えください。\n#SixTONES",
+      "likes": 1621,
+      "rts": 422,
+      "replies": 7,
+      "views": 15244,
+      "time": "2026-12-26T16:43:59Z",
+      "query": "日常"
+    },
+    {
+      "id": "2136863467454058739",
+      "url": "https://x.com/TO_TETSUYA/status/2136863467454058739",
+      "handle": "TO_TETSUYA",
+      "text": "まずは、屁が臭くてすみません。\n1,100問終了して後半戦頑張ってます！！！\n\n【#2】2026問のクイズでパネルを奪い合え！アタック2026！！！【生配信】 https://www.youtube.com/live/Eh7Lr_imGHI?si=r-qiHXHwkJg9nLjN @YouTubeより",
+      "likes": 562,
+      "rts": 48,
+      "replies": 16,
+      "views": 32492,
+      "time": "2026-12-26T16:35:26Z",
+      "query": "日常"
+    },
+    {
+      "id": "2136863430565036248",
+      "url": "https://x.com/ArisakaaaT/status/2136863430565036248",
+      "handle": "ArisakaaaT",
+      "text": "タルコフワイプきたああああああああああ https://www.twitch.tv/cr_arisakaaa",
+      "likes": 810,
+      "rts": 133,
+      "replies": 7,
+      "views": 35843,
+      "time": "2026-12-26T16:35:17Z",
+      "query": "日常"
+    },
+    {
+      "id": "2136862229987512632",
+      "url": "https://x.com/watarai_hibari/status/2136862229987512632",
+      "handle": "watarai_hibari",
+      "text": "マイル",
+      "likes": 1568,
+      "rts": 386,
+      "replies": 32,
+      "views": 33037,
+      "time": "2026-12-26T16:30:31Z",
+      "query": "日常"
+    }
+  ]
+}
