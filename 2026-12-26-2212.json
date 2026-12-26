@@ -1,0 +1,52 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "スポーツ",
+  "genres": [
+    "スポーツ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-26T13:12:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 3,
+  "posts": [
+    {
+      "id": "2136794698077659294",
+      "url": "https://x.com/TheAnswerFigure/status/2136794698077659294",
+      "handle": "TheAnswerFigure",
+      "text": "⛸️女子フリー🥇　中井亜美が合計230.29点で優勝❗️\n\nPhoto： @nakatogawachise\n\n#全日本フィギュア #フィギュアスケート #中井亜美",
+      "likes": 1587,
+      "rts": 313,
+      "replies": 11,
+      "views": 33565,
+      "time": "2026-12-26T12:02:10Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2136800718669680949",
+      "url": "https://x.com/TheAnswerFigure/status/2136800718669680949",
+      "handle": "TheAnswerFigure",
+      "text": "全日本フィギュア女子シングル\n\nメダリスト3人で📸\n🥇中井亜美\n🥈住吉りをん\n🥉島田麻央\n\nPhoto:@nakatogawachise",
+      "likes": 990,
+      "rts": 278,
+      "replies": 2,
+      "views": 20391,
+      "time": "2026-12-26T12:26:05Z",
+      "query": "スポーツ"
+    },
+    {
+      "id": "2136799001286672455",
+      "url": "https://x.com/wppvsf/status/2136799001286672455",
+      "handle": "wppvsf",
+      "text": "中井亜美ちゃん\n優勝おめでとう🎉\n\n嬉しすぎてしぬwwwww",
+      "likes": 220,
+      "rts": 8,
+      "replies": 2,
+      "views": 13122,
+      "time": "2026-12-26T12:19:16Z",
+      "query": "スポーツ"
+    }
+  ]
+}
