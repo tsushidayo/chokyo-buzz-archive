@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-26T10:04:10.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136612962756600121",
+      "url": "https://x.com/den_o_20thten/status/2136612962756600121",
+      "handle": "den_o_20thten",
+      "text": "◤◣＿＿＿＿＿＿＿＿＿＿◢◥\n 　　仮面ライダー電王\n　　　20周年記念\n　　　MEGA電王展\n◢◥￣￣￣￣￣￣￣￣￣￣◤◣\n\n2027年開催決定。\n\n超ティザービジュアル\n＆超特報解禁\n\n公式HP▼\nhttps://den-o20th.com/\n\n—――20年？まだまだいくぜ！！\n\n#MEGA電王展\n#仮面ライダー電王 \n#電王20周年",
+      "likes": 44012,
+      "rts": 16908,
+      "replies": 111,
+      "views": 1923627,
+      "time": "2026-12-26T00:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136759825166168077",
+      "url": "https://x.com/houshoumarine/status/2136759825166168077",
+      "handle": "houshoumarine",
+      "text": "今月のファンレター💌\n\nいつも愛情たくさんありがとうございます🥰\nグランドレセプションのお手紙もまだあったみたい！！こんだので全部かと思ったら！\n\nこの中にふたつ小学生一味の絵が混ざってますが、ほんとにみんな絵がうますぎますね😳👏\n\nどれもこれもかわいくてほっこりです💘",
+      "likes": 2079,
+      "rts": 409,
+      "replies": 142,
+      "views": 38794,
+      "time": "2026-12-26T09:43:36Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136749404665319762",
+      "url": "https://x.com/fumisiro_yukari/status/2136749404665319762",
+      "handle": "fumisiro_yukari",
+      "text": "カルガモ助けようとする話　その2",
+      "likes": 2308,
+      "rts": 207,
+      "replies": 27,
+      "views": 51607,
+      "time": "2026-12-26T09:02:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2134187818767536610",
+      "url": "https://x.com/iwgpwweaew/status/2134187818767536610",
+      "handle": "iwgpwweaew",
+      "text": "20代、30代の多さにびっくり。\n\n#国会前集合1219",
+      "likes": 40137,
+      "rts": 12571,
+      "replies": 632,
+      "views": 491992,
+      "time": "2026-12-19T07:23:21Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136760178259202106",
+      "url": "https://x.com/sakurazaka46/status/2136760178259202106",
+      "handle": "sakurazaka46",
+      "text": "／\n  SAKURAZAKA46 Live，AEON CARD with YOU！Vol.6\n＼\n\nこのあと19:00から\nイベントスタート🐶🪅\n\nぜひご覧ください🌸\n\n🎟️配信チケットはこちら🎟️\nhttps://sakurazaka46.com/s/s46/news/detail/E00719\n#イオンカード #櫻坂46",
+      "likes": 1601,
+      "rts": 297,
+      "replies": 1,
+      "views": 38501,
+      "time": "2026-12-26T09:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136760673346728023",
+      "url": "https://x.com/shirakamifubuki/status/2136760673346728023",
+      "handle": "shirakamifubuki",
+      "text": "ただいまですー(^・ω・^§)ﾉ\nこのあと19時より公開です🦊🙏",
+      "likes": 1049,
+      "rts": 184,
+      "replies": 165,
+      "views": 30377,
+      "time": "2026-12-26T09:46:58Z",
+      "query": "エンタメ"
+    }
+  ]
+}
