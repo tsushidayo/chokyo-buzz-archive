@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-26T01:09:30.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136491134319051249",
+      "url": "https://x.com/toaru_project/status/2136491134319051249",
+      "handle": "toaru_project",
+      "text": "||◄￣￣￣￣￣￣￣￣￣￣￣\n　　シリーズ累計4,000万部突破\n　『#とある科学の超電磁砲F』\n　　　　　　最新映像解禁⚡️\n＿＿＿＿＿＿＿＿＿＿＿＿＿◢||\n　\nTVアニメ第4期制作進行中！\n脱獄トライアル開始 ——\n　\nhttps://toaru-project.com/\n　\n原作 鎌池和馬＋冬川基\n#超電磁砲 #超電磁砲F #とある",
+      "likes": 30772,
+      "rts": 12427,
+      "replies": 175,
+      "views": 1508437,
+      "time": "2026-12-25T15:55:55Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134952023158038998",
+      "url": "https://x.com/sitoras1414/status/2134952023158038998",
+      "handle": "sitoras1414",
+      "text": "未だこのイントロ超えるアニメのEDはないと思ってる",
+      "likes": 30851,
+      "rts": 3371,
+      "replies": 78,
+      "views": 1219159,
+      "time": "2026-12-21T10:00:02Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134510476675760312",
+      "url": "https://x.com/tokuno_yuji/status/2134510476675760312",
+      "handle": "tokuno_yuji",
+      "text": "まだアニメ化してない部分の漫画原作をAIでアニメ化しないで欲しい。それで満足するくらいなら僕はもうアニメを作らないので。。",
+      "likes": 95017,
+      "rts": 11563,
+      "replies": 950,
+      "views": 5020476,
+      "time": "2026-12-20T04:45:29Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136313484757663945",
+      "url": "https://x.com/Jimoto_info/status/2136313484757663945",
+      "handle": "Jimoto_info",
+      "text": "⭐︎🎀━━…‥・\n　　𝐌𝐞𝐫𝐫𝐲𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬\n                        ━━…‥・⭐︎🎀\n \nこれは、とある街に住む\n女の子たちのお話ー\n \nシャネルちゃんたちにサンタさんは来るのでしょうか・・・🍫\n \nアニメ『#地元最高！』PV公開中！\nhttps://www.youtube.com/watch?v=RAHQPmYRbjE&feature=youtu.be\n \n#JimotoSaiko",
+      "likes": 9322,
+      "rts": 1944,
+      "replies": 37,
+      "views": 410520,
+      "time": "2026-12-25T04:10:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136114677314666497",
+      "url": "https://x.com/nama_anaru/status/2136114677314666497",
+      "handle": "nama_anaru",
+      "text": "🎄𝐌𝐞𝐫𝐫𝐲 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬🎄\n\n#アニメ生穴る #せいちょかい \n📺アニメ最終話は\n　12/26（土）24:30～！\n　皆で見ようねっ！",
+      "likes": 36680,
+      "rts": 4366,
+      "replies": 76,
+      "views": 360536,
+      "time": "2026-12-24T15:00:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134179014776651931",
+      "url": "https://x.com/animejujutsu/status/2134179014776651931",
+      "handle": "animejujutsu",
+      "text": "◤￣￣￣￣￣￣￣￣￣￣￣￣￣￣◢\n　TVアニメ『#呪術廻戦』第4期\n　　「#死滅回游 後編」PV第1弾\n　　　2027年10月放送決定!!\n◣＿＿＿＿＿＿＿＿＿＿＿＿＿＿◤\n\nオマエも噛み潰してみろ 不幸(おれ)をよ\n\nhttps://www.youtube.com/watch?v=p8uEJBTwXoc&feature=youtu.be",
+      "likes": 318969,
+      "rts": 90157,
+      "replies": 1179,
+      "views": 27215464,
+      "time": "2026-12-19T06:48:22Z",
+      "query": "アニメ"
+    }
+  ]
+}
