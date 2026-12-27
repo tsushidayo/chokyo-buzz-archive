@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-27T17:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137228263025951195",
+      "url": "https://x.com/nogizaka46/status/2137228263025951195",
+      "handle": "nogizaka46",
+      "text": "公式YouTubeチャンネル「乃木坂配信中」にて、先ほど放送された #乃木坂工事中「B級ニュース大賞 2026 後編」を公開いたしました🚧\n\nぜひご覧ください📺\n\nhttps://www.youtube.com/watch?v=21S0NsEMpZI&feature=youtu.be\n\n#乃木坂46",
+      "likes": 965,
+      "rts": 262,
+      "replies": 8,
+      "views": 31512,
+      "time": "2026-12-27T16:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137226245905793489",
+      "url": "https://x.com/Fuwa_Minato/status/2137226245905793489",
+      "handle": "Fuwa_Minato",
+      "text": "今日も沢山学んだ\n未来は誰の手に",
+      "likes": 2359,
+      "rts": 400,
+      "replies": 113,
+      "views": 44687,
+      "time": "2026-12-27T16:36:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137203320272069016",
+      "url": "https://x.com/dramal_abc/status/2137203320272069016",
+      "handle": "dramal_abc",
+      "text": "🚌 #ドラマ修学旅行 \nご声援ありがとうございました💨\n\n今年もまた皆さんと素敵な旅ができて\n幸せでした🏫🌸\n次の旅は…卒業旅行‼️✈️🌺\n\n映画館でお会いしましょう🎬🍿\n#ドラマ修学旅行",
+      "likes": 7945,
+      "rts": 1248,
+      "replies": 8,
+      "views": 80978,
+      "time": "2026-12-27T15:05:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137223371637309833",
+      "url": "https://x.com/HydeOfficial_/status/2137223371637309833",
+      "handle": "HydeOfficial_",
+      "text": "僕に羽をくれた先生！",
+      "likes": 1380,
+      "rts": 214,
+      "replies": 10,
+      "views": 18436,
+      "time": "2026-12-27T16:25:34Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137223280759304619",
+      "url": "https://x.com/HydeOfficial_/status/2137223280759304619",
+      "handle": "HydeOfficial_",
+      "text": "魅惑ですの",
+      "likes": 1755,
+      "rts": 406,
+      "replies": 14,
+      "views": 18933,
+      "time": "2026-12-27T16:25:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137219387384037514",
+      "url": "https://x.com/tattsun_Tpoint/status/2137219387384037514",
+      "handle": "tattsun_Tpoint",
+      "text": "また作りたいゲームできたから年末の間に作るぞ!!!",
+      "likes": 1327,
+      "rts": 105,
+      "replies": 118,
+      "views": 11267,
+      "time": "2026-12-27T16:09:44Z",
+      "query": "エンタメ"
+    }
+  ]
+}
