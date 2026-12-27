@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-27T12:05:46.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137156596547620965",
+      "url": "https://x.com/SixTONES_SME/status/2137156596547620965",
+      "handle": "SixTONES_SME",
+      "text": "◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n　📦SixTONES STock📦\n　　　全会期終了！🎉\n◤◢◤◢◤◢◤◢◤◢◤◢◤◢\n\nこれまでのSixTONESのクリエイティブを\n保管・管理する”SixTONES STock\"📦\n東京・大阪会場にお越しいただいた皆様ありがとうございました！\n\n#SixTONES\n#SixTONES_STock",
+      "likes": 8746,
+      "rts": 1847,
+      "replies": 53,
+      "views": 61693,
+      "time": "2026-12-27T12:00:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137156570480071163",
+      "url": "https://x.com/stpr_staff/status/2137156570480071163",
+      "handle": "stpr_staff",
+      "text": "#すとぷり10周年ライブ\n💿ライブBlu-ray & DVD 発売決定!!🍓\n━━━━━━━━━━━━━━━━━━━━━━\n\n⋯\n　すとろべりーめもりー\n　Vol.10th anniversary\n　~すとぷり ARENA TOUR~\n⋱\n\n🗓️本日12/27(日) 21:00から予約受付開始！\n\n🔗詳細情報はコチラ🍓\nhttps://strawberryprince.stpr.com/",
+      "likes": 1125,
+      "rts": 518,
+      "replies": 0,
+      "views": 13284,
+      "time": "2026-12-27T12:00:07Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137156559721648576",
+      "url": "https://x.com/watarai_hibari/status/2137156559721648576",
+      "handle": "watarai_hibari",
+      "text": "疲労がピークなため切り抜きshortを………(o_ _)o パタッ\n\n陽キャのメリクリ【渡会雲雀/にじさんじ】 https://www.youtube.com/shorts/fxtgD3S3sHw?si=APGp0v1k8cXVzg8h @YouTubeより",
+      "likes": 1381,
+      "rts": 309,
+      "replies": 89,
+      "views": 21993,
+      "time": "2026-12-27T12:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137094055419064435",
+      "url": "https://x.com/mga_410/status/2137094055419064435",
+      "handle": "mga_410",
+      "text": "VIVANTのテーマ曲かけながら大掃除めっちゃ捗るWWWWWWWWWWWW\n家族全員別班の雰囲気出しててしぬWWWWWWW目で合図すなWWWW",
+      "likes": 79864,
+      "rts": 4359,
+      "replies": 19,
+      "views": 1418684,
+      "time": "2026-12-27T07:51:42Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137007830867857773",
+      "url": "https://x.com/long_short_dog/status/2137007830867857773",
+      "handle": "long_short_dog",
+      "text": "実家の犬元気？って聞いたら送られてきた動画",
+      "likes": 67984,
+      "rts": 3561,
+      "replies": 22,
+      "views": 851668,
+      "time": "2026-12-27T02:09:05Z",
+      "query": "エンタメ"
+    }
+  ]
+}
