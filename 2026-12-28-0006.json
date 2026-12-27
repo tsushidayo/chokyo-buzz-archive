@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-27T15:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137201898033918283",
+      "url": "https://x.com/nijisanji_app/status/2137201898033918283",
+      "handle": "nijisanji_app",
+      "text": "✧˙⁎⋆──────────────\n　　　   にじさんじ Girls Idol Festival\n　〜虹をつないで、未来を見つけて〜\n　　　   ライブバージョン配信情報！\n　──────────────⋆⁎˙✧\n\n#にじきみ で披露したライブバージョンが本日12月28日(月) 0:00より順次配信開始！✨\n\n🌈Virtual to LIVE (にじきみ ver.) [Iris Stage Edition]\n各配信サイトはこちら\nhttps://t.co/BLlXrSeYqP\n\n🌈Hurrah!! (にじきみ ver.)[Prism Stage Edition]\n各配信サイトはこちら\nhttps://t.co/jSKZluPWAQ\n\n🌈特設サイト",
+      "likes": 1098,
+      "rts": 351,
+      "replies": 0,
+      "views": 70825,
+      "time": "2026-12-27T15:00:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137201898398863450",
+      "url": "https://x.com/ensemble_stars/status/2137201898398863450",
+      "handle": "ensemble_stars",
+      "text": "【誕生日のお知らせ】\n\n本日、12月28日は\nSTARMAKER PRODUCTION所属\nユニット『ALKALOID』\n\n   🎉風早 巽の誕生日！！🎉\n🎊🎂HAPPY BIRTHDAY！！🎂🎊\n\n#あんスタ #風早巽誕生祭2026",
+      "likes": 1812,
+      "rts": 772,
+      "replies": 0,
+      "views": 51464,
+      "time": "2026-12-27T15:00:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137201858343035257",
+      "url": "https://x.com/BEFIRSTofficial/status/2137201858343035257",
+      "handle": "BEFIRSTofficial",
+      "text": "BE:FIRST Stadium Live 2026\nWe are the \"BE:ST\"\nライブ音源 OUT NOW\n\nStreaming & Download\nhttps://BEFIRST.lnk.to/stadiumlive2026_wearethebest\n\n#BF_StadiumLive2026\n#BEFIRST",
+      "likes": 1693,
+      "rts": 656,
+      "replies": 2,
+      "views": 22293,
+      "time": "2026-12-27T15:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137201844619526540",
+      "url": "https://x.com/utapri_official/status/2137201844619526540",
+      "handle": "utapri_official",
+      "text": "【BIRTHDAY】\n2026.12.29 0:00 START❄\n\n聖川真斗さんのお誕生日を記念して、\n24時間限定のリスニングパーティを開催！\n12月29日(火) 0:00より、YouTubeプレミア公開いたします。\n\n▼会場はこちら\nhttps://www.youtube.com/watch?v=hfzc8EranU0&feature=youtu.be\n\n#utapri_masato_BD2026",
+      "likes": 478,
+      "rts": 246,
+      "replies": 0,
+      "views": 14145,
+      "time": "2026-12-27T15:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137201850721894888",
+      "url": "https://x.com/zetadivision/status/2137201850721894888",
+      "handle": "zetadivision",
+      "text": "⚡️HBD @kazuneko_main 🥳🎂🎉\n\n夏休みを全力で楽しんだ男☀️\n今日の主役はもちろんKznk！最高の誕生日にしよう🎂🏆",
+      "likes": 482,
+      "rts": 199,
+      "replies": 7,
+      "views": 10021,
+      "time": "2026-12-27T15:00:03Z",
+      "query": "エンタメ"
+    }
+  ]
+}
