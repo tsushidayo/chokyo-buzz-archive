@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-27T21:05:24.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2137291417584275766",
+      "url": "https://x.com/Vamp_Kuzu/status/2137291417584275766",
+      "handle": "Vamp_Kuzu",
+      "text": "今月のおすすめ動画\n\nHUGEN - 納豆、水、卵 (Official Music Video) https://www.youtube.com/watch?si=ME_lc4lGhRiyOy-s&v=Lu9J9JncZ5M&feature=youtu.be @YouTubeより",
+      "likes": 620,
+      "rts": 112,
+      "replies": 46,
+      "views": 27948,
+      "time": "2026-12-27T20:55:57Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137290139089133693",
+      "url": "https://x.com/mo_lunlun_gu/status/2137290139089133693",
+      "handle": "mo_lunlun_gu",
+      "text": "６時からです！！\n\n【朝雑】年末スペシャルに囲まれて、時間が足りない獣【ルンルン/にじさんじ】 https://www.youtube.com/live/NDSWkkxdb3k?si=rfH0wFSGpHaHtLSn @YouTubeより",
+      "likes": 167,
+      "rts": 33,
+      "replies": 2,
+      "views": 10969,
+      "time": "2026-12-27T20:50:52Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137290096647045345",
+      "url": "https://x.com/wni_jp/status/2137290096647045345",
+      "handle": "wni_jp",
+      "text": "【週間天気予報】この先1週間の天気のポイント\n・大晦日は西から雨　年越しは雷雨や強風\n・2日(土)は大雪のおそれ　Uターンに影響も\n・元日の東京は季節外れの暖かさ　翌日は冬に逆戻り\n▼詳しくはこちら▼\nhttps://weathernews.jp/news/202612/280031/",
+      "likes": 114,
+      "rts": 72,
+      "replies": 0,
+      "views": 10696,
+      "time": "2026-12-27T20:50:42Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137288653072212277",
+      "url": "https://x.com/UNEXT_football/status/2137288653072212277",
+      "handle": "UNEXT_football",
+      "text": "🇯🇵同点弾は #鎌田大地 の完璧アシスト💥\n鎌田のキックに合わせたのは #ディサシ🛡\ufe0f\nセットプレーを沈め同点に追いつく⚖\ufe0f\n\n#年末年始はプレミアざんまい\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 プレミアリーグ第17節\n⚔\ufe0f クリスタル・パレス v アーセナル\n📺 https://video.unext.jp/livedetail/LIV0000017236",
+      "likes": 145,
+      "rts": 28,
+      "replies": 2,
+      "views": 17338,
+      "time": "2026-12-27T20:44:58Z",
+      "query": "ニュース"
+    }
+  ]
+}
