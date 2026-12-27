@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ", "VTuber", "アイドル", "映画"],
+  "period": "28d",
+  "collectedAt": "2026-12-27T13:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137172176193384882",
+      "url": "https://x.com/sakuramiko35/status/2137172176193384882",
+      "handle": "sakuramiko35",
+      "text": "#白上フブキをわからせ隊 💥\n\nやはりフブさんわからせるのは手強かったぜ…\nみこのけつがなぜか爆発した💥💥💥😑😑😑😑😑😑😑\n\n協力してくれたスバおかルイ案も感謝‼️\nみおめっとも仲間、、だったよにぇ❓😑\nありがとうございました‼️🍑💥",
+      "likes": 1289,
+      "rts": 323,
+      "replies": 75,
+      "views": 25438,
+      "time": "2026-12-27T13:02:08Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137172025869549893",
+      "url": "https://x.com/official__INI/status/2137172025869549893",
+      "handle": "official__INI",
+      "text": "[📱] TikTok UP!!!\n\nなんかみんなノってくれた笑\n(https://www.tiktok.com/@official__ini/video/7723960170576891142?_r=1&_t=ZS-9CZovrrQB30\n\n#INI #池戮理人 #後藤威尊 \n#髙塚大夢 #藤牧京介\n#RIHITO #TAKERU \n#HIROMU #KYOSUKE",
+      "likes": 1219,
+      "rts": 309,
+      "replies": 4,
+      "views": 20957,
+      "time": "2026-12-27T13:01:32Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137171891815154070",
+      "url": "https://x.com/KEYTOLIT_UM/status/2137171891815154070",
+      "handle": "KEYTOLIT_UM",
+      "text": "＼ 🎬YouTube UPDATE! ／\n\nKEY TO LIT【大光カルタ2026】これをやらないと1年終われない‼️\n🔑 https://www.youtube.com/watch?v=obyvQK0PvnA&feature=youtu.be\n\n#KEYTOLIT #きてれちゅーぶ",
+      "likes": 1530,
+      "rts": 428,
+      "replies": 2,
+      "views": 22976,
+      "time": "2026-12-27T13:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137171714299892060",
+      "url": "https://x.com/katodaigo0919/status/2137171714299892060",
+      "handle": "katodaigo0919",
+      "text": "ミュージカル『刀剣乱舞』\n〜真剣乱舞祭2026〜\n\n沖縄千秋楽！！\n沖縄最高！ありがとうございました😭\n\n良いお年を〜！！\n\n来年からもよろしくお願いします✊👉\n\n#刀ミュ",
+      "likes": 2180,
+      "rts": 830,
+      "replies": 15,
+      "views": 12430,
+      "time": "2026-12-27T13:00:18Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137122458688016796",
+      "url": "https://x.com/nyan_boku/status/2137122458688016796",
+      "handle": "nyan_boku",
+      "text": "明日からの1週間やばい",
+      "likes": 4697,
+      "rts": 786,
+      "replies": 7,
+      "views": 148419,
+      "time": "2026-12-27T09:44:34Z",
+      "query": "エンタメ"
+    }
+  ]
+}
