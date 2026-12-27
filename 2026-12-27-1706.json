@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-27T08:06:39.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2137096144836497635",
+      "url": "https://x.com/kusuriya_PR/status/2137096144836497635",
+      "handle": "kusuriya_PR",
+      "text": "⋰ 皆さん気づきましたか？👀 ⋱\n\nお馴染みのキャラクターが\nたくさん登場する本作🪷\n\nそんな中でも実は…\nもう出てこないキャラクターや\n今後TVアニメに出てくる新キャラクターが\n隠れているかも！？\n\nぜひ劇場で探してみてください🐈‍⬛✨\n\n『劇場版 #薬屋のひとりごと #亡妃の秘宝』\n大ヒット上映中！",
+      "likes": 358,
+      "rts": 52,
+      "replies": 1,
+      "views": 10530,
+      "time": "2026-12-27T08:00:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2137096142257283569",
+      "url": "https://x.com/aonohako_PR/status/2137096142257283569",
+      "handle": "aonohako_PR",
+      "text": "◩━━\n　TVアニメ『#アオのハコ』\n　　Season3 制作決定！！！🎉\n　　　　　　　　　━━◪  \n\n季節は巡り、春。\nそれぞれの新たな一年が動き出す――！\n\nキャラクターデザイン・総作画監督 谷野美穂さんによる描き下ろしビジュアルを使用した、Season3制作決定PVを公開！\n\n#アニハコ",
+      "likes": 1202,
+      "rts": 650,
+      "replies": 38,
+      "views": 13106,
+      "time": "2026-12-27T08:00:00Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2137089529752490254",
+      "url": "https://x.com/aonohako_PR/status/2137089529752490254",
+      "handle": "aonohako_PR",
+      "text": "▶️Now Playing▶️\n\nTVアニメ『#アオのハコ』\nSeason2 OPテーマ\n#aiko「あなたの花の色」\n\n#アニハコ",
+      "likes": 364,
+      "rts": 68,
+      "replies": 0,
+      "views": 12725,
+      "time": "2026-12-27T07:33:43Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2137088844042289235",
+      "url": "https://x.com/aonohako_PR/status/2137088844042289235",
+      "handle": "aonohako_PR",
+      "text": "／\n最終回 第37話 放送開始！🏸🏀\n＼\n\nTVアニメ『#アオのハコ』Season2\n第37話「私の彼氏は」\n\nぜひハッシュタグをつけて感想を投稿してください！\n\n#アニハコ",
+      "likes": 464,
+      "rts": 119,
+      "replies": 1,
+      "views": 13193,
+      "time": "2026-12-27T07:31:00Z",
+      "query": "アニメ"
+    }
+  ]
+}
