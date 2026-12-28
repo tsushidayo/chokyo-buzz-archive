@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "1d",
+  "collectedAt": "2026-12-28T01:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137346058720284687",
+      "url": "https://x.com/nhk_news/status/2137346058720284687",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\n関文科相　高市首相に辞表提出　政治資金パーティーめぐる指摘が相次ぐ中(09:32)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 901,
+      "rts": 695,
+      "replies": 93,
+      "views": 66200,
+      "time": "2026-12-28T00:33:05Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137346159970828706",
+      "url": "https://x.com/nhk_news/status/2137346159970828706",
+      "handle": "nhk_news",
+      "text": "【速報】関文科相 高市首相に辞表提出\nhttps://news.web.nhk/newsweb/na/nd-20261228de98720",
+      "likes": 806,
+      "rts": 569,
+      "replies": 112,
+      "views": 67221,
+      "time": "2026-12-28T00:33:29Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137348405013963071",
+      "url": "https://x.com/pioneertaku84/status/2137348405013963071",
+      "handle": "pioneertaku84",
+      "text": "関文科大臣が辞任。高市内閣に2人いた裏金閣僚がそろって政治とカネで辞任したことに。\n議員会館での政治資金パーティ、官僚と業界とのマッチング、高額の会費、違法献金疑惑…腐敗にまみれ、まともに説明もしない。\n問責決議が出されてなおかばい続け、国民と国会を侮ってきた高市氏の責任は重い。",
+      "likes": 1782,
+      "rts": 742,
+      "replies": 24,
+      "views": 13856,
+      "time": "2026-12-28T00:42:24Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137345872430301557",
+      "url": "https://x.com/ReutersJapan/status/2137345872430301557",
+      "handle": "ReutersJapan",
+      "text": "【速報】高市首相に辞表を提出した＝関文科相",
+      "likes": 498,
+      "rts": 368,
+      "replies": 20,
+      "views": 34864,
+      "time": "2026-12-28T00:32:20Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137345306836816240",
+      "url": "https://x.com/MisterHR_japan/status/2137345306836816240",
+      "handle": "MisterHR_japan",
+      "text": "関芳弘文部科学大臣が辞表を提出した",
+      "likes": 281,
+      "rts": 154,
+      "replies": 7,
+      "views": 27367,
+      "time": "2026-12-28T00:30:05Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137346807407796534",
+      "url": "https://x.com/asahi/status/2137346807407796534",
+      "handle": "asahi",
+      "text": "関文科相が辞任、政治資金パーティーで事実上の更迭　政権運営に影響 https://www.asahi.com/articles/ASVDW7VG2VDWUTFK01CM.html?ref=tw_asahi\n \n関芳弘文部科学相は28日午前、首相官邸で高市早苗首相と面会し、辞表を提出し、受理された。",
+      "likes": 255,
+      "rts": 183,
+      "replies": 32,
+      "views": 19758,
+      "time": "2026-12-28T00:36:03Z",
+      "query": "ニュース"
+    }
+  ]
+}
