@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-28T20:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137613278801174608",
+      "url": "https://x.com/Kanae_2434/status/2137613278801174608",
+      "handle": "Kanae_2434",
+      "text": "すんごい日だった\nまじでみんな頑張りすぎだ😭😭",
+      "likes": 6100,
+      "rts": 641,
+      "replies": 222,
+      "views": 91282,
+      "time": "2026-12-28T18:14:55Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137618167954612290",
+      "url": "https://x.com/suisei_hosimati/status/2137618167954612290",
+      "handle": "suisei_hosimati",
+      "text": "#星街すいせいANN 聴いてくださった皆様、ありがとうございました！\n\nトレンド1位👑まで⁉️\n色んな企画できてとっても楽しかったです✨\nイノタクさんもこんな遅い時間に駆けつけてくれて感謝😢🙏\n\n良いお年を〜！！！！",
+      "likes": 2029,
+      "rts": 403,
+      "replies": 124,
+      "views": 50265,
+      "time": "2026-12-28T18:34:20Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137616396637155787",
+      "url": "https://x.com/tsunomakiwatame/status/2137616396637155787",
+      "handle": "tsunomakiwatame",
+      "text": "🐏角巻わため 活動7周年を迎えました🐏\n\nいつも応援してくれてありがとう！！！\n8年目、派手に行こう🎉🎉🎉\n\nこれからもよろしくね～～～～🍀\n#角巻わため7周年",
+      "likes": 1915,
+      "rts": 416,
+      "replies": 149,
+      "views": 25736,
+      "time": "2026-12-28T18:27:18Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137616847537340818",
+      "url": "https://x.com/egutakuya/status/2137616847537340818",
+      "handle": "egutakuya",
+      "text": "あけおめことよろ",
+      "likes": 1846,
+      "rts": 130,
+      "replies": 45,
+      "views": 36754,
+      "time": "2026-12-28T18:29:06Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137480434271617227",
+      "url": "https://x.com/chorinborin/status/2137480434271617227",
+      "handle": "chorinborin",
+      "text": "手術大成功して絶好調コリラックマ\n #ぬいぐるみ  #コリラックマ",
+      "likes": 86839,
+      "rts": 7121,
+      "replies": 39,
+      "views": 1915472,
+      "time": "2026-12-28T09:27:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
