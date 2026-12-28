@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "音楽",
+  "genres": [
+    "音楽"
+  ],
+  "period": "day",
+  "collectedAt": "2026-12-28T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2137469992950259818",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2137469992950259818",
+      "handle": "MotokiOhmoriMGA",
+      "text": "うゑーん",
+      "likes": 12373,
+      "rts": 1626,
+      "replies": 835,
+      "views": 97696,
+      "time": "2026-12-28T08:45:33Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2137470523420651946",
+      "url": "https://x.com/MotokiOhmori_ST/status/2137470523420651946",
+      "handle": "MotokiOhmori_ST",
+      "text": "『灰色』初パフォーマンス、いかがでしたでしょうか？\nこちらから歌詞と共にお楽しみください。\n⁣\n▼『灰色』配信リンク\nhttps://lnk.to/om_haiiro\n⁣\n▼『灰色』Music Video\nhttps://www.youtube.com/watch?v=EUCRNhQlKYc&feature=youtu.be\n⁣\n#大森元貴\n#大森元貴_灰色\n#今年イチバン聴いた歌",
+      "likes": 4166,
+      "rts": 777,
+      "replies": 92,
+      "views": 34886,
+      "time": "2026-12-28T08:47:39Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2137466982295605454",
+      "url": "https://x.com/musicday_ntv/status/2137466982295605454",
+      "handle": "musicday_ntv",
+      "text": "／\n大森元貴から\nコメントが到着✨\n＼\n\nぜひご覧ください🎤\n\n#大森元貴\n@MotokiOhmoriMGA @MotokiOhmori_ST\n\n#今年イチバン聴いた歌\n12月28日(月)5時30分から5時間半生放送中📡",
+      "likes": 6747,
+      "rts": 1487,
+      "replies": 107,
+      "views": 87992,
+      "time": "2026-12-28T08:33:35Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2137473636202373266",
+      "url": "https://x.com/RYUGUJOofficial/status/2137473636202373266",
+      "handle": "RYUGUJOofficial",
+      "text": "◤￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n　　　　日本テレビ系\n　　発表！今年イチバン聴いた歌\n　年間ミュージックアワード2026\n＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿◢\n\nご覧いただいた皆さま、ありがとうございました\n\n番組で披露した『SUGAR』のLIVE映像をお届けします\n\n▼『SUGAR 』LIVE映像公開\n龍宮城 ARENA LIVE 2026 -SHIBAI- DAY1\nhttps://t.co/bkaAacfbt9\n\n▼2/17 EP『EDGE』RELEASE\nhttps://t.co/Viqze5FWm8\n\n▼初の冠番組\n「#龍宮城のカリスマの宿題」放送\n\n2027 年1 月5 日（火）24:59～25:29\n※以降毎週火曜24:59～25:29 放送【全4 回】\nhttps://t.co/ZgOhJjD0Rg\n\n@musicday_ntv \n#今年イチバン聴いた歌\n#龍宮城",
+      "likes": 1218,
+      "rts": 558,
+      "replies": 0,
+      "views": 11560,
+      "time": "2026-12-28T09:00:01Z",
+      "query": "音楽"
+    }
+  ]
+}
