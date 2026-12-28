@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "day",
+  "collectedAt": "2026-12-28T06:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137428342907257087",
+      "url": "https://x.com/AORINGOHUZIN/status/2137428342907257087",
+      "handle": "AORINGOHUZIN",
+      "text": "【グッズ情報】\n\n🌿 ⋆｡˚ ❋ ˚｡⋆ 🦋 ⋆｡˚ ❋ ˚｡⋆ 🌿\n　 Mrs. GREEN APPLE on\n　　　 “Harmony2”\n　　 OFFICIAL GOODS\n🌿 ⋆｡˚ ❋ ˚｡⋆ 🦋 ⋆｡˚ ❋ ˚｡⋆ 🌿\n\n商品ラインナップを公開👀✨\n\n▼詳細\nhttps://mrsgreenapple.com/feature/harmony_2_goods\n\n#MrsGREENAPPLE\n#MGAonHarmony2",
+      "likes": 2316,
+      "rts": 707,
+      "replies": 63,
+      "views": 36013,
+      "time": "2026-12-28T06:00:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137427292293107875",
+      "url": "https://x.com/shirakamifubuki/status/2137427292293107875",
+      "handle": "shirakamifubuki",
+      "text": "今夜の配信歌枠雑談なので\nホロレコライブ\nセトリ予想募集しよかな✌️🦊✨\nホロプラスで募集予定👀",
+      "likes": 862,
+      "rts": 132,
+      "replies": 108,
+      "views": 26545,
+      "time": "2026-12-28T05:55:52Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137426969214267527",
+      "url": "https://x.com/natsuiromatsuri/status/2137426969214267527",
+      "handle": "natsuiromatsuri",
+      "text": "作業してたら大ももに汗かきすぎて冬なのに汗疹みたいなのできた\n\nむれむれ",
+      "likes": 587,
+      "rts": 50,
+      "replies": 37,
+      "views": 14446,
+      "time": "2026-12-28T05:54:35Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137426224171655386",
+      "url": "https://x.com/achichi_mela/status/2137426224171655386",
+      "handle": "achichi_mela",
+      "text": "のじゃEnglishとかで海外ニキネキが「nojachan」って呼んでくれるんじゃけど、それが気に入ってるのじゃ\n\n日本語で今となってはあまり広く使われない「のじゃ」を英語で「ちゃん」と組み合わせるのが新鮮で好きなのじゃ",
+      "likes": 686,
+      "rts": 95,
+      "replies": 58,
+      "views": 11862,
+      "time": "2026-12-28T05:51:37Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137425859137212477",
+      "url": "https://x.com/HAYATOtoTAKAGE/status/2137425859137212477",
+      "handle": "HAYATOtoTAKAGE",
+      "text": "2026年、最後の月曜日っす！\n今日も含めてあと4日っす！\nフルパワーで楽しむっすー！\n\nワンエンさんも年末にテレビに出るっすから、みんなで応援するっすー！\n\n#HAYATOオフショ",
+      "likes": 2048,
+      "rts": 369,
+      "replies": 10,
+      "views": 11063,
+      "time": "2026-12-28T05:50:10Z",
+      "query": "エンタメ"
+    }
+  ]
+}
