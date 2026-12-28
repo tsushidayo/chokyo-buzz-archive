@@ -1,0 +1,98 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "day",
+  "collectedAt": "2026-12-28T05:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2137391564838322519",
+      "url": "https://x.com/1010U1_/status/2137391564838322519",
+      "handle": "1010U1_",
+      "text": "リプ返の悪魔\nTwitterに何分か上陸",
+      "likes": 996,
+      "rts": 31,
+      "replies": 279,
+      "views": 58642,
+      "time": "2026-12-28T03:33:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137383051755934130",
+      "url": "https://x.com/calbee_PR/status/2137383051755934130",
+      "handle": "calbee_PR",
+      "text": "＼合計100名様にその場で当たる🎁／\n\n＃スナック大感謝祭 キャンペーン🎉\n１年間🎍の感謝✨を込めて、スナック詰合せ（6種各2袋）をプレゼント❣\n\n1⃣本アカウントをフォロー\n2⃣本投稿を12/29 11:59迄にリポスト\n➔当選者に即DM",
+      "likes": 2430,
+      "rts": 10617,
+      "replies": 47,
+      "views": 78518,
+      "time": "2026-12-28T03:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137388301372035422",
+      "url": "https://x.com/Lueur_Facteur/status/2137388301372035422",
+      "handle": "Lueur_Facteur",
+      "text": "おはよう！\n今日の夜にコラボ配信です！楽しみ！",
+      "likes": 2065,
+      "rts": 214,
+      "replies": 159,
+      "views": 19896,
+      "time": "2026-12-28T03:20:56Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137401876962492503",
+      "url": "https://x.com/Kisara_2434/status/2137401876962492503",
+      "handle": "Kisara_2434",
+      "text": "みんな今ひましてんの何してんの",
+      "likes": 835,
+      "rts": 33,
+      "replies": 134,
+      "views": 13022,
+      "time": "2026-12-28T04:14:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137383283977544017",
+      "url": "https://x.com/YouTubeJapan/status/2137383283977544017",
+      "handle": "YouTubeJapan",
+      "text": "「いつも神がとう」と伝えたい推しは？",
+      "likes": 4271,
+      "rts": 659,
+      "replies": 824,
+      "views": 297512,
+      "time": "2026-12-28T03:01:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137390054758887916",
+      "url": "https://x.com/Robuste_Facteur/status/2137390054758887916",
+      "handle": "Robuste_Facteur",
+      "text": "おはようございました。\n二度寝かました😴",
+      "likes": 2210,
+      "rts": 176,
+      "replies": 145,
+      "views": 18645,
+      "time": "2026-12-28T03:27:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137412424542335253",
+      "url": "https://x.com/juufuuteiraden/status/2137412424542335253",
+      "handle": "juufuuteiraden",
+      "text": "儒烏風亭らでん×楽天Koboコラボ📚残すところ3日！\nここでしか手に入らないオリジナルアクスタが抽選で100名様に当たるキャンペーンが開催中✨\n\n以下のURLから5%OFFクーポンをゲットして『Kobo Libra Colour クリアケースセット』を購入すると\nもれなく描きおろしステッカーがもらえるよ～！ぜひチェックしてみてね👀\n\n▼詳細は特設サイトをチェック！\n https://t.co/5FalZpAkrb\n\n▼キャンペーン締切\n12/31（木）23：59まで\n\n#PR #儒烏風亭らでん #楽天Kobo #Koboらでん",
+      "likes": 247,
+      "rts": 42,
+      "replies": 1,
+      "views": 10886,
+      "time": "2026-12-28T04:56:47Z",
+      "query": "エンタメ"
+    }
+  ]
+}
