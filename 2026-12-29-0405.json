@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VTuber",
+  "genres": [
+    "VTuber"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-28T19:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137618167954612290",
+      "url": "https://x.com/suisei_hosimati/status/2137618167954612290",
+      "handle": "suisei_hosimati",
+      "text": "#星街すいせいANN 聴いてくださった皆様、ありがとうございました！\n\nトレンド1位👑まで⁉️\n色んな企画できてとっても楽しかったです✨\nイノタクさんもこんな遅い時間に駆けつけてくれて感謝😭🙏\n\n良いお年を〜！！！！",
+      "likes": 1245,
+      "rts": 291,
+      "replies": 109,
+      "views": 35025,
+      "time": "2026-12-28T18:34:20Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2137613278801174608",
+      "url": "https://x.com/Kanae_2434/status/2137613278801174608",
+      "handle": "Kanae_2434",
+      "text": "すんごい日だった\nまじでみんな頑張りすぎだ😭😭",
+      "likes": 4846,
+      "rts": 588,
+      "replies": 215,
+      "views": 65606,
+      "time": "2026-12-28T18:14:55Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2137612852118819050",
+      "url": "https://x.com/Vamp_Kuzu/status/2137612852118819050",
+      "handle": "Vamp_Kuzu",
+      "text": "奥から黒いヤイゴロー出てきてビビった",
+      "likes": 3399,
+      "rts": 334,
+      "replies": 97,
+      "views": 73861,
+      "time": "2026-12-28T18:13:13Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2137613721904291864",
+      "url": "https://x.com/hinekureo_dayo/status/2137613721904291864",
+      "handle": "hinekureo_dayo",
+      "text": "最高だった今日",
+      "likes": 1039,
+      "rts": 208,
+      "replies": 116,
+      "views": 10484,
+      "time": "2026-12-28T18:16:40Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2137612916547555375",
+      "url": "https://x.com/Lisa_hanabusa/status/2137612916547555375",
+      "handle": "Lisa_hanabusa",
+      "text": "今日もご視聴ありがとうでした！\n利確続きで本当にうれしい　仲間たちが頼もし過ぎる",
+      "likes": 1047,
+      "rts": 40,
+      "replies": 22,
+      "views": 18743,
+      "time": "2026-12-28T18:13:28Z",
+      "query": "VTuber"
+    },
+    {
+      "id": "2137616847537340818",
+      "url": "https://x.com/egutakuya/status/2137616847537340818",
+      "handle": "egutakuya",
+      "text": "あけおめことよろ",
+      "likes": 865,
+      "rts": 84,
+      "replies": 31,
+      "views": 15348,
+      "time": "2026-12-28T18:29:06Z",
+      "query": "VTuber"
+    }
+  ]
+}
