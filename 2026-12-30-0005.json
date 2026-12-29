@@ -1,0 +1,89 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "recent_ja_buzz",
+  "genres": [
+    "エンタメ",
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T15:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137926764148273432",
+      "url": "https://x.com/rei_Toya_rei/status/2137926764148273432",
+      "handle": "rei_Toya_rei",
+      "text": "配信開始\n【感謝の】剣持刀也でした【2026】 https://www.youtube.com/live/b3TE_AO5RxU?si=R1BEEjQKeBCsSinj @YouTubeより",
+      "likes": 2812,
+      "rts": 1098,
+      "replies": 90,
+      "views": 49377,
+      "time": "2026-12-29T15:00:35Z",
+      "query": "recent_ja_buzz"
+    },
+    {
+      "id": "2137900082435645560",
+      "url": "https://x.com/NewsDigestWeb/status/2137900082435645560",
+      "handle": "NewsDigestWeb",
+      "text": "【速報】歌舞伎町で刃物男 警察官に取り抑さえられる 東京･新宿区",
+      "likes": 1501,
+      "rts": 385,
+      "replies": 70,
+      "views": 252289,
+      "time": "2026-12-29T13:14:34Z",
+      "query": "recent_ja_buzz"
+    },
+    {
+      "id": "2137881386967347505",
+      "url": "https://x.com/jurikawaiinya/status/2137881386967347505",
+      "handle": "jurikawaiinya",
+      "text": "じゅりちゃんまたパン屋さん開いてて愛おしい\n #バナナサンド",
+      "likes": 6719,
+      "rts": 298,
+      "replies": 0,
+      "views": 233071,
+      "time": "2026-12-29T12:00:17Z",
+      "query": "recent_ja_buzz"
+    },
+    {
+      "id": "2137889285533757676",
+      "url": "https://x.com/hokutomomaru/status/2137889285533757676",
+      "handle": "hokutomomaru",
+      "text": "柳楽くんの前でかわい子ぶってた北斗、助かる",
+      "likes": 7129,
+      "rts": 288,
+      "replies": 0,
+      "views": 182203,
+      "time": "2026-12-29T12:31:40Z",
+      "query": "recent_ja_buzz"
+    },
+    {
+      "id": "2137886250300486140",
+      "url": "https://x.com/ho9tomero_/status/2137886250300486140",
+      "handle": "ho9tomero_",
+      "text": "松村北斗すぎるWWWW\n #シクスト  #6SixTONES  #松村北斗",
+      "likes": 8683,
+      "rts": 416,
+      "replies": 1,
+      "views": 227818,
+      "time": "2026-12-29T12:19:36Z",
+      "query": "recent_ja_buzz"
+    },
+    {
+      "id": "2137836033261580732",
+      "url": "https://x.com/6sixtones_tbs/status/2137836033261580732",
+      "handle": "6sixtones_tbs",
+      "text": "👑 #6SixTONES 👑\n今夜９時放送！ \n／\n第６弾放送記念💫\n66名様に番組オリジナルタンブラー&ステッカー🎁\n＼\nフォロー＆引用リポストでクイズに回答💭\n\n ✦問題✦\n浜田雅功が最後に\nSixTONESに告げた衝撃の内容は？\n\n答えはOAで👀\n\n締切:放送終了後 深夜１時まで\n#シクスト",
+      "likes": 16589,
+      "rts": 3285,
+      "replies": 187,
+      "views": 406597,
+      "time": "2026-12-29T09:00:04Z",
+      "query": "recent_ja_buzz"
+    }
+  ]
+}
