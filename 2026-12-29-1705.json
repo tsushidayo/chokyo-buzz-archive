@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "1d",
+  "collectedAt": "2026-12-29T08:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137821181210493103",
+      "url": "https://x.com/Blue_ArchiveJP/status/2137821181210493103",
+      "handle": "Blue_ArchiveJP",
+      "text": "【お祝いイラスト】\nおちあき(@ochiakiii)先生から、イベント「ENGAGE! ～トリニティ・フォレストに潜む謎～」のお祝いイラストを頂きました。\nありがとうございます！\n\n休憩中の「園芸部」の皆さんを描いた1枚♪\n太陽に照らされながらの、屋外での部活動ですので、水分補給は欠かさないですね！\n#ブルアカ",
+      "likes": 1937,
+      "rts": 701,
+      "replies": 9,
+      "views": 44759,
+      "time": "2026-12-29T08:01:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137820936967770329",
+      "url": "https://x.com/official_jo1/status/2137820936967770329",
+      "handle": "official_jo1",
+      "text": "[📢] 年末YouTube配信決定！\n\n「JO1 Winter Chill Night 2026」\n🗓️12/30(水) 20:00~\n\n#JO1 と一緒に素敵な年末を過ごしましょう💫\n\nチャンネル登録&通知設定をしてお待ちください👀\nhttps://www.youtube.com/@JO1_official?sub_confirmation=1\n\n※配信時間は前後する可能性がございます。\n\n#JO1WinterChillNight2026\n#JO1とCHILLる",
+      "likes": 2118,
+      "rts": 745,
+      "replies": 22,
+      "views": 21179,
+      "time": "2026-12-29T08:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137820924875604044",
+      "url": "https://x.com/SixTONES_SME/status/2137820924875604044",
+      "handle": "SixTONES_SME",
+      "text": "◆　　　　　　　　　　◆\n　6th Album「I'MMA」\n　　セルフライナーノーツ\n◆　　　　　　　　　　◆\n\n-恋時雨 (Jesse×Taiga Kyomoto)\n\n📽️アルバム「I'MMA」初回盤B収録ユニット曲digeST\nhttps://www.youtube.com/watch?v=t_U1Llo9S9w&feature=youtu.be\n\n💿アルバム「I'MMA」詳細・ご予約はこちら\nhttps://www.sixtones.jp/discography/d032/\n\n#SixTONES_恋時雨\n#SixTONES_IMMA",
+      "likes": 3378,
+      "rts": 742,
+      "replies": 4,
+      "views": 37559,
+      "time": "2026-12-29T08:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137820783996989538",
+      "url": "https://x.com/AZKi_VDiVA/status/2137820783996989538",
+      "handle": "AZKi_VDiVA",
+      "text": "しばらくポストできていなくてごめんね😢\n体調を崩してしまい、ここ数日寝込んでいます。\n\n 心もちょっぴり弱ってしまっているので、もうしばらくゆっくりお休みさせてください🙇\n\nみんなも体調には気をつけて、暖かくして過ごしてね。",
+      "likes": 2259,
+      "rts": 565,
+      "replies": 588,
+      "views": 20298,
+      "time": "2026-12-29T07:59:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137820920605462633",
+      "url": "https://x.com/McDonaldsJapan/status/2137820920605462633",
+      "handle": "McDonaldsJapan",
+      "text": "「『超かぐや姫！』と倍バーガーのコラボは\nひとまずこれでおしまいね」\n本当にありがとうございました！",
+      "likes": 1145,
+      "rts": 340,
+      "replies": 11,
+      "views": 32167,
+      "time": "2026-12-29T08:00:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
