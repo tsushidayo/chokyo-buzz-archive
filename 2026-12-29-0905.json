@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T00:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136400926869164099",
+      "url": "https://x.com/zb2w4/status/2136400926869164099",
+      "handle": "zb2w4",
+      "text": "アンガーマネジメントって6秒に一回殴っていいんだっけ？",
+      "likes": 91304,
+      "rts": 7699,
+      "replies": 283,
+      "views": 2542642,
+      "time": "2026-12-25T09:57:28Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136597888402686326",
+      "url": "https://x.com/gongcha_japan/status/2136597888402686326",
+      "handle": "gongcha_japan",
+      "text": "フォロー&リポストで当てよう❕\n\n🎍12/28～START🎍\nゴンチャの初茶で、もっちりはずむ⼤年を🐑\n和の豪沢デザートティーをGETしてね💕\n\n💛🌸💛\n\n毎日1️⃣0️⃣0️⃣名様に\n『もっちり抹茶 ミルクティー』の\nドリンクTicketを🎁​\n\n💛🌸💛\n\n※当選者のみDMで自動送信\n※この投稿は12/27 7:59まで",
+      "likes": 16151,
+      "rts": 53129,
+      "replies": 300,
+      "views": 2537267,
+      "time": "2026-12-25T23:00:07Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2136190181694951629",
+      "url": "https://x.com/Fate_EX_Record/status/2136190181694951629",
+      "handle": "Fate_EX_Record",
+      "text": "走れソリよ～♪\n　風のように～♪\n\n　　🎄𝐌𝐞𝐫𝐫𝐲 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬🎄\n\n#FateEX_Record #EXTRAリメイク",
+      "likes": 49640,
+      "rts": 12531,
+      "replies": 112,
+      "views": 1334332,
+      "time": "2026-12-24T20:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137473644972646792",
+      "url": "https://x.com/trickcal_jp/status/2137473644972646792",
+      "handle": "trickcal_jp",
+      "text": "トリッカル新年テーマソング『新年もちもち至上主義』配信スタート！\n\n新年！休暇休暇！何して遊ぼうか？\n楽曲を聴いて、ハッシュタグ「新年もちもち至上主義」をつけて本投稿を引用リポスト！\n\n抽選で3名様にAmazonギフトカード10,000円分をプレゼント！",
+      "likes": 10280,
+      "rts": 4183,
+      "replies": 90,
+      "views": 1185754,
+      "time": "2026-12-28T09:00:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137672439848988718",
+      "url": "https://x.com/nittele_ntv/status/2137672439848988718",
+      "handle": "nittele_ntv",
+      "text": "／\n宇多田ヒカルの緊急出演が決定！\n日本テレビのバラエティーに初出演\n＼\n\nSixTONESメンバーと協力して\n金魚すくいの達人と対決！\n\nさらに！バスケのフリースローにも挑戦！\n果たしてシュートは決まるのか…?!\n\n🗓2027年1月10日(日)夜7時\n『Golden SixTONES 3時間SP』#GOスト\nhttps://www.ntv.co.jp/sixtones/articles/4726uc40o9cxnxj2p995.html",
+      "likes": 6174,
+      "rts": 1756,
+      "replies": 4,
+      "views": 72169,
+      "time": "2026-12-28T22:10:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137700121936871659",
+      "url": "https://x.com/SixTONES_SME/status/2137700121936871659",
+      "handle": "SixTONES_SME",
+      "text": "◆　　　　　　　　　　　　　　◆\n　　6th Album「I'MMA」\n　　セルフライナーノーツ\n◆　　　　　　　　　　　　　　◆\n\n-L.A.M.O\n\n💿アルバム「I'MMA」詳細・ご予約はこちら\nhttps://www.sixtones.jp/discography/d032/\n\n#SixTONES_LAMO\n#SixTONES_IMMA",
+      "likes": 2522,
+      "rts": 498,
+      "replies": 4,
+      "views": 31225,
+      "time": "2026-12-29T00:00:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
