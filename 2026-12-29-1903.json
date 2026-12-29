@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T10:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137849011629613257",
+      "url": "https://x.com/TAIGA_KYOMO33/status/2137849011629613257",
+      "handle": "TAIGA_KYOMO33",
+      "text": "セルフラブという言葉に出逢い、\n\nセルフレジを使い慣れ始めた2026年。\n\n来年はどんなセルフが待っているのだろうか。",
+      "likes": 17447,
+      "rts": 2864,
+      "replies": 228,
+      "views": 121332,
+      "time": "2026-12-29T09:51:38Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137850164044042456",
+      "url": "https://x.com/Fuwa_Minato/status/2137850164044042456",
+      "handle": "Fuwa_Minato",
+      "text": "【VCR STORY】最後かもしれないだろ【不破湊/にじさんじ】 https://www.youtube.com/live/l649FtAx6Ck?si=rgDgtTAMoOp5NIPC @YouTubeより\n\n19:00~\n魂の寝起き",
+      "likes": 1706,
+      "rts": 438,
+      "replies": 82,
+      "views": 31645,
+      "time": "2026-12-29T09:56:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137847715069640785",
+      "url": "https://x.com/SixTONES_SME/status/2137847715069640785",
+      "handle": "SixTONES_SME",
+      "text": "／\n新曲「Closer」配信中\n＼\n\nTikTokが投稿されました🔥\nぜひご覧ください👀\n\n🎥TikTokはこちら\nhttps://www.tiktok.com/@sixtones_sme/video/7724659594454125831?_r=1&_t=ZS-9Cd1SLKgIat\n\n🎧「Closer」配信はこちら\nhttps://SixTONES.lnk.to/Closer\n\n🎬「Closer」MVはこちら\nhttps://www.youtube.com/watch?v=NWj18SzBAPI&feature=youtu.be\n\n💿アルバム「I'MMA」詳細・ご予約はこちら\nhttps://www.sixtones.jp/discography/d032/\n\n#SixTONES_Closer\n#SixTONES_IMMA",
+      "likes": 3250,
+      "rts": 430,
+      "replies": 0,
+      "views": 64333,
+      "time": "2026-12-29T09:46:29Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137847921588793545",
+      "url": "https://x.com/MitoTsukino/status/2137847921588793545",
+      "handle": "MitoTsukino",
+      "text": "ハジメさん、聞いてください",
+      "likes": 1182,
+      "rts": 265,
+      "replies": 26,
+      "views": 28655,
+      "time": "2026-12-29T09:47:18Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137850415001555126",
+      "url": "https://x.com/nogizaka46/status/2137850415001555126",
+      "handle": "nogizaka46",
+      "text": "【ブログ更新 小津玲奈】 師走がすぎる\nhttps://www.nogizaka46.com/s/n46/diary/detail/105123?ima=5710\n#乃木坂46 #小津玲奈",
+      "likes": 842,
+      "rts": 131,
+      "replies": 3,
+      "views": 22447,
+      "time": "2026-12-29T09:57:12Z",
+      "query": "エンタメ"
+    }
+  ]
+}
