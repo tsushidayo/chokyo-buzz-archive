@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T20:04:46.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2136790003644870877",
+      "url": "https://x.com/haku8023/status/2136790003644870877",
+      "handle": "haku8023",
+      "text": "ひたすらパリパリ割るだけのゲームを作った。\n\nhttps://madebyhaku.com/games/nienie/\n#個人開発　#indiedev",
+      "likes": 23398,
+      "rts": 3543,
+      "replies": 27,
+      "views": 4365694,
+      "time": "2026-12-26T11:43:31Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2135680680004845683",
+      "url": "https://x.com/kepikepi_X/status/2135680680004845683",
+      "handle": "kepikepi_X",
+      "text": "もちになって杵からにげるゲーム\n\nhttps://kepigame.com/games/mochi.html\n\n#個人開発 #ブラウザゲーム #KEPIGAME",
+      "likes": 7533,
+      "rts": 1059,
+      "replies": 35,
+      "views": 2104931,
+      "time": "2026-12-23T10:15:27Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137030075950473563",
+      "url": "https://x.com/kskdaze/status/2137030075950473563",
+      "handle": "kskdaze",
+      "text": "えびふりゃーが名古屋を破壊するゲームを作りました🥯\n#ゲーム制作 \n\nゲームはこちらから遊べます👇️\nhttps://kskdazegames.com/games/studio/ebifry-nagoya/?lang=ja",
+      "likes": 6232,
+      "rts": 2091,
+      "replies": 30,
+      "views": 436703,
+      "time": "2026-12-27T03:37:28Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136766360768450582",
+      "url": "https://x.com/tsukushi_game_/status/2136766360768450582",
+      "handle": "tsukushi_game_",
+      "text": "アレが切れる前に止めろ\nどうなっても知らんぞー！！！！\nhttps://tsukushigame.com/sausage/\n#SuperDevDay #つくしゲーム #個人開発 #ゲーム開発",
+      "likes": 1080,
+      "rts": 78,
+      "replies": 36,
+      "views": 633445,
+      "time": "2026-12-26T10:09:34Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137898563774665072",
+      "url": "https://x.com/shogo_oomori/status/2137898563774665072",
+      "handle": "shogo_oomori",
+      "text": "定礎をいい感じにするゲームを作りました\nhttps://caen.games/kanpeki-teiso",
+      "likes": 2093,
+      "rts": 161,
+      "replies": 28,
+      "views": 550951,
+      "time": "2026-12-29T13:08:32Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2136355019150770265",
+      "url": "https://x.com/denfaminicogame/status/2136355019150770265",
+      "handle": "denfaminicogame",
+      "text": "自分の声でAI客と会話するコンビニ接客ゲーム『いらっしゃいませ』無料体験版がSteamで配信中。客の返事は生成AIがその場で作る\nhttps://news.denfaminicogamer.jp/news/2612252j\n\n「お弁当、温めますか」でも「お弁当、レンジ使います？」でも、AI客には伝わる。なにを言えばいいか迷ったら、隣のレジの先輩が助けてくれる",
+      "likes": 3693,
+      "rts": 515,
+      "replies": 14,
+      "views": 367126,
+      "time": "2026-12-25T06:55:02Z",
+      "query": "ゲーム"
+    }
+  ]
+}
