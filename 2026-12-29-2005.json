@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "1d",
+  "collectedAt": "2026-12-29T11:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137862085027803469",
+      "url": "https://x.com/info__Johnnys/status/2137862085027803469",
+      "handle": "info__Johnnys",
+      "text": "【Hey! Say! JUMP 初スタジアムツアー決定】\n\n■大阪・ヤンマースタジアム長居\n2027/5/22(土)～5/23(日)\n\n■神奈川・日産スタジアム\n2027/6/19(土)～6/20(日)\n\n※「Juliet」東京ドーム公演(12/29)にて発表",
+      "likes": 3693,
+      "rts": 739,
+      "replies": 0,
+      "views": 80688,
+      "time": "2026-12-29T10:43:35Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137854190672322761",
+      "url": "https://x.com/DOMOTO_EL/status/2137854190672322761",
+      "handle": "DOMOTO_EL",
+      "text": "TikTokコラボさせて頂きました！！\n\n📹https://www.tiktok.com/@kingandprince_um/video/7724637607547948289?_r=1&_t=ZS-9Cd2vcnX6MU\n\n♪Theater / #KingandPrince\n\n@kp_official0523",
+      "likes": 4749,
+      "rts": 1977,
+      "replies": 52,
+      "views": 77284,
+      "time": "2026-12-29T10:12:13Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137831538436030885",
+      "url": "https://x.com/Miyachika_TJ/status/2137831538436030885",
+      "handle": "Miyachika_TJ",
+      "text": "今年最後の大きな目標はカウコンの現場でTJの「きゅんTiger」をきょもさんと撮って🎬\nきゅん きゅん きょもタイガー🎶\nってやらせること。\n#今年最後の大一番 #京本大我 \n#スカさせないぞ",
+      "likes": 46702,
+      "rts": 7336,
+      "replies": 425,
+      "views": 577522,
+      "time": "2026-12-29T08:42:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137866235651981502",
+      "url": "https://x.com/SixTONES_SME/status/2137866235651981502",
+      "handle": "SixTONES_SME",
+      "text": "◆　　　　　　　　　　　◆\n　6th Album「I'MMA」\n　　セルフライナーノーツ\n◆　　　　　　　　　　　◆\n\n-棘\n\n💿アルバム「I'MMA」詳細・ご予約はこちら\nhttps://www.sixtones.jp/discography/d032/\n\n#SixTONES_棘\n#SixTONES_IMMA",
+      "likes": 4604,
+      "rts": 1013,
+      "replies": 2,
+      "views": 48508,
+      "time": "2026-12-29T11:00:04Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137395865870578059",
+      "url": "https://x.com/holydog2025/status/2137395865870578059",
+      "handle": "holydog2025",
+      "text": "やらない丁寧な掃除よりやる雑な掃除！！！！！！！！！！！！！！！！！！！",
+      "likes": 80828,
+      "rts": 9250,
+      "replies": 33,
+      "views": 1300142,
+      "time": "2026-12-28T03:50:59Z",
+      "query": "エンタメ"
+    }
+  ]
+}
