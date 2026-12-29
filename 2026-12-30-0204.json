@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "総合",
+  "genres": [
+    "総合"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T17:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137868543823880441",
+      "url": "https://x.com/JUMP_Storm/status/2137868543823880441",
+      "handle": "JUMP_Storm",
+      "text": "! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! \n!スタジアムツアー決定 ! \n! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! \n\n『JUMP in Stadium H.S.J』\n来年開催決定🎊\n\nいよいよ20周年イヤー本番！\nお祭り騒ぎで楽しみましょう🎉\n\n🗓️日程・会場\n5/22(土)  [大阪] ヤンマースタジアム長居\n5/23(日)  [大阪] ヤンマースタジアム長居\n\n6/19(土)  [神奈川] 日産スタジアム\n6/20(日)  [神奈川] 日産スタジアム\n\n▼詳細はこちら\nhttps://t.co/LN2wKGODKX\n\n#JUMPスタジアム",
+      "likes": 63389,
+      "rts": 17326,
+      "replies": 199,
+      "views": 1605893,
+      "time": "2026-12-29T11:09:15Z",
+      "query": "総合"
+    },
+    {
+      "id": "2137836033261580732",
+      "url": "https://x.com/6sixtones_tbs/status/2137836033261580732",
+      "handle": "6sixtones_tbs",
+      "text": "👑 #6SixTONES 👑\n今夜９時放送！ \n／\n第６弾放送記念💫\n66名様に番組オリジナルタンブラー&ステッカー🎁\n＼\nフォロー＆引用リポストでクイズに回答💭\n\n ✦問題✦\n浜田雅功が最後に\nSixTONESに告げた衝撃の内容は？\n\n答えはOAで👀\n\n締切:放送終了後 深夜１時まで\n#シクスト",
+      "likes": 19055,
+      "rts": 3763,
+      "replies": 271,
+      "views": 572939,
+      "time": "2026-12-29T09:00:04Z",
+      "query": "総合"
+    },
+    {
+      "id": "2137900082435645560",
+      "url": "https://x.com/NewsDigestWeb/status/2137900082435645560",
+      "handle": "NewsDigestWeb",
+      "text": "【速報】歌舞伎町で刃物男 警察官に取り抑さえられる 東京･新宿区",
+      "likes": 2620,
+      "rts": 617,
+      "replies": 120,
+      "views": 471778,
+      "time": "2026-12-29T13:14:34Z",
+      "query": "総合"
+    },
+    {
+      "id": "2137829672469794989",
+      "url": "https://x.com/Sabadesukan/status/2137829672469794989",
+      "handle": "Sabadesukan",
+      "text": "カードキャプターさくらの影の演出がほんと好き\n今のアニメでは再現出来ないと思う",
+      "likes": 9666,
+      "rts": 873,
+      "replies": 8,
+      "views": 293043,
+      "time": "2026-12-29T08:34:47Z",
+      "query": "総合"
+    },
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/",
+      "likes": 65015,
+      "rts": 8790,
+      "replies": 77,
+      "views": 1318790,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "総合"
+    },
+    {
+      "id": "2137928128203001981",
+      "url": "https://x.com/amatsusae54/status/2137928128203001981",
+      "handle": "amatsusae54",
+      "text": "まな板の上で逃げ回るタコを捌くゲーム🐙\n\n結構むずかしいですがやってみてください！\n\n🔗 https://tako-issen.pages.dev/\n\n#タコ一閃 #ゲーム制作",
+      "likes": 622,
+      "rts": 69,
+      "replies": 24,
+      "views": 162422,
+      "time": "2026-12-29T15:06:01Z",
+      "query": "総合"
+    }
+  ]
+}
