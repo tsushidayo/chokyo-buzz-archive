@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T18:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137967029860876737",
+      "url": "https://x.com/honmono_ibrahim/status/2137967029860876737",
+      "handle": "honmono_ibrahim",
+      "text": "伝説の一日に、自分こそが伝説を作る一人になれ。\n12月30日。VCR8156店。\n門は開かれている。",
+      "likes": 2672,
+      "rts": 410,
+      "replies": 56,
+      "views": 37970,
+      "time": "2026-12-29T17:40:36Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137965157594837462",
+      "url": "https://x.com/akagi_wen/status/2137965157594837462",
+      "handle": "akagi_wen",
+      "text": "配信ありがとうございます！！\n\n忘年会できました！ナイスKP🍻",
+      "likes": 1320,
+      "rts": 147,
+      "replies": 27,
+      "views": 21368,
+      "time": "2026-12-29T17:33:09Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137963717405118863",
+      "url": "https://x.com/Fuwa_Minato/status/2137963717405118863",
+      "handle": "Fuwa_Minato",
+      "text": "ゲームが落ちて今宵は終了\n明日ラストたのしむぞ👶",
+      "likes": 2640,
+      "rts": 375,
+      "replies": 107,
+      "views": 49479,
+      "time": "2026-12-29T17:27:26Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137961174536962350",
+      "url": "https://x.com/rei_Toya_rei/status/2137961174536962350",
+      "handle": "rei_Toya_rei",
+      "text": "これにて今年の配信納めとさせていただきます！\nなんて濃く楽しい一年！！\nいや〜誠実だった！！\n#剣持刀也生",
+      "likes": 5437,
+      "rts": 1441,
+      "replies": 278,
+      "views": 70316,
+      "time": "2026-12-29T17:17:20Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137960917921128868",
+      "url": "https://x.com/Inajun2434/status/2137960917921128868",
+      "handle": "Inajun2434",
+      "text": "【VCR STORY】アマルとゆらぎゆらの挙式（嘘）で挨拶する何も関係ないイブラヒムに爆笑するローレンたち #Iroastream #ローレン・イロアス \n\n【🔗https://www.youtube.com/watch?v=10eMuLF4jkk",
+      "likes": 1505,
+      "rts": 205,
+      "replies": 0,
+      "views": 35300,
+      "time": "2026-12-29T17:16:18Z",
+      "query": "エンタメ"
+    }
+  ]
+}
