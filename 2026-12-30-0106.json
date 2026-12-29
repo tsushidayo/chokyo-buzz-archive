@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T16:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137900146008743968",
+      "url": "https://x.com/SAVOGE_GUTITUBO/status/2137900146008743968",
+      "handle": "SAVOGE_GUTITUBO",
+      "text": "CHAMPIONS👑\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n🤝TEAM GUTITUBO\n\n@gutituvo\n@VarvaIian\n@lazvell\n@hirosipoke\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n#SAVOGE #PokémonChampions #PR",
+      "likes": 3577,
+      "rts": 963,
+      "replies": 1,
+      "views": 93928,
+      "time": "2026-12-29T13:14:49Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137939493080768780",
+      "url": "https://x.com/gutituvo/status/2137939493080768780",
+      "handle": "gutituvo",
+      "text": "本当にうれしい！！！！！！！！！\n俺たちこそがひいらぎの王者だ！！！！！！！！！",
+      "likes": 1904,
+      "rts": 334,
+      "replies": 25,
+      "views": 23252,
+      "time": "2026-12-29T15:51:10Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137939684919746935",
+      "url": "https://x.com/lazvell/status/2137939684919746935",
+      "handle": "lazvell",
+      "text": "優勝したぞ！！！！ひいらぎの王者タイトルまじでうれしいありがとう\ngutitubo大将カッコ良すぎたね",
+      "likes": 537,
+      "rts": 81,
+      "replies": 13,
+      "views": 11477,
+      "time": "2026-12-29T15:51:56Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137942459569357008",
+      "url": "https://x.com/unkochan1234567/status/2137942459569357008",
+      "handle": "unkochan1234567",
+      "text": "2人とも本当にありがとう\n部門を作る決め手になった、人間性も素晴らしい若者だった！",
+      "likes": 735,
+      "rts": 81,
+      "replies": 1,
+      "views": 30266,
+      "time": "2026-12-29T16:02:58Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137932639935881574",
+      "url": "https://x.com/RTAinJapan/status/2137932639935881574",
+      "handle": "RTAinJapan",
+      "text": "RTA in Japan Winter 2026\n6日目のゲームはこちらです。\n「モンスターハンター4G」中止により時間帯や順番がまた大きく変わっております。\n改めてスケジュールの確認をお願いします。\n\n◆スケジュール\nhttps://rtain.jp/schedule/?event=rtaijw2026\n\n◆配信\nhttps://www.twitch.tv/rtainjapan\n\n◆直接寄付及び投票\nhttps://t.co/deGbi892jR\n\n#RTAinJapan",
+      "likes": 480,
+      "rts": 564,
+      "replies": 0,
+      "views": 55483,
+      "time": "2026-12-29T15:23:56Z",
+      "query": "ゲーム"
+    }
+  ]
+}
