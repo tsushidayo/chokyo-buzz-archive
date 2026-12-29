@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T07:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2137383060475658527",
+      "url": "https://x.com/GMJpaCSCbuIDYDw/status/2137383060475658527",
+      "handle": "GMJpaCSCbuIDYDw",
+      "text": "あと半日で！仕事納め！\n既に椅子からおしり浮いてるかも知れないですがお仕事がんばって！",
+      "likes": 37090,
+      "rts": 2493,
+      "replies": 24,
+      "views": 874423,
+      "time": "2026-12-28T03:00:06Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/",
+      "likes": 32580,
+      "rts": 4838,
+      "replies": 37,
+      "views": 468061,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137477357149593964",
+      "url": "https://x.com/monst_mixi/status/2137477357149593964",
+      "handle": "monst_mixi",
+      "text": "✦ ━━━━━━━━━ ✦\n超・獣神祭 新限定キャラ\n　✨サーティーン✨\n✦ ━━━━━━━━━ ✦\n\n🎍1/1 0時より開催の\nガチャ「新春！特別おまけ付き 超・獣神祭」にて初登場！\n\nただいまライブ配信中の\n#今年最後のモンストニュース でキャラ紹介中👀\nhttps://www.youtube.com/live/BWHNeXxvirw\n\n#モンスト #モンストサーティーン",
+      "likes": 26984,
+      "rts": 6318,
+      "replies": 262,
+      "views": 2828855,
+      "time": "2026-12-28T09:14:49Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137745431170064560",
+      "url": "https://x.com/starwarsjapan/status/2137745431170064560",
+      "handle": "starwarsjapan",
+      "text": "波打ち際で、ロッタと無邪気に遊ぶグローグー🐚\n⠀\n激闘の任務を終え、訪れた束の間の穏やかな時間。\n二人を静かに見守るマンドーの想いは─\n⠀\n『#スターウォーズ／#マンダロリアンアンドグローグー』\nディズニープラスで【見放題】独占配信中",
+      "likes": 4271,
+      "rts": 1107,
+      "replies": 5,
+      "views": 108043,
+      "time": "2026-12-29T03:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137802212546134254",
+      "url": "https://x.com/netkeiba/status/2137802212546134254",
+      "handle": "netkeiba",
+      "text": "【#東京大賞典 入線速報】\n1位入線 6 フィンガー 6人気\n2位入線 7 セラフィックコール 7人気\n3位入線 14 メルカントゥール 4人気\n\n大一番で指折りの実力見せる\nダート二冠馬フィンガーが古馬撃破！\n\n引退レースのフォーエバーヤングは4番手入線\n\n▼結果・払戻\nhttps://nar.sp.netkeiba.com/race/race_result.html?race_id=202644122909&rf=x",
+      "likes": 5618,
+      "rts": 4078,
+      "replies": 81,
+      "views": 424144,
+      "time": "2026-12-29T06:45:40Z",
+      "query": "エンタメ"
+    }
+  ]
+}
