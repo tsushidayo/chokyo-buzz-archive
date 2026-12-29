@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T21:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137879544837411203",
+      "url": "https://x.com/shupra004/status/2137879544837411203",
+      "handle": "shupra004",
+      "text": "中国人の知り合いに「なんで日本人って会社の人と桜の木の下でお酒を飲むのですか？」と聞かれたので、「桃だと上司と同じ日に死ななきゃいけなくなるから」と答えたら納得してくれたことがある",
+      "likes": 18850,
+      "rts": 3999,
+      "replies": 74,
+      "views": 668648,
+      "time": "2026-12-29T11:52:58Z",
+      "query": "日常"
+    },
+    {
+      "id": "2137833742295330829",
+      "url": "https://x.com/utulemon/status/2137833742295330829",
+      "handle": "utulemon",
+      "text": "鬱でお風呂に入れず12日目\n誰か、私にお風呂に入りたくなるような言葉をかけてほしい\nお願いします",
+      "likes": 30825,
+      "rts": 615,
+      "replies": 1555,
+      "views": 1954989,
+      "time": "2026-12-29T08:50:57Z",
+      "query": "日常"
+    },
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/ ",
+      "likes": 68434,
+      "rts": 9159,
+      "replies": 79,
+      "views": 1404296,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "日常"
+    },
+    {
+      "id": "2137829672469794989",
+      "url": "https://x.com/Sabadesukan/status/2137829672469794989",
+      "handle": "Sabadesukan",
+      "text": "カードキャプターさくらの影の演出がほんと好き\n今のアニメでは再現出来ないと思う",
+      "likes": 11422,
+      "rts": 1069,
+      "replies": 10,
+      "views": 338552,
+      "time": "2026-12-29T08:34:47Z",
+      "query": "日常"
+    },
+    {
+      "id": "2136703861175841194",
+      "url": "https://x.com/word_word12/status/2136703861175841194",
+      "handle": "word_word12",
+      "text": "母「すぐ取ってくるからレジ並んどいて」",
+      "likes": 302742,
+      "rts": 19396,
+      "replies": 135,
+      "views": 8713965,
+      "time": "2026-12-26T06:01:13Z",
+      "query": "日常"
+    },
+    {
+      "id": "2137886250300486140",
+      "url": "https://x.com/ho9tomero_/status/2137886250300486140",
+      "handle": "ho9tomero_",
+      "text": "松村北斗すぎるWWWW\n #シクスト  #6SixTONES  #松村北斗",
+      "likes": 13717,
+      "rts": 613,
+      "replies": 5,
+      "views": 380783,
+      "time": "2026-12-29T12:19:36Z",
+      "query": "日常"
+    }
+  ]
+}
