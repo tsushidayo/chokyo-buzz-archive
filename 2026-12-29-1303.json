@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-29T04:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2137760018091200592",
+      "url": "https://x.com/SEED_HDRP/status/2137760018091200592",
+      "handle": "SEED_HDRP",
+      "text": "◤ 　 地上波放送記念\n  同時視聴キャンペーン🔢1◢\n\n＼🌱 ＃ （ハッシュタグ）同時投稿企画🌱／\n\n「 #ズゴックキター 」\n\n#ガンダムSEED\n┏━━━━━━━━━━━━━━━━━━━━━━┓\n　『機動戦士ガンダム #SEEDFREEDOM 』\n　　フジテレビ系全国ネットにて放送中！\n┗━━━━━━━━━━━━━━━━━━━━━━┛",
+      "likes": 831,
+      "rts": 602,
+      "replies": 84,
+      "views": 25044,
+      "time": "2026-12-29T03:58:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137758753911091546",
+      "url": "https://x.com/RIIZE_JPN/status/2137758753911091546",
+      "handle": "RIIZE_JPN",
+      "text": "「SoftBank ウインターカップ2026」\n2026.12.28\n\n#ウインターカップ\n#RIIZE #라이즈\n#RISEandREALIZE",
+      "likes": 1029,
+      "rts": 403,
+      "replies": 1,
+      "views": 12486,
+      "time": "2026-12-29T03:52:59Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137757118149365933",
+      "url": "https://x.com/H_KAGAMI2434/status/2137757118149365933",
+      "handle": "H_KAGAMI2434",
+      "text": "本日夜も、ささやかながら勇気の要る告知をさせて頂こうと思います......！！",
+      "likes": 3501,
+      "rts": 1080,
+      "replies": 74,
+      "views": 50932,
+      "time": "2026-12-29T03:46:29Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137757066173591994",
+      "url": "https://x.com/hajimesyacho/status/2137757066173591994",
+      "handle": "hajimesyacho",
+      "text": "流石に決勝はきちゃった……\n\n#高校バスケ最高到達点 \n#ウインターカップ2026",
+      "likes": 640,
+      "rts": 16,
+      "replies": 10,
+      "views": 17900,
+      "time": "2026-12-29T03:46:16Z",
+      "query": "エンタメ"
+    }
+  ]
+}
