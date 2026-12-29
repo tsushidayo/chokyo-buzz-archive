@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-29T22:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138016678424572055",
+      "url": "https://x.com/comiketofficial/status/2138016678424572055",
+      "handle": "comiketofficial",
+      "text": "コミックマーケット109 2日目\nおはようございます！☀️\nコミックマーケット109、2日目が始まります！\n久しぶりの3日間開催。\n今日はその真ん中、中日のハレノヒです！\n朝晩は冷え込みますので、寒さ対策を忘れずに、今日もコミケを楽しみましょう！",
+      "likes": 2012,
+      "rts": 813,
+      "replies": 8,
+      "views": 37260,
+      "time": "2026-12-29T20:57:53Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138028536774504557",
+      "url": "https://x.com/startocountdown/status/2138028536774504557",
+      "handle": "startocountdown",
+      "text": "Netflixの\"あの音\"を、Travis Japanがカバー🎙\n\n個性豊かな「デデーン」をお届け中！\n\n“カウコン”盛り上げちゃっていいですかっ!?\n┈✧✦┈┈┈┈┈┈┈┈┈┈┈┈\n今年の年越しはNetflixで！\n\nCOUNTDOWN CONCERT 2026-2027\nSTARTO to WORLD\n\n2026年12月31日 20:00\nNetflix独占ライブ配信",
+      "likes": 652,
+      "rts": 262,
+      "replies": 3,
+      "views": 11170,
+      "time": "2026-12-29T21:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138002118761943453",
+      "url": "https://x.com/oricon/status/2138002118761943453",
+      "handle": "oricon",
+      "text": "📺『ヒロミのおせっ買い！』\n\nSnow Man“爆買いスリー”豪快ショッピング🛍\n佐久間大介、深澤辰哉、渡辺翔太\n数百万円のヴィンテージ家具＆最新寝具を購入\n⠀\n🔻見どころ\nhttps://www.oricon.co.jp/news/2503169/full/?utm_source=Twitter&utm_medium=social&ref_cd=jstw001",
+      "likes": 1491,
+      "rts": 310,
+      "replies": 0,
+      "views": 19200,
+      "time": "2026-12-29T20:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137988080200225068",
+      "url": "https://x.com/uof1052237/status/2137988080200225068",
+      "handle": "uof1052237",
+      "text": "暖房ON",
+      "likes": 5022,
+      "rts": 439,
+      "replies": 14,
+      "views": 22455,
+      "time": "2026-12-29T19:04:14Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137987281441210772",
+      "url": "https://x.com/Billboard_JAPAN/status/2137987281441210772",
+      "handle": "Billboard_JAPAN",
+      "text": "Snow Man「カリスマックス」自身初のストリーミング累計2億回再生突破【ビルボード】 https://www.billboard-japan.com/d_news/detail/168790",
+      "likes": 3093,
+      "rts": 1053,
+      "replies": 0,
+      "views": 28388,
+      "time": "2026-12-29T19:01:04Z",
+      "query": "エンタメ"
+    }
+  ]
+}
