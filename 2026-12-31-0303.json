@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "VCRSTORY",
+  "genres": [
+    "VCRSTORY"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T18:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138330394361807228",
+      "url": "https://x.com/Lauren_iroas/status/2138330394361807228",
+      "handle": "Lauren_iroas",
+      "text": "最高の街でした、ありがとう。\n#vcrstrory",
+      "likes": 7120,
+      "rts": 1964,
+      "replies": 316,
+      "views": 57565,
+      "time": "2026-12-30T17:44:28Z",
+      "query": "VCRSTORY"
+    },
+    {
+      "id": "2138329298939658560",
+      "url": "https://x.com/shiromanta_rec/status/2138329298939658560",
+      "handle": "shiromanta_rec",
+      "text": "紫ギャング、Paulownia Crane\nこれにてあがり！\n\nやりたいこと全部させて貰えた\n最高のSTORYでした\n #VCRSTORY",
+      "likes": 3072,
+      "rts": 444,
+      "replies": 5,
+      "views": 19273,
+      "time": "2026-12-30T17:40:07Z",
+      "query": "VCRSTORY"
+    },
+    {
+      "id": "2138328535475601517",
+      "url": "https://x.com/Ras9915/status/2138328535475601517",
+      "handle": "Ras9915",
+      "text": "いっぱいたのしんでいっぱいわらってしあわせでしたありがとう！！！🩷\n\n#vcrstory",
+      "likes": 2139,
+      "rts": 178,
+      "replies": 2,
+      "views": 17367,
+      "time": "2026-12-30T17:37:05Z",
+      "query": "VCRSTORY"
+    },
+    {
+      "id": "2138327909232521467",
+      "url": "https://x.com/ShibuyaHAL/status/2138327909232521467",
+      "handle": "ShibuyaHAL",
+      "text": "「SnowRabbitがギャングになれるまでの物語」を最前で見ることができて本当に楽しかったです！\nVCR最高でした！！！！！れっつごーすのらび！！！！！！！！！！！！",
+      "likes": 2319,
+      "rts": 373,
+      "replies": 21,
+      "views": 21444,
+      "time": "2026-12-30T17:34:36Z",
+      "query": "VCRSTORY"
+    },
+    {
+      "id": "2138326532972224916",
+      "url": "https://x.com/o72nonibitashi/status/2138326532972224916",
+      "handle": "o72nonibitashi",
+      "text": "初めてのギャングがPaulownia Craneで良かった\n\n月見で一杯！花見で一杯！🃏\n\nこれにて、上がり。\n\n#VCRSTORY",
+      "likes": 3719,
+      "rts": 672,
+      "replies": 19,
+      "views": 23158,
+      "time": "2026-12-30T17:29:08Z",
+      "query": "VCRSTORY"
+    },
+    {
+      "id": "2138319757543969051",
+      "url": "https://x.com/rai_173/status/2138319757543969051",
+      "handle": "rai_173",
+      "text": "ぴょん",
+      "likes": 9009,
+      "rts": 1933,
+      "replies": 208,
+      "views": 90322,
+      "time": "2026-12-30T17:02:12Z",
+      "query": "VCRSTORY"
+    }
+  ]
+}
