@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "音楽",
+  "genres": [
+    "音楽"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T13:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 28647,
+      "rts": 9120,
+      "replies": 1194,
+      "views": 645929,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138258132677935615",
+      "url": "https://x.com/sorehatigauy/status/2138258132677935615",
+      "handle": "sorehatigauy",
+      "text": "大賞ミセス4連覇！！！！\n\nすごいな\n#日本レコード大賞 \n#MrsGREENAPPLE📷",
+      "likes": 1575,
+      "rts": 155,
+      "replies": 7,
+      "views": 108888,
+      "time": "2026-12-30T12:57:20Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138258057364918649",
+      "url": "https://x.com/livedoornews/status/2138258057364918649",
+      "handle": "livedoornews",
+      "text": "【レコ大】Mrs. GREEN APPLE「Brand New」で大賞 史上初の4連覇！\nhttps://news.livedoor.com/article/detail/33190220/\n\nMrs. GREEN APPLEが「Brand New」で大賞に輝いた。3年前の「ケセラセラ」、一昨年の「ライラック」、昨年の「ダーリン」に続き、史上初となる4年連続での大賞獲得となった。",
+      "likes": 2491,
+      "rts": 768,
+      "replies": 46,
+      "views": 62410,
+      "time": "2026-12-30T12:57:02Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138259136899105162",
+      "url": "https://x.com/andTEAM_members/status/2138259136899105162",
+      "handle": "andTEAM_members",
+      "text": "第68回 輝く！日本レコード大賞 ✨\n\nありがとうございました👏\n\n明日の紅白まで全力で頑張ります☺️ \n\n#日本レコード大賞\n#andTEAM #エンティーム #K",
+      "likes": 3394,
+      "rts": 679,
+      "replies": 66,
+      "views": 44352,
+      "time": "2026-12-30T13:01:19Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138259465652805947",
+      "url": "https://x.com/onenonly_tokyo/status/2138259465652805947",
+      "handle": "onenonly_tokyo",
+      "text": "＼ Yes! #EBiDAN ／\n\nTBS系『第68回 輝く！日本レコード大賞』\nをご覧いただいた皆さまありがとうございました🏆\n\nいつも暖かく見守ってくださる方々のおかげで\n特別賞という素晴らしい賞をいただくことができました。\n\n喜びと感謝の気持ちを忘れずに\n#EBiDAN としてもONE N' ONLYとしてもこれからも頑張ります🐶🦐✨\n\n『Yes! 東京』MV🎡\n🔗https://t.co/gWghml0Khv\n\n@TBS_awards\n#レコ大 #日本レコード大賞\n#EBiDAN\n#ワンエン #ONENONLY\n#ワンエンくん頑張って",
+      "likes": 5142,
+      "rts": 1229,
+      "replies": 4,
+      "views": 35649,
+      "time": "2026-12-30T13:02:38Z",
+      "query": "音楽"
+    }
+  ]
+}
