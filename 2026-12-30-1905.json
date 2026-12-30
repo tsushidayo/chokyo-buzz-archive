@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T10:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138212569030770728",
+      "url": "https://x.com/suisei_hosimati/status/2138212569030770728",
+      "handle": "suisei_hosimati",
+      "text": "☄️ 大型科学シリーズ #彗星大衝突 ☄️\n\n1月9日からNHK総合で放送スタート📺\n番組放送に登場します☄️✨\n\n番組と連動した謎解き企画「 #地球最期の謎」も公開中🔍\nすいちゃんの感想動画が公開されたのでぜひチェックしてね🕵️‍♂️",
+      "likes": 1309,
+      "rts": 332,
+      "replies": 31,
+      "views": 33466,
+      "time": "2026-12-30T09:56:17Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138212007073734800",
+      "url": "https://x.com/modelpress/status/2138212007073734800",
+      "handle": "modelpress",
+      "text": "【日本レコード大賞🏆】\n\n「レコ大」初登場の櫻坂46🌸\n企画賞「The growing up train」披露🎤\nhttps://mdpr.jp/music/4903202\n\n“まつりちゃん”松田里奈はラストステージ\n「8年分の感謝の気持ち」\n\n#日本レコード大賞 #レコ大 @sakurazaka46",
+      "likes": 1313,
+      "rts": 593,
+      "replies": 0,
+      "views": 26700,
+      "time": "2026-12-30T09:54:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138211491371261976",
+      "url": "https://x.com/TBS_awards/status/2138211491371261976",
+      "handle": "TBS_awards",
+      "text": "#日本レコード大賞 \n生放送で感動の瞬間をお届け🏆🎼\n\nこのあとすぐ！\n「作曲賞（ポップス部門）」受賞\n#大森元貴 「lulu.」\n#MrsGREENAPPLE  が歌唱！\n\n#レコ大\n#TBS",
+      "likes": 2139,
+      "rts": 700,
+      "replies": 34,
+      "views": 61515,
+      "time": "2026-12-30T09:52:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138210639755743396",
+      "url": "https://x.com/uni_mafumafu/status/2138210639755743396",
+      "handle": "uni_mafumafu",
+      "text": "激動の日々が幕を閉じた\nまふまふさんは先に寝るよ\n\n年が明けたら起こしておくれ\nみなさま良いお年をっ  ᴛ ᴗ^",
+      "likes": 4109,
+      "rts": 736,
+      "replies": 348,
+      "views": 39275,
+      "time": "2026-12-30T09:48:37Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138209730824638496",
+      "url": "https://x.com/sakurazaka46/status/2138209730824638496",
+      "handle": "sakurazaka46",
+      "text": "現在放送中の\nTBSラジオ「第68回 輝く！日本レコード大賞」に\n\n#藤吉夏鈴、#山﨑天、#的野美青 が生出演いたします📻🏵️\n\nぜひお聴きください🌸\n#ラジオでレコ大 #日本レコード大賞\n#櫻坂46_TGUT #櫻坂46_26to27\nhttps://radiko.jp/share/?sid=TBS&t=20261230180000",
+      "likes": 2888,
+      "rts": 647,
+      "replies": 2,
+      "views": 54042,
+      "time": "2026-12-30T09:45:00Z",
+      "query": "エンタメ"
+    }
+  ]
+}
