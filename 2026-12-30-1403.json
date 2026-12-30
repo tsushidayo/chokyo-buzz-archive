@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T05:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2136990449776672895",
+      "url": "https://x.com/poke_times/status/2136990449776672895",
+      "handle": "poke_times",
+      "text": "年末の大掃除、はじめます。",
+      "likes": 90567,
+      "rts": 17558,
+      "replies": 144,
+      "views": 3098464,
+      "time": "2026-12-27T01:00:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138114774911353330",
+      "url": "https://x.com/yuzukichococh/status/2138114774911353330",
+      "handle": "yuzukichococh",
+      "text": "ん？おかしいな。\nちょっと2度寝しただけなのに\n日付けがおかしい。\n\n時かけしちまった……。",
+      "likes": 5326,
+      "rts": 427,
+      "replies": 132,
+      "views": 55297,
+      "time": "2026-12-30T03:27:41Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138136761666764816",
+      "url": "https://x.com/H_KAGAMI2434/status/2138136761666764816",
+      "handle": "H_KAGAMI2434",
+      "text": "では、まもなく！",
+      "likes": 2415,
+      "rts": 774,
+      "replies": 39,
+      "views": 34912,
+      "time": "2026-12-30T04:55:03Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138137165100097561",
+      "url": "https://x.com/ABCDYY/status/2138137165100097561",
+      "handle": "ABCDYY",
+      "text": "おれのや！いいね！☺️",
+      "likes": 959,
+      "rts": 115,
+      "replies": 8,
+      "views": 12260,
+      "time": "2026-12-30T04:56:39Z",
+      "query": "エンタメ"
+    }
+  ]
+}
