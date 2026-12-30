@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": [
+    "ニュース"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T07:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138156831231049807",
+      "url": "https://x.com/oricon/status/2138156831231049807",
+      "handle": "oricon",
+      "text": "堂本光一、第1子誕生💐\n「一人の人間として、これからも成長していけたらと思っております」\n\n🔻コメント全文\nhttps://www.oricon.co.jp/news/2503368/full/?utm_source=Twitter&utm_medium=social&ref_cd=tw\n\n堂本は、25年12月に結婚を発表した。",
+      "likes": 2406,
+      "rts": 680,
+      "replies": 6,
+      "views": 110020,
+      "time": "2026-12-30T06:14:48Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138153798053020055",
+      "url": "https://x.com/info__Johnnys/status/2138153798053020055",
+      "handle": "info__Johnnys",
+      "text": "【堂本光一  第一子誕生】\n\nDOMOTO・堂本光一くんに第一子が誕生されたことが発表されました。\n\nhttps://starto.jp/s/p/news/detail/101181?ima=0024&artist=",
+      "likes": 7048,
+      "rts": 796,
+      "replies": 17,
+      "views": 311189,
+      "time": "2026-12-30T06:02:45Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138155385450299666",
+      "url": "https://x.com/YahooNewsTopics/status/2138155385450299666",
+      "handle": "YahooNewsTopics",
+      "text": "【堂本光一 第1子誕生を発表】\nhttps://news.yahoo.co.jp/pickup/6608171",
+      "likes": 1817,
+      "rts": 392,
+      "replies": 29,
+      "views": 308483,
+      "time": "2026-12-30T06:09:03Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138155256752361592",
+      "url": "https://x.com/livedoornews/status/2138155256752361592",
+      "handle": "livedoornews",
+      "text": "【祝】堂本光一、第1子誕生 2025年12月に結婚発表\nhttps://news.livedoor.com/article/detail/33187923/\n\nDOMOTOの堂本光一が30日、第1子が誕生したことを発表した。STARTO ENTERTAINMENTの公式サイトで伝えられた。堂本は2025年12月28日に結婚したことを報告していた。",
+      "likes": 2499,
+      "rts": 582,
+      "replies": 7,
+      "views": 159712,
+      "time": "2026-12-30T06:08:32Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138164432291377638",
+      "url": "https://x.com/official_jo1/status/2138164432291377638",
+      "handle": "official_jo1",
+      "text": "2026.12.30\n📸 TBS #年末ジャポン\n\n#與那城奨 #河野純喜 が出演させていただきました！\nありがとうございました！\n\n#JO1",
+      "likes": 2310,
+      "rts": 530,
+      "replies": 10,
+      "views": 29685,
+      "time": "2026-12-30T06:45:00Z",
+      "query": "ニュース"
+    }
+  ]
+}
