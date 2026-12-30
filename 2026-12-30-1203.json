@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T03:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138107603926540429",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138107603926540429",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "深澤ヒヨッてる？？ww\n#ヒロミのおせっ買い",
+      "likes": 1030,
+      "rts": 131,
+      "replies": 21,
+      "views": 25150,
+      "time": "2026-12-30T02:59:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138107308987285931",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138107308987285931",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "#爆買いスリー は深澤の影響で古着に興味がありますw\n#ヒロミのおせっ買い",
+      "likes": 1433,
+      "rts": 198,
+      "replies": 20,
+      "views": 29562,
+      "time": "2026-12-30T02:58:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138107213151678874",
+      "url": "https://x.com/Shikinagi_2434/status/2138107213151678874",
+      "handle": "Shikinagi_2434",
+      "text": "ほんとに2026年終わるんだねぇ",
+      "likes": 1008,
+      "rts": 155,
+      "replies": 30,
+      "views": 12486,
+      "time": "2026-12-30T02:57:38Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138107156776067265",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138107156776067265",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "昭和時代の羽振りの良さww\n#ヒロミのおせっ買い",
+      "likes": 1180,
+      "rts": 147,
+      "replies": 17,
+      "views": 28237,
+      "time": "2026-12-30T02:57:24Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138107016447209535",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138107016447209535",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "買い物ユニットwwww\n#ヒロミのおせっ買い",
+      "likes": 1263,
+      "rts": 155,
+      "replies": 20,
+      "views": 28410,
+      "time": "2026-12-30T02:56:51Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138106915863605475",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138106915863605475",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "早くも来た #爆買いスリー www\n#ヒロミのおせっ買い",
+      "likes": 1383,
+      "rts": 197,
+      "replies": 32,
+      "views": 29579,
+      "time": "2026-12-30T02:56:27Z",
+      "query": "エンタメ"
+    }
+  ]
+}
