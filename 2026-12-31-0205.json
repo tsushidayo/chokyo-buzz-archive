@@ -1,0 +1,52 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "年末",
+  "genres": [
+    "年末"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T17:06:36.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 3,
+  "posts": [
+    {
+      "id": "2138289621184450598",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2138289621184450598",
+      "handle": "MotokiOhmoriMGA",
+      "text": "史上初の四連覇、そしてBrand Newでのレコード大賞。\nありがとう💿🏆\n宝物になる経験をさせていただきました。\n\n音楽が好き。\n\n#日本レコード大賞",
+      "likes": 87996,
+      "rts": 14425,
+      "replies": 5197,
+      "views": 1057989,
+      "time": "2026-12-30T15:02:27Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138241460931797122",
+      "url": "https://x.com/D8L5d/status/2138241460931797122",
+      "handle": "D8L5d",
+      "text": "きた～‼️‼️‼️\nCORTIS（コルティス）のREDRED\n日本人アイドル終了のお知らせ\n #日本レコード大賞  #レコ大",
+      "likes": 22475,
+      "rts": 995,
+      "replies": 45,
+      "views": 1826010,
+      "time": "2026-12-30T11:51:05Z",
+      "query": "年末"
+    },
+    {
+      "id": "2136808542728491288",
+      "url": "https://x.com/Cho_KaguyaHime/status/2136808542728491288",
+      "handle": "Cho_KaguyaHime",
+      "text": "──────✩₊⁺⋆🥞⋆⁺₊✧──────\n\n   『#超かぐやメシ！』アニメ化決定！\n\n─────────────────\n\n映画『超かぐや姫！』スタッフが贈る\n“めでたし”のその先を描く物語🍽️",
+      "likes": 107616,
+      "rts": 33025,
+      "replies": 430,
+      "views": 4703218,
+      "time": "2026-12-26T12:57:11Z",
+      "query": "年末"
+    }
+  ]
+}
