@@ -1,0 +1,112 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "雑談",
+  "genres": [
+    "雑談"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T04:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 8,
+  "posts": [
+    {
+      "id": "2138112098702139879",
+      "url": "https://x.com/otonosekanade/status/2138112098702139879",
+      "handle": "otonosekanade",
+      "text": "仕事納めー！！！！！🌼＊🌈( ◜ω◝و(و 🌼＊🌈( ◜ω◝و(و 🌼",
+      "likes": 1774,
+      "rts": 162,
+      "replies": 201,
+      "views": 22969,
+      "time": "2026-12-30T03:17:03Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/",
+      "likes": 76589,
+      "rts": 10105,
+      "replies": 89,
+      "views": 1622546,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2138073702554300760",
+      "url": "https://x.com/TBS_awards/status/2138073702554300760",
+      "handle": "TBS_awards",
+      "text": "🏆・・・・・・🏆\n 本日生放送！！\n🏆・・・・・・🏆\n\n当日に向けてアーティストからの\nコメント動画を配信していきます📡\n\n「優秀作品賞」\n「作曲賞（ポップス部門）」\n「特別アルバム賞」を受賞した\n#MrsGREENAPPLE のみなさんが\n想いを届けてくれました💌\n\n『輝く！#日本レコード大賞 』\n12月30日ごご5時30分から生放送🏆✨\n\n#TBS",
+      "likes": 11940,
+      "rts": 2454,
+      "replies": 234,
+      "views": 177891,
+      "time": "2026-12-30T00:44:28Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2138107853210792008",
+      "url": "https://x.com/purin_sanrio/status/2138107853210792008",
+      "handle": "purin_sanrio",
+      "text": "寒い日だってだいじょうぶ。降り積もったキミとの思い出が、いつだってぼくたちの心をあったかくしてくれるんだ。",
+      "likes": 6468,
+      "rts": 1204,
+      "replies": 51,
+      "views": 72201,
+      "time": "2026-12-30T03:00:10Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2136045917665128570",
+      "url": "https://x.com/kooooona/status/2136045917665128570",
+      "handle": "kooooona",
+      "text": "誰だサンタクロースのこと元祖置き配って言ったやつは",
+      "likes": 143770,
+      "rts": 15671,
+      "replies": 68,
+      "views": 2715591,
+      "time": "2026-12-24T10:26:47Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2136990449776672895",
+      "url": "https://x.com/poke_times/status/2136990449776672895",
+      "handle": "poke_times",
+      "text": "年末の大掃除、はじめます。",
+      "likes": 90570,
+      "rts": 17558,
+      "replies": 144,
+      "views": 3097812,
+      "time": "2026-12-27T01:00:01Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2137094055419064435",
+      "url": "https://x.com/mga_410/status/2137094055419064435",
+      "handle": "mga_410",
+      "text": "VIVANTのテーマ曲かけながら大掃除めっちゃ捗るWWWWWWWWWWWW\n家族全員別班の雰囲気出しててしぬWWWWWWW目で合図すなWWWW",
+      "likes": 316162,
+      "rts": 17570,
+      "replies": 96,
+      "views": 8054511,
+      "time": "2026-12-27T07:51:42Z",
+      "query": "雑談"
+    },
+    {
+      "id": "2136703861175841194",
+      "url": "https://x.com/word_word12/status/2136703861175841194",
+      "handle": "word_word12",
+      "text": "母「すぐ取ってくるからレジ並んどいて」",
+      "likes": 304355,
+      "rts": 19496,
+      "replies": 135,
+      "views": 9001026,
+      "time": "2026-12-26T06:01:13Z",
+      "query": "雑談"
+    }
+  ]
+}
