@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T08:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135893987542311066",
+      "url": "https://x.com/BiaruDZ/status/2135893987542311066",
+      "handle": "BiaruDZ",
+      "text": "もうこんなアニメのオープニングは作られない。",
+      "likes": 5625,
+      "rts": 830,
+      "replies": 39,
+      "views": 217732,
+      "time": "2026-12-24T00:23:04Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2137770441049772042",
+      "url": "https://x.com/toruo__55/status/2137770441049772042",
+      "handle": "toruo__55",
+      "text": "個人的一度は見てほしい感動アニメ(-ω-ゞ⌒☆",
+      "likes": 1607,
+      "rts": 149,
+      "replies": 13,
+      "views": 65048,
+      "time": "2026-12-29T04:39:25Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136808542728491288",
+      "url": "https://x.com/Cho_KaguyaHime/status/2136808542728491288",
+      "handle": "Cho_KaguyaHime",
+      "text": "──────✩₊⁺⋆🥞⋆⁺₊✧──────\n\n   『#超かぐやメシ！』アニメ化決定！\n\n─────────────────\n\n映画『超かぐや姫！』スタッフが贈る\n“めでたし”のその先を描く物語🍽️",
+      "likes": 107512,
+      "rts": 33003,
+      "replies": 430,
+      "views": 4664505,
+      "time": "2026-12-26T12:57:11Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2134179014776651931",
+      "url": "https://x.com/animejujutsu/status/2134179014776651931",
+      "handle": "animejujutsu",
+      "text": "◤￣￣￣￣￣￣￣￣￣￣￣￣￣￣◥\n　TVアニメ『#呪術廻戦』第4期\n　　「#死滅回游 後編」PV第1弾\n　　　2027年10月放送決定!!\n◣＿＿＿＿＿＿＿＿＿＿＿＿＿＿◢\n\nオマエも噛み潰してみろ 不幸(おれ)をよ\n\nhttps://www.youtube.com/watch?v=p8uEJBTwXoc&feature=youtu.be",
+      "likes": 318851,
+      "rts": 90142,
+      "replies": 1185,
+      "views": 27520363,
+      "time": "2026-12-19T06:48:22Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136491134319051249",
+      "url": "https://x.com/toaru_project/status/2136491134319051249",
+      "handle": "toaru_project",
+      "text": "||◤￣￣￣￣￣￣￣￣￣￣￣￣￣\n　　シリーズ累計4,000万部突破\n　『#とある科学の超電磁砲F』\n　　　　　　最新映像解禁⚡️\n＿＿＿＿＿＿＿＿＿＿＿＿＿◢||\n　\nTVアニメ第4期制作進行中！\n越獄トライアル開始 ——\n　\nhttps://toaru-project.com/\n　\n原作 鎌池和馬＋冬川基\n#超電磁砲 #超電磁砲F #とある",
+      "likes": 45688,
+      "rts": 17500,
+      "replies": 254,
+      "views": 3293817,
+      "time": "2026-12-25T15:55:55Z",
+      "query": "アニメ"
+    }
+  ]
+}
