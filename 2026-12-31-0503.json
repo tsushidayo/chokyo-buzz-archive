@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "一般",
+  "genres": [
+    "一般"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T20:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2135951983916032251",
+      "url": "https://x.com/shinenn88/status/2135951983916032251",
+      "handle": "shinenn88",
+      "text": "彼女から国歌斉唱したいって言われてデカすぎる\n俺クソ愛国心強いねん、ほんまにお疲れ様\n日いづるどころの騒ぎでは無いよ",
+      "likes": 193123,
+      "rts": 11193,
+      "replies": 88,
+      "views": 2983933,
+      "time": "2026-12-24T04:13:31Z",
+      "query": "一般"
+    },
+    {
+      "id": "2137899603336822806",
+      "url": "https://x.com/nigaikaraiamai/status/2137899603336822806",
+      "handle": "nigaikaraiamai",
+      "text": "謹賀新年シュトーレン売ってた\nこれだから日本人は",
+      "likes": 65581,
+      "rts": 10874,
+      "replies": 166,
+      "views": 2059799,
+      "time": "2026-12-29T13:12:40Z",
+      "query": "一般"
+    },
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 110839,
+      "rts": 20755,
+      "replies": 3833,
+      "views": 5296030,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "一般"
+    },
+    {
+      "id": "2137148593882771492",
+      "url": "https://x.com/Mint_kawaii_bot/status/2137148593882771492",
+      "handle": "Mint_kawaii_bot",
+      "text": "ドカァァァァァ雪ィィィィィ！！！！！\n\nねぇ💢💢💢💢💢\n\n歩道バカ白く💢💢💢💢💢\n\n染められたからァ！！！！！\n\nハァ！！？！？💢💢💢💢💢",
+      "likes": 151806,
+      "rts": 28141,
+      "replies": 118,
+      "views": 3508587,
+      "time": "2026-12-27T11:28:25Z",
+      "query": "一般"
+    },
+    {
+      "id": "2138176354223018405",
+      "url": "https://x.com/co_r44/status/2138176354223018405",
+      "handle": "co_r44",
+      "text": "ハリーポッターの蛇が逃げる時にお礼言う場面、英語だと｢thanksss｣なのに日本語だと｢ありがとよ｣なのありえない。俺だったら絶対｢感シャ〜｣にするのに。",
+      "likes": 90841,
+      "rts": 5188,
+      "replies": 29,
+      "views": 2460229,
+      "time": "2026-12-30T07:32:22Z",
+      "query": "一般"
+    }
+  ]
+}
