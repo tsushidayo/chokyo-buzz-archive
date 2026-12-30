@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T23:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138397493293719633",
+      "url": "https://x.com/nino_honmono/status/2138397493293719633",
+      "handle": "nino_honmono",
+      "text": "皆ーおはよー",
+      "likes": 15984,
+      "rts": 786,
+      "replies": 1805,
+      "views": 132583,
+      "time": "2026-12-30T22:11:06Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138396734976106887",
+      "url": "https://x.com/sakuramiko35/status/2138396734976106887",
+      "handle": "sakuramiko35",
+      "text": "みんなおはよう！！！！！！！！！\n大晦日の朝だよ、みこはまだ歌っている🌄🌸\n#みこち250万人挑戦",
+      "likes": 4236,
+      "rts": 1318,
+      "replies": 294,
+      "views": 64478,
+      "time": "2026-12-30T22:08:05Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138226792209252801",
+      "url": "https://x.com/fv5b9x/status/2138226792209252801",
+      "handle": "fv5b9x",
+      "text": "たくさん描きました⚡️\n#今年描いた絵を振り返る",
+      "likes": 35916,
+      "rts": 4683,
+      "replies": 57,
+      "views": 662466,
+      "time": "2026-12-30T10:52:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/",
+      "likes": 88669,
+      "rts": 11464,
+      "replies": 107,
+      "views": 1841262,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138289006643212796",
+      "url": "https://x.com/milkshiyouze/status/2138289006643212796",
+      "handle": "milkshiyouze",
+      "text": "【TVer で⾕迎選し配信中】\nオリジナル⾕牛乳瓶型花瓶🥛💐\nプレゼントキャンペーン\n\n【応募⾕方法】\n①番組 X をフォロー\n\n②#ミルクしようぜ をつけて\nこの投稿を引⾕用ポスト\n\n③TVer お気に⾕入り登録↓\nhttps://tver.jp/series/srenbwciew\n\n④当選の⾕方に DM 連絡\n\n〆切は2027年1⾕月7⾕日 23:59まで",
+      "likes": 16682,
+      "rts": 2928,
+      "replies": 171,
+      "views": 406593,
+      "time": "2026-12-30T15:00:01Z",
+      "query": "エンタメ"
+    }
+  ]
+}
