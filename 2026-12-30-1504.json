@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "日常",
+  "genres": [
+    "日常"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T06:04:34.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138151002889236788",
+      "url": "https://x.com/6sixtones_tbs/status/2138151002889236788",
+      "handle": "6sixtones_tbs",
+      "text": "ー𝟔𝐒𝐢𝐱𝐓𝐎𝐍𝐄𝐒💎𝟐𝟎𝟐𝟕年放送決定ー\n\n開運プレゼントとご対面！\n\n第6弾は𝐓𝐕𝐞𝐫・𝐔-𝐍𝐄𝐗𝐓で配信中🔗\n⿻https://tver.jp/episodes/epoo6llo9z?utm_medium=share\n\n2027年の新ビジュアルもお楽しみに👀\n\n#シクスト #6SixTONES",
+      "likes": 3778,
+      "rts": 805,
+      "replies": 1,
+      "views": 25363,
+      "time": "2026-12-30T05:51:38Z",
+      "query": "日常"
+    },
+    {
+      "id": "2138130422899040745",
+      "url": "https://x.com/hikki_staff/status/2138130422899040745",
+      "handle": "hikki_staff",
+      "text": "おたのしみに💎",
+      "likes": 4296,
+      "rts": 556,
+      "replies": 8,
+      "views": 31535,
+      "time": "2026-12-30T04:29:52Z",
+      "query": "日常"
+    },
+    {
+      "id": "2138130004957663545",
+      "url": "https://x.com/chorinborin/status/2138130004957663545",
+      "handle": "chorinborin",
+      "text": "コリラックマの良さが世に広まってご機嫌ちょり\n #コリラックマ  #ぬいぐるみ",
+      "likes": 6405,
+      "rts": 573,
+      "replies": 4,
+      "views": 108976,
+      "time": "2026-12-30T04:28:12Z",
+      "query": "日常"
+    },
+    {
+      "id": "2138132806073200856",
+      "url": "https://x.com/ifmaroireisu/status/2138132806073200856",
+      "handle": "ifmaroireisu",
+      "text": "うわーーーーーーーー",
+      "likes": 1319,
+      "rts": 205,
+      "replies": 180,
+      "views": 10830,
+      "time": "2026-12-30T04:39:20Z",
+      "query": "日常"
+    },
+    {
+      "id": "2138083923980878213",
+      "url": "https://x.com/FM682/status/2138083923980878213",
+      "handle": "FM682",
+      "text": "夫がめっちゃ小さい声で「う〜、さむさむ、タキシードサム…」って言ってたのちゃんと聞こえてましたので…",
+      "likes": 20549,
+      "rts": 605,
+      "replies": 3,
+      "views": 198073,
+      "time": "2026-12-30T01:25:05Z",
+      "query": "日常"
+    },
+    {
+      "id": "2138148249274134724",
+      "url": "https://x.com/Senri_Ayumu/status/2138148249274134724",
+      "handle": "Senri_Ayumu",
+      "text": "今日でお別れなのだ。あたたかい青い家。",
+      "likes": 1154,
+      "rts": 74,
+      "replies": 28,
+      "views": 13841,
+      "time": "2026-12-30T05:40:42Z",
+      "query": "日常"
+    }
+  ]
+}
