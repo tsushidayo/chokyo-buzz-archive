@@ -1,0 +1,136 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "トレンド",
+  "genres": [
+    "トレンド"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-30T02:05:43.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 10,
+  "posts": [
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/",
+      "likes": 73649,
+      "rts": 9779,
+      "replies": 88,
+      "views": 1558277,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2138088458489106942",
+      "url": "https://x.com/Robuste_Facteur/status/2138088458489106942",
+      "handle": "Robuste_Facteur",
+      "text": "ロビュスト・ファクトゥールが起きました。",
+      "likes": 1268,
+      "rts": 140,
+      "replies": 123,
+      "views": 10338,
+      "time": "2026-12-30T01:43:06Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2138083309142036750",
+      "url": "https://x.com/natsuiromatsuri/status/2138083309142036750",
+      "handle": "natsuiromatsuri",
+      "text": "ごはんたべすぎてお腹破裂しそいてててて",
+      "likes": 1425,
+      "rts": 92,
+      "replies": 77,
+      "views": 25064,
+      "time": "2026-12-30T01:22:39Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2138044160464875881",
+      "url": "https://x.com/jrwest_HiroYama/status/2138044160464875881",
+      "handle": "jrwest_HiroYama",
+      "text": "12月30日7時45分現在： 運行管理システムトラブルが発生したため、糸崎駅～下関駅間で順次運転を見合わせます。なお、運転再開は運転再開見込みは状況確認中です。 ※岡山・福山地区・山陰地区の運行情報は『中国エリア』の岡山・福山地区・山陰地区から… #JR西日本 #山陽線 https://trafficinfo.westjr.co.jp/chugoku.html#7",
+      "likes": 1803,
+      "rts": 1127,
+      "replies": 16,
+      "views": 338677,
+      "time": "2026-12-29T22:47:05Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2138071570233151560",
+      "url": "https://x.com/uratasama/status/2138071570233151560",
+      "handle": "uratasama",
+      "text": "おはねむ💤\n\n今日もリハー！\nライブ近いので喉はちょいと休めますぜえ！！\n無理せず頑張るぞい！ボルゾイ！\n\nみんなも年末無理せずー！！！\n\nおはリプちょーーだい💚\n\n夜勤の方はお疲れ様だぜ\nおはす🐾",
+      "likes": 1349,
+      "rts": 198,
+      "replies": 459,
+      "views": 18882,
+      "time": "2026-12-30T00:36:00Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2135951983916032251",
+      "url": "https://x.com/shinenn88/status/2135951983916032251",
+      "handle": "shinenn88",
+      "text": "彼女から国歌斉唱したいって言われてデカすぎる\n俺クソ愛国心強いねん、ほんまにお疲れ様\n日いづるどころの騒ぎでは無いよ",
+      "likes": 193121,
+      "rts": 11191,
+      "replies": 88,
+      "views": 2979720,
+      "time": "2026-12-24T04:13:31Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2138047423566278981",
+      "url": "https://x.com/seims_official/status/2138047423566278981",
+      "handle": "seims_official",
+      "text": "12月30日(水)、今日が最終日です。\n【4週目 7日目】\n\nセイムスの年末“X”大抽選会、Nintendo Switch 2やデジタル値引き券200円分が毎週1,000名様に当たります✨本日23:59まで参加できます。\n\n①セイムス公式をフォロー\n②この投稿をリポスト\n③画像をタップして抽選▼",
+      "likes": 1700,
+      "rts": 8121,
+      "replies": 33,
+      "views": 52619,
+      "time": "2026-12-29T23:00:03Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2137898556996649335",
+      "url": "https://x.com/kota_yabu_hsj/status/2137898556996649335",
+      "handle": "kota_yabu_hsj",
+      "text": "みんなで最高の景色にしよう！！\n\n#JUMPスタジアム",
+      "likes": 26198,
+      "rts": 3660,
+      "replies": 290,
+      "views": 249702,
+      "time": "2026-12-29T13:08:30Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2135714264304488459",
+      "url": "https://x.com/ryo_001339/status/2135714264304488459",
+      "handle": "ryo_001339",
+      "text": "12/25 クリスマス←キリスト教\n12/31 除夜の鐘←仏教\n1/1 初詣←神道\n\nなんやねんこの国",
+      "likes": 195724,
+      "rts": 13458,
+      "replies": 321,
+      "views": 4307923,
+      "time": "2026-12-23T12:28:54Z",
+      "query": "トレンド"
+    },
+    {
+      "id": "2137883906930311456",
+      "url": "https://x.com/SpidermanMovieJ/status/2137883906930311456",
+      "handle": "SpidermanMovieJ",
+      "text": "＼🕸Let's show our love🤟／\n\n#MrsGREENAPPLE「Brand New」\n#日本レコード大賞 優秀作品賞\nおめでとうございます🎊\n\nデスティン・ダニエル・クレットン監督からお祝いの🤟が到着🔻\nみんなの🤟も、リプライ・引用で✨",
+      "likes": 13496,
+      "rts": 2361,
+      "replies": 157,
+      "views": 487484,
+      "time": "2026-12-29T12:10:18Z",
+      "query": "トレンド"
+    }
+  ]
+}
