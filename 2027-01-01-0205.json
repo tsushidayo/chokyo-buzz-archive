@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T17:05:56.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138652757515198684",
+      "url": "https://x.com/uni_mafumafu/status/2138652757515198684",
+      "handle": "uni_mafumafu",
+      "text": "あけましておめでとうございます(* _ _)🎍",
+      "likes": 23352,
+      "rts": 3264,
+      "replies": 1545,
+      "views": 169910,
+      "time": "2026-12-31T15:05:26Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138651524163334558",
+      "url": "https://x.com/H_KAGAMI2434/status/2138651524163334558",
+      "handle": "H_KAGAMI2434",
+      "text": "皆さま、あけましておめでとうございます！！",
+      "likes": 38368,
+      "rts": 5347,
+      "replies": 1027,
+      "views": 236681,
+      "time": "2026-12-31T15:00:32Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138654887936463328",
+      "url": "https://x.com/rai_173/status/2138654887936463328",
+      "handle": "rai_173",
+      "text": "あけましておめでとう𝘇𝘚𝘩𝘩𝘲 𝗙𝘞𝘰 𝘈𝘞𝘚𝘫🐑",
+      "likes": 32928,
+      "rts": 4714,
+      "replies": 824,
+      "views": 206738,
+      "time": "2026-12-31T15:13:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138630699196596582",
+      "url": "https://x.com/Lauren_iroas/status/2138630699196596582",
+      "handle": "Lauren_iroas",
+      "text": "配信おつありがとう！！\nよいお年をやで～～～～",
+      "likes": 29901,
+      "rts": 2961,
+      "replies": 788,
+      "views": 276835,
+      "time": "2026-12-31T13:37:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138641835715379301",
+      "url": "https://x.com/nhk_kouhaku/status/2138641835715379301",
+      "handle": "nhk_kouhaku",
+      "text": "🔴第77回 #NHK紅白⚪\n◤ 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐕𝐢𝐝𝐞𝐨 ◢\n\n⚪ M!LK ／ 好きすぎて滅！\n\nフルパフォーマンスはこちらから👇\nhttps://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?startOffset=10649&cid=khhk-x-20261231-lc-one-500\n\nNHKオンデマンドでも\n1月7日〜(木)配信します📡\n\n#MILK\n#紅白歌合戦",
+      "likes": 37331,
+      "rts": 7937,
+      "replies": 22,
+      "views": 530395,
+      "time": "2026-12-31T14:22:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
