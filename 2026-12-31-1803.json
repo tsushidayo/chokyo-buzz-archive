@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T09:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 119342,
+      "rts": 21678,
+      "replies": 4189,
+      "views": 8774501,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138528081182965914",
+      "url": "https://x.com/nhk_kouhaku/status/2138528081182965914",
+      "handle": "nhk_kouhaku",
+      "text": "🔴━━━━━━━━━📸\n   #紅白𝗟𝗼𝗼𝗸𝗨𝗽𝗣𝗵𝗼𝗹𝗼\n📸━━━━━━━━━⚪\n\n《#ピカチュウ》\n撮影中の様子をお届け🎬✨\n上からのピカチュウ 可愛すぎるだろ…\n\n完成した写真もお見逃しなく📸\n\n大みそかは #NHK紅白📺よる7:20！\n配信はこちらから👇\n🔗https://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?cid=khhk-x-lkupm-one-261231-26",
+      "likes": 12515,
+      "rts": 3169,
+      "replies": 21,
+      "views": 378690,
+      "time": "2026-12-31T06:50:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138226792209252801",
+      "url": "https://x.com/fv5b9x/status/2138226792209252801",
+      "handle": "fv5b9x",
+      "text": "たくさん描きました⚡\ufe0f\n#今年描いた絵を振り返る",
+      "likes": 62925,
+      "rts": 8098,
+      "replies": 92,
+      "views": 1195411,
+      "time": "2026-12-30T10:52:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138484234994188633",
+      "url": "https://x.com/mawarimithino/status/2138484234994188633",
+      "handle": "mawarimithino",
+      "text": "よいお年を。というポストにいいねを押すと、27になるようですよ。\nよいお年を！",
+      "likes": 64429,
+      "rts": 653,
+      "replies": 27,
+      "views": 982739,
+      "time": "2026-12-31T03:55:47Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138550313552695564",
+      "url": "https://x.com/shirakamifubuki/status/2138550313552695564",
+      "handle": "shirakamifubuki",
+      "text": "年末の風物詩ですな(^・ω・^§)ﾉ\n#除夜のケツ",
+      "likes": 4429,
+      "rts": 772,
+      "replies": 207,
+      "views": 98741,
+      "time": "2026-12-31T08:18:21Z",
+      "query": "エンタメ"
+    }
+  ]
+}
