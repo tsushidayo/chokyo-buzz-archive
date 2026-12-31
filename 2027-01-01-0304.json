@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T18:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138660581368614990",
+      "url": "https://x.com/startocountdown/status/2138660581368614990",
+      "handle": "startocountdown",
+      "text": "──────────.★..─\n⁡COUNTDOWN CONCERT\n🐴 2026-2027 🐏\nSTARTO to WORLD\n─..★.──────────\n\nご視聴ありがとうございました📺\n30周年のカウコンはお楽しみいただけましたか？\n\n🏷️#ネトフリでカウコン \nで感想をお聞かせください📣\n\n皆さんの1年が素敵なものになりますように...✨\n\n#STARTOtoWORLD",
+      "likes": 58109,
+      "rts": 7724,
+      "replies": 248,
+      "views": 647102,
+      "time": "2026-12-31T15:36:31Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138600912994377786",
+      "url": "https://x.com/nhk_kouhaku/status/2138600912994377786",
+      "handle": "nhk_kouhaku",
+      "text": "🔴第77回 #NHK紅白⚪\n◤ 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐕𝐢𝐝𝐞𝐨 ◢\n\n⭐️ #ちいかわ 紅白SPステージ\n『今日の日はさようなら』\n\nフルパフォーマンスはこちらから👇\nhttps://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?startOffset=2000&cid=khhk-x-20261231-lc-one-290\n\nNHKオンデマンドでも\n1月7日〜(木)配信します📡\n\n#紅白歌合戦",
+      "likes": 63682,
+      "rts": 14370,
+      "replies": 30,
+      "views": 1576921,
+      "time": "2026-12-31T11:39:25Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138647616170889632",
+      "url": "https://x.com/TETSUYA_STAFF/status/2138647616170889632",
+      "handle": "TETSUYA_STAFF",
+      "text": "NHK紅白歌合戦、ありがとうございました！\nなんと舞台裏でちいかわと遭遇…！\n記念写真を撮っていただきました✨\n\n最高の2026年の締めくくりになりました！\n#NHK紅白\n#紅白歌合戦\n#ちいかわ\n#tetsuya\n#LArcenCiel\n#ラルク",
+      "likes": 19028,
+      "rts": 4690,
+      "replies": 148,
+      "views": 271845,
+      "time": "2026-12-31T14:45:00Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138655610388512882",
+      "url": "https://x.com/NetflixJP/status/2138655610388512882",
+      "handle": "NetflixJP",
+      "text": "◤\n#ネトフリでカウコン\n年越しの瞬間をお届け！\n　　　　　　　　　　◢\n\n明けましておめでとうございます🐏\n\nカウコン30周年\nみんなで迎えた2027年\n\n今年もよろしくお願いします🎍\n┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n『COUNTDOWN CONCERT 2026-2027 STARTO to WORLD』\n🔴Netflix独占ライブ配信中！\nhttps://t.co/B4y47JYRfM\n┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n\n#STARTOtoWorld\n@startocountdown",
+      "likes": 16842,
+      "rts": 4009,
+      "replies": 14,
+      "views": 381242,
+      "time": "2026-12-31T15:16:46Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138661215014650290",
+      "url": "https://x.com/natsuiromatsuri/status/2138661215014650290",
+      "handle": "natsuiromatsuri",
+      "text": "あけましておめでとうございます！！\n\n2027年もよろしくね！",
+      "likes": 8393,
+      "rts": 1403,
+      "replies": 476,
+      "views": 92042,
+      "time": "2026-12-31T15:39:02Z",
+      "query": "エンタメ"
+    }
+  ]
+}
