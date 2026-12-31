@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "紅白",
+  "genres": [
+    "年末"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T10:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 119593,
+      "rts": 21699,
+      "replies": 4205,
+      "views": 8978925,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138545702426828865",
+      "url": "https://x.com/Pokemon_cojp/status/2138545702426828865",
+      "handle": "Pokemon_cojp",
+      "text": "第77回NHK紅白歌合戦は本日12月31日（木）19時20分から放送！\nポケモンたちが出演する「紅白ドリームエンタメショー」は21時40分ごろから放送予定だよ。\n『ポケットモンスター』シリーズのゲームサウンドをミックスした「ポケモンサウンドコレクション」もお楽しみに！\nhttps://www.nhk.or.jp/kouhaku/topics77/topics_261223-2.html",
+      "likes": 7827,
+      "rts": 2352,
+      "replies": 18,
+      "views": 305206,
+      "time": "2026-12-31T08:00:02Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138562053422162022",
+      "url": "https://x.com/gen_senden/status/2138562053422162022",
+      "handle": "gen_senden",
+      "text": "2026→2027 今年もありがとうございました！\nhttps://www.tiktok.com/@genhoshino_official/video/7725390214604148020\n\n#星野源 #Gen2026",
+      "likes": 15559,
+      "rts": 2534,
+      "replies": 109,
+      "views": 151342,
+      "time": "2026-12-31T09:05:00Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138528081182965914",
+      "url": "https://x.com/nhk_kouhaku/status/2138528081182965914",
+      "handle": "nhk_kouhaku",
+      "text": "🔴━━━━━━━━━📸\n   #紅白𝗟𝗼𝗼𝗨𝗨𝗽𝗟𝗵𝗼𝘁𝗼\n📸━━━━━━━━━⚪\n\n《#ピカチュウ》\n撮影中の様子をお届け🎬✨\n上からのピカチュウ 可愛すぎるだろ…\n\n完成した写真もお見逃しなく📸\n\n大みそかは #NHK紅白📺よる7:20！\n配信はこちらから👇\n🔗https://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?cid=khhk-x-lkupm-one-261231-26",
+      "likes": 16373,
+      "rts": 3995,
+      "replies": 29,
+      "views": 511571,
+      "time": "2026-12-31T06:50:01Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138568329858253015",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2138568329858253015",
+      "handle": "MotokiOhmoriMGA",
+      "text": "大晦日、いかがお過ごしですか。\n\n本日は紅白歌合戦❗️❕\nよろしくお願いします〜！\n\n#紅白歌合戦",
+      "likes": 29957,
+      "rts": 3522,
+      "replies": 1462,
+      "views": 189799,
+      "time": "2026-12-31T09:29:57Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138573282156888298",
+      "url": "https://x.com/MToriofficial/status/2138573282156888298",
+      "handle": "MToriofficial",
+      "text": "皆様、仕事など納めましたでしょうか。\n私は今年は31日まででございます。\n紅白！\n良いお年を！",
+      "likes": 2737,
+      "rts": 281,
+      "replies": 38,
+      "views": 20432,
+      "time": "2026-12-31T09:49:37Z",
+      "query": "紅白"
+    }
+  ]
+}
