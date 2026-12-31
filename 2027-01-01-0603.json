@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": [
+    "ゲーム"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T21:04:49.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138667091372953897",
+      "url": "https://x.com/AUTOMATONJapan/status/2138667091372953897",
+      "handle": "AUTOMATONJapan",
+      "text": "マルチ強盗FPS『PAYDAY 3』期間限定で無料配布中、Epic Gamesストアにて。定価3500円のゲーム\nhttps://automaton-media.com/articles/newsjp/20270101-488042/",
+      "likes": 3797,
+      "rts": 820,
+      "replies": 1,
+      "views": 399616,
+      "time": "2026-12-31T16:02:23Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137745447301079178",
+      "url": "https://x.com/famitsu/status/2137745447301079178",
+      "handle": "famitsu",
+      "text": "＼ 約60万円相当のゲーミングPCが当たる ／\n🎍年末年始プレゼントキャンペーン🎍\n\n🔥AMD Ryzen 7 9800X3D\n🔥NVIDIA GeForce RTX 5070 Ti 搭載\n① @famitsu をフォロー\n② https://www.famitsu.com/article/202612/96489\n③ #2027年遊びたいゲーム とゲームタイトルを書いてこの投稿を引用RP",
+      "likes": 18962,
+      "rts": 14243,
+      "replies": 2864,
+      "views": 2128318,
+      "time": "2026-12-29T03:00:06Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137317665001844983",
+      "url": "https://x.com/shikisai4/status/2137317665001844983",
+      "handle": "shikisai4",
+      "text": "無料体験版なのに同接19万9611人、Steam全体8位の格安航空会社ゲーム！\nhttps://pemo.jp/all-passengers-buckle-up/\n最大6人でパスポート確認、荷物積み、操縦、客室対応、翼の上での修理まで全部やる大騒ぎ。レビュー好評率42％・日本語未対応の注意点も正直に書いたよ。操縦席派？屋根修理派？",
+      "likes": 4548,
+      "rts": 501,
+      "replies": 6,
+      "views": 476852,
+      "time": "2026-12-27T22:40:15Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2138533142667673927",
+      "url": "https://x.com/tsukushi_game_/status/2138533142667673927",
+      "handle": "tsukushi_game_",
+      "text": "今年の未練を断ちましょう\n煩悩を捨て去る時が来た\n\nもう守らなくていい\n\nhttps://tsukushigame.com/sausage-rush/\n\n#年末ゲーム祭 #つくしゲーム #個人開発 #ゲーム開発",
+      "likes": 1114,
+      "rts": 101,
+      "replies": 10,
+      "views": 333316,
+      "time": "2026-12-31T07:10:07Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2138652314177359911",
+      "url": "https://x.com/Pocky_Sweets/status/2138652314177359911",
+      "handle": "Pocky_Sweets",
+      "text": "あけおめ！！！\n\n久しぶりすぎてゲームに誘いづらい友達がいる人、今がチャンスです。\n\n「あけおめ！今日ゲームしない？」\n\n断られたらもう一回年を越してください。",
+      "likes": 8311,
+      "rts": 967,
+      "replies": 264,
+      "views": 83678,
+      "time": "2026-12-31T15:03:40Z",
+      "query": "ゲーム"
+    }
+  ]
+}
