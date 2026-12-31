@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "紅白",
+  "genres": [
+    "紅白"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T11:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138582320638820543",
+      "url": "https://x.com/no_shachiku_no/status/2138582320638820543",
+      "handle": "no_shachiku_no",
+      "text": "アイドルが沢山いる中で堺雅人さんが最高のアイドルだった\n #NHK紅白",
+      "likes": 11961,
+      "rts": 1631,
+      "replies": 5,
+      "views": 148810,
+      "time": "2026-12-31T10:25:32Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138583043376070853",
+      "url": "https://x.com/Twitte_kun_/status/2138583043376070853",
+      "handle": "Twitte_kun_",
+      "text": "堺雅人のアイドル、アイドル達を無双してて笑った\nなんでも出来るんだな堺雅人さん\n\n#NHK紅白",
+      "likes": 15476,
+      "rts": 1668,
+      "replies": 10,
+      "views": 417237,
+      "time": "2026-12-31T10:28:25Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138584664927506562",
+      "url": "https://x.com/BfmOtp/status/2138584664927506562",
+      "handle": "BfmOtp",
+      "text": "堺雅人のアイドル完全に古美門研介ww\n\nキレキレやん。\n#NHK紅白 \n#紅白歌合戦",
+      "likes": 8691,
+      "rts": 789,
+      "replies": 5,
+      "views": 315174,
+      "time": "2026-12-31T10:34:51Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138568329858253015",
+      "url": "https://x.com/MotokiOhmoriMGA/status/2138568329858253015",
+      "handle": "MotokiOhmoriMGA",
+      "text": "大晦日、いかがお過ごしですか。\n\n本日は紅白歌合戦❗️❕\nよろしくお願いします〜！\n\n#紅白歌合戦",
+      "likes": 54386,
+      "rts": 5291,
+      "replies": 1816,
+      "views": 391803,
+      "time": "2026-12-31T09:29:57Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138580674596438370",
+      "url": "https://x.com/CUTIE_STREET_/status/2138580674596438370",
+      "handle": "CUTIE_STREET_",
+      "text": "#きゅーすと初紅白\n\nいってきます！！！！！！！！！！！！！！！！\n\n🧡💚💜❤️🩵💙💛💗",
+      "likes": 13849,
+      "rts": 2676,
+      "replies": 254,
+      "views": 160096,
+      "time": "2026-12-31T10:19:00Z",
+      "query": "紅白"
+    }
+  ]
+}
