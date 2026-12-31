@@ -1,0 +1,136 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "年末",
+  "genres": [
+    "年末"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T08:07:02.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 10,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 119058,
+      "rts": 21656,
+      "replies": 4175,
+      "views": 8537497,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138484234994188633",
+      "url": "https://x.com/mawarimithino/status/2138484234994188633",
+      "handle": "mawarimithino",
+      "text": "よいお年を。というポストにいいねを押すと、27になるようですよ。\nよいお年を！",
+      "likes": 48981,
+      "rts": 472,
+      "replies": 23,
+      "views": 668300,
+      "time": "2026-12-31T03:55:47Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138433352256680113",
+      "url": "https://x.com/python_academia/status/2138433352256680113",
+      "handle": "python_academia",
+      "text": "2026年に起きたAIのやらかし",
+      "likes": 6239,
+      "rts": 704,
+      "replies": 53,
+      "views": 1156635,
+      "time": "2026-12-31T00:33:36Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138517205843341677",
+      "url": "https://x.com/HILTON_MANIA/status/2138517205843341677",
+      "handle": "HILTON_MANIA",
+      "text": "【速報】\n本日、ヒルトン東京お台場でオペレーション統括部長のお方からご挨拶があり、今SNSで話題になっているこの件について、お詫びのお言葉を頂きました。\nエグゼクティブラウンジでスイート宿泊者向けにシャンパンと共に提供しているこちらのお通し、本日から4人前から2人前になります。",
+      "likes": 5208,
+      "rts": 566,
+      "replies": 79,
+      "views": 1048242,
+      "time": "2026-12-31T06:06:48Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138536135085506786",
+      "url": "https://x.com/TAKAYUKISUZUI/status/2138536135085506786",
+      "handle": "TAKAYUKISUZUI",
+      "text": "ではでは、みなさま良いお年を！",
+      "likes": 3166,
+      "rts": 215,
+      "replies": 62,
+      "views": 28278,
+      "time": "2026-12-31T07:22:01Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138530879089873223",
+      "url": "https://x.com/tsumtechnophere/status/2138530879089873223",
+      "handle": "tsumtechnophere",
+      "text": "ついに三が日セレボのラインナップが確定‼️\nやっぱり三が日はめっちゃ豪華ですね✨\nちょっと2日目が弱めかな？\nみなさんは何日を本命にしますか？？\nこちらで投票できるのでぜひお願いします💪\n\nhttps://game.technophere.com/tsumtsum/sannganiti-2027-matome/\n\n#ツムツム #三が日セレボ",
+      "likes": 1521,
+      "rts": 171,
+      "replies": 35,
+      "views": 154248,
+      "time": "2026-12-31T07:01:08Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138518608850690407",
+      "url": "https://x.com/avashaka/status/2138518608850690407",
+      "handle": "avashaka",
+      "text": "メリークリスマス今年も一年ありがとうございましたVCR警察楽しかったお疲れ様です来年もよろしくお願いします",
+      "likes": 10911,
+      "rts": 378,
+      "replies": 65,
+      "views": 160160,
+      "time": "2026-12-31T06:12:22Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138468850601742825",
+      "url": "https://x.com/Yuppi20020503/status/2138468850601742825",
+      "handle": "Yuppi20020503",
+      "text": "【大朗報】\n2026年大晦日、曽野舜太さんの個人動画にて玖門宗馬さんが登場\n #lm曽野舜太",
+      "likes": 10265,
+      "rts": 1773,
+      "replies": 6,
+      "views": 279228,
+      "time": "2026-12-31T02:54:39Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138241460931797122",
+      "url": "https://x.com/D8L5d/status/2138241460931797122",
+      "handle": "D8L5d",
+      "text": "きた～‼️‼️‼️\nCORTIS（コルティス）のREDRED\n日本人アイドル終了のお知らせ\n #日本レコード大賞  #レコ大",
+      "likes": 34490,
+      "rts": 1600,
+      "replies": 74,
+      "views": 3539182,
+      "time": "2026-12-30T11:51:05Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138544744854851739",
+      "url": "https://x.com/official__INI/status/2138544744854851739",
+      "handle": "official__INI",
+      "text": "[📸]\n\nMINI集合〜！INIとこたつでまったり大晦日！\n🔗https://www.youtube.com/watch?v=ESuX8knRv7s&feature=youtu.be\n\nありがとうございました！\n\nお正月もINIと一緒に過ごしましょう🎍\n\n#INI #年末年始もINIと",
+      "likes": 4110,
+      "rts": 925,
+      "replies": 29,
+      "views": 40498,
+      "time": "2026-12-31T07:56:14Z",
+      "query": "年末"
+    }
+  ]
+}
