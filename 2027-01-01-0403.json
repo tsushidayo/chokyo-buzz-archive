@@ -1,1 +1,76 @@
-PLACEHOLDER
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T19:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138690326357499966",
+      "url": "https://x.com/super_beaver/status/2138690326357499966",
+      "handle": "super_beaver",
+      "text": "『 #CDTVライブライブ 年越しカウントダウンFes.2026→2027』\n\n＝＝＝\n\n「#クライマックス」\n🎞▶︎ https://www.youtube.com/watch?si=1obTsnZcPcKD1u3I&v=HSBpUhff51o&feature=youtu.be\n\n披露させて頂きました！！◎\n\n＝＝＝\n\nテレビ朝日系TVアニメ\n『#あかね喋』第2期\nOP＆ED主題歌担当決定！\n\nSG『#魅せられてしまった』\n2月24日(水)リリース！\n▶︎ https://t.co/PZNozlL73q\n\n(^•ω•^)〃 { 2027年も #SUPERBEAVER を宜しくお願い致します！！",
+      "likes": 2526,
+      "rts": 231,
+      "replies": 43,
+      "views": 34508,
+      "time": "2026-12-31T17:34:43Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138675908991136149",
+      "url": "https://x.com/dengekionline/status/2138675908991136149",
+      "handle": "dengekionline",
+      "text": "『らき☆すた』アニメ化からもう20年…！記念企画が進行中！\nhttps://dengekionline.com/article/202701/99012\n\n『もってけ！セーラーふく』から20年経つなんて信じられません…！\nこなたたちとどんな形で再会できるのか、続報が待ち遠しいです✨",
+      "likes": 219,
+      "rts": 84,
+      "replies": 0,
+      "views": 11703,
+      "time": "2026-12-31T16:37:26Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138671556582879560",
+      "url": "https://x.com/watch_UNEXT_A/status/2138671556582879560",
+      "handle": "watch_UNEXT_A",
+      "text": "アニメ『カリスマ』特別映像\nU-NEXTにて限定配信START！\nhttps://video.unext.jp/title/SID0328180?cid=D32256&rid=SID0328180&adid=XXX&utm_source=twitter&utm_medium=social&utm_campaign=tweet_title_anime_newanime_winter_2027&utm_content=SID0328180\n\n先行上映会 ちょっと先に覗いてみない？ \n第2部舞台挨拶&アニメ第1話冒頭\n\nTVアニメ先行上映会第2部でお届けした\nカリスマたちの舞台挨拶映像をお届け。\n企画あり、笑いあり――\n第1話の冒頭映像もちょっとだけ覗いてみない？\n\n本編の配信もお楽しみに！\n@charisma__house #カリアニ #UNEXTでアニ活",
+      "likes": 380,
+      "rts": 110,
+      "replies": 0,
+      "views": 20232,
+      "time": "2026-12-31T16:20:08Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138667423620579577",
+      "url": "https://x.com/cg_orange_inc/status/2138667423620579577",
+      "handle": "cg_orange_inc",
+      "text": "🎍 HAPPY NEW YEAR 2027 🍊\n\n2027年、最初の1フレーム。\n\n昨年もオレンジの作品を応援していただき、ありがとうございました。\n\n皆さまと新しい物語を分かち合える日を楽しみに。2027年もオレンジはアニメを作り続けます！\n\n本年もよろしくお願いいたします！",
+      "likes": 1884,
+      "rts": 586,
+      "replies": 2,
+      "views": 31344,
+      "time": "2026-12-31T16:03:42Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138665395901124767",
+      "url": "https://x.com/LuckyStar_20th/status/2138665395901124767",
+      "handle": "LuckyStar_20th",
+      "text": "あけましておめでとうございます！\n2027年もよろしくお願いいたします🌟\n\n今年も鷲宮神社に描きおろしの絵馬をかけさせていただきました\nアニメ20周年もよろしくお願いします！",
+      "likes": 3936,
+      "rts": 897,
+      "replies": 14,
+      "views": 36800,
+      "time": "2026-12-31T15:55:39Z",
+      "query": "アニメ"
+    }
+  ]
+}
