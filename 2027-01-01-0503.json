@@ -1,0 +1,64 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "音楽",
+  "genres": [
+    "音楽"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T20:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 4,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 121084,
+      "rts": 21803,
+      "replies": 4223,
+      "views": 11307913,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138607761978192018",
+      "url": "https://x.com/nhk_kouhaku/status/2138607761978192018",
+      "handle": "nhk_kouhaku",
+      "text": "🔴第77回 #NHK紅白⚪\n◤ 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐕𝐢𝐝𝐞𝐨 ◢\n\n🔴 ＝LOVE ／ とくべチュ、して\n\nフルパフォーマンスはこちらから👇\nhttps://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?startOffset=4274&cid=khhk-x-20261231-lc-one-345\n\nNHKオンデマンドでも\n1月7日〜(木)配信します📡\n\n#イコラブ\n#紅白歌合戦",
+      "likes": 45210,
+      "rts": 9294,
+      "replies": 61,
+      "views": 1120912,
+      "time": "2026-12-31T12:06:38Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138600912994377786",
+      "url": "https://x.com/nhk_kouhaku/status/2138600912994377786",
+      "handle": "nhk_kouhaku",
+      "text": "🔴第77回 #NHK紅白⚪\n◤ 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐕𝐢𝐝𝐞𝐨 ◢\n\n⭐️ #ちいかわ 紅白SPステージ\n『今日の日はさようなら』\n\nフルパフォーマンスはこちらから👇\nhttps://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?startOffset=2000&cid=khhk-x-20261231-lc-one-290\n\nNHKオンデマンドでも\n1月7日〜(木)配信します📡\n\n#紅白歌合戦",
+      "likes": 65132,
+      "rts": 14667,
+      "replies": 32,
+      "views": 1622583,
+      "time": "2026-12-31T11:39:25Z",
+      "query": "音楽"
+    },
+    {
+      "id": "2138651467569664363",
+      "url": "https://x.com/remaining_days/status/2138651467569664363",
+      "handle": "remaining_days",
+      "text": "2027年1月1日になりました。今年は残り365日です。あと100.0%です。",
+      "likes": 19069,
+      "rts": 4016,
+      "replies": 50,
+      "views": 310523,
+      "time": "2026-12-31T15:00:18Z",
+      "query": "音楽"
+    }
+  ]
+}
