@@ -1,0 +1,40 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": [
+    "アニメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T15:10:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 2,
+  "posts": [
+    {
+      "id": "2138651871539843428",
+      "url": "https://x.com/kurobasanime/status/2138651871539843428",
+      "handle": "kurobasanime",
+      "text": "【2027年】\n\nあけましておめでとうございます🎍\n\n本年もアニメ「黒子のバスケ」をよろしくお願いいたします！\n\n#kurobas  #黒子のバスケ",
+      "likes": 1049,
+      "rts": 361,
+      "replies": 0,
+      "views": 10837,
+      "time": "2026-12-31T15:01:55Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138651680619270258",
+      "url": "https://x.com/khreborn_anime/status/2138651680619270258",
+      "handle": "khreborn_anime",
+      "text": "死ぬ気の炎は 消えない———\n\nあけましておめでとうございます!!!\nTVアニメ『家庭教師ヒットマンREBORN!』\n2027年もよろしくお願いいたします🔥\n\nhttps://www.youtube.com/watch?v=-uqLbcCgKdo&feature=youtu.be\n\n#リボーン #REBORN",
+      "likes": 2846,
+      "rts": 693,
+      "replies": 3,
+      "views": 36761,
+      "time": "2026-12-31T15:01:09Z",
+      "query": "アニメ"
+    }
+  ]
+}
