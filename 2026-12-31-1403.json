@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "年末",
+  "genres": [
+    "年末"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T05:03:58.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138470448585232425",
+      "url": "https://x.com/YouTubeJapan/status/2138470448585232425",
+      "handle": "YouTubeJapan",
+      "text": "今年も残りわずかなので、「 2026 年の最推し」を見せてください！",
+      "likes": 7379,
+      "rts": 1190,
+      "replies": 2139,
+      "views": 490860,
+      "time": "2026-12-31T03:01:00Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 117947,
+      "rts": 21556,
+      "replies": 4114,
+      "views": 7615888,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138430422614954056",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138430422614954056",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "おおぉぉぉぉお大晦日ぁぁぁああぁああああ！！！！！",
+      "likes": 50372,
+      "rts": 3591,
+      "replies": 756,
+      "views": 376041,
+      "time": "2026-12-31T00:21:57Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138494113276444866",
+      "url": "https://x.com/nhk_kouhaku/status/2138494113276444866",
+      "handle": "nhk_kouhaku",
+      "text": "🔴━━━━━━━━━📸\n   #紅白𝗟𝗼𝗼𝗨𝗨𝗽𝗛𝗵𝗼𝘁𝗼\n📸━━━━━━━━━⚪\n\n《 #KingandPrince 》\n撮影中の様子をお届け🎬✨\n「Theater ～紅白SPバンドVer.～」の意気込みも！\n\n完成した写真もお見逃しなく👑\n\n大みそかは #NHK紅白📺よる7:20！\n配信はこちらから👇\n🔗https://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?cid=khhk-x-lkupm-one-261231-18",
+      "likes": 3356,
+      "rts": 1138,
+      "replies": 41,
+      "views": 45245,
+      "time": "2026-12-31T04:35:02Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138484525672145220",
+      "url": "https://x.com/nico_nico_news/status/2138484525672145220",
+      "handle": "nico_nico_news",
+      "text": "【速報】年末ジャンボ宝くじ 1等（7億円）の抽選結果\n\n1等（7億円）\n100組 180155\n└1等の前後賞（1億5,000万円）\n└1等の組違い賞（10万）\n\n▶ライブ配信\nhttps://www.youtube.com/live/WU0CrQ1xJA8\n\n#年末ジャンボ #宝くじ #大晦日 #大みそか",
+      "likes": 203,
+      "rts": 51,
+      "replies": 2,
+      "views": 78954,
+      "time": "2026-12-31T03:56:56Z",
+      "query": "年末"
+    },
+    {
+      "id": "2138226792209252801",
+      "url": "https://x.com/fv5b9x/status/2138226792209252801",
+      "handle": "fv5b9x",
+      "text": "たくさん描きました⚡️\n#今年描いた絵を振り返る",
+      "likes": 54568,
+      "rts": 7130,
+      "replies": 79,
+      "views": 1026160,
+      "time": "2026-12-30T10:52:48Z",
+      "query": "年末"
+    }
+  ]
+}
