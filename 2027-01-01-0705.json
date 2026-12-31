@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "新年",
+  "genres": [
+    "新年"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T22:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138651794788262226",
+      "url": "https://x.com/darumaisgod/status/2138651794788262226",
+      "handle": "darumaisgod",
+      "text": "あけおめ！！！！！！",
+      "likes": 150907,
+      "rts": 16941,
+      "replies": 3341,
+      "views": 1280855,
+      "time": "2026-12-31T15:01:36Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138661215014650290",
+      "url": "https://x.com/natsuiromatsuri/status/2138661215014650290",
+      "handle": "natsuiromatsuri",
+      "text": "あけましておめでとうございます！！\n\n2027年もよろしくね！",
+      "likes": 10037,
+      "rts": 1618,
+      "replies": 539,
+      "views": 114280,
+      "time": "2026-12-31T15:39:02Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138607761978192018",
+      "url": "https://x.com/nhk_kouhaku/status/2138607761978192018",
+      "handle": "nhk_kouhaku",
+      "text": "🔴第77回 #NHK紅白⚪\n◤ 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐕𝐢𝐝𝐞𝐨 ◥\n\n🔴 ＝LOVE ／ とくべチュ、して\n\nフルパフォーマンスはこちらから👇\nhttps://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?startOffset=4274&cid=khhk-x-20261231-lc-one-345\n\nNHKオンデマンドでも\n1月7日〜(木)配信します📡\n\n#イコラブ\n#紅白歌合戦",
+      "likes": 45686,
+      "rts": 9372,
+      "replies": 61,
+      "views": 1144942,
+      "time": "2026-12-31T12:06:38Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138652544633368620",
+      "url": "https://x.com/oO0Eve0Oo/status/2138652544633368620",
+      "handle": "oO0Eve0Oo",
+      "text": "あけおめ🐏",
+      "likes": 45014,
+      "rts": 6321,
+      "replies": 1436,
+      "views": 307272,
+      "time": "2026-12-31T15:04:35Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 121139,
+      "rts": 21806,
+      "replies": 4225,
+      "views": 11366158,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "新年"
+    }
+  ]
+}
