@@ -1,0 +1,78 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "紅白",
+  "genres": [
+    "紅白",
+    "大晦日"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T02:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138258804567605355",
+      "url": "https://x.com/nhk_kouhaku/status/2138258804567605355",
+      "handle": "nhk_kouhaku",
+      "text": "🔴大みそかは #NHK紅白 よる7:20⚪\n \n||◤　　　　　　　 ◥||\n   タイムテーブル公開\n||◣　　　　　　　 ◢||\n \nいよいよ あす\nよる7:20〜放送⚡\n \n1年を締めくくる特別な日✨\n時代も世代もこえて\nみんなで音楽を楽しもう❣\n \n紅白の最新情報はこちらから👇\n🔗https://www.nhk.or.jp/kouhaku/?cid=khhk-x-taimet-khhk-261230-01\n \n#紅白歌合戦",
+      "likes": 120162,
+      "rts": 23949,
+      "replies": 151,
+      "views": 5891289,
+      "time": "2026-12-30T13:00:00Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138430422614954056",
+      "url": "https://x.com/SAK_SAK_SAKUMA/status/2138430422614954056",
+      "handle": "SAK_SAK_SAKUMA",
+      "text": "おおぉぉぉぉお大晦日ぁぁぁああぁああああ！！！！！",
+      "likes": 29158,
+      "rts": 2372,
+      "replies": 607,
+      "views": 205263,
+      "time": "2026-12-31T00:21:57Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138426165920666095",
+      "url": "https://x.com/nhk_kouhaku/status/2138426165920666095",
+      "handle": "nhk_kouhaku",
+      "text": "🔴━━━━━━━━━📸\n   #紅白𝗟𝗼𝗼𝗸𝗨𝗽𝗣𝗵𝗼𝗼▫\n
+《 #BEFIRST 》\n撮影中の様子をお届け🎬✨\n紙吹雪を飛ばしてくれたメンバーは…🐬\n\n完成した写真もお見逃しなく📸\n\n大みそかは #NHK紅白📺よる7:20！\n配信はこちらから👇\n🔗https://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?cid=khhk-x-lkupm-one-261231-01\n\n #紅白リハ",
+      "likes": 10345,
+      "rts": 2734,
+      "replies": 40,
+      "views": 148259,
+      "time": "2026-12-31T00:05:02Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138259136899105162",
+      "url": "https://x.com/andTEAM_members/status/2138259136899105162",
+      "handle": "andTEAM_members",
+      "text": "第68回 輝く！日本レコード大賞 ✨\n\nありがとうございました👏\n\n明日の紅白まで全力で頑張ります☺️ \n\n#日本レコード大賞\n#andTEAM #エンティーム #K",
+      "likes": 23192,
+      "rts": 3068,
+      "replies": 224,
+      "views": 259448,
+      "time": "2026-12-30T13:01:19Z",
+      "query": "紅白"
+    },
+    {
+      "id": "2138448814939963477",
+      "url": "https://x.com/nhk_kouhaku/status/2138448814939963477",
+      "handle": "nhk_kouhaku",
+      "text": "🔴━━━━━━━━━📸\n   #紅白𝗟𝗼𝗼𝗸𝗨𝗽𝗣𝗵𝗼𝗼▫\n\n《 #andTEAM 》\n撮影中の様子をお届け🎬✨\n1年ぶりのるっくあっぷボックスにテンション⤴\ufe0f\n\n完成した写真もお見逃しなく📸\n\n大みそかは #NHK紅白📺よる7:20！\n配信はこちらから👇\n🔗https://www.web.nhk/tv/pl/series-tep-PYMK55V1PN/ep/P24MWMWQJC?cid=khhk-x-lkupm-one-261231-07",
+      "likes": 1906,
+      "rts": 631,
+      "replies": 13,
+      "views": 37738,
+      "time": "2026-12-31T01:35:02Z",
+      "query": "紅白"
+    }
+  ]
+}
