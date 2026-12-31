@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": ["エンタメ"],
+  "period": "28d",
+  "collectedAt": "2026-12-31T06:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 118447,
+      "rts": 21600,
+      "replies": 4142,
+      "views": 7899126,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138226792209252801",
+      "url": "https://x.com/fv5b9x/status/2138226792209252801",
+      "handle": "fv5b9x",
+      "text": "たくさん描きました⚡️\n#今年描いた絵を振り返る",
+      "likes": 57691,
+      "rts": 7486,
+      "replies": 86,
+      "views": 1085234,
+      "time": "2026-12-30T10:52:48Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138515502498812399",
+      "url": "https://x.com/sakurazaka46/status/2138515502498812399",
+      "handle": "sakurazaka46",
+      "text": "Buddiesのみなさんのおかげで\n2026年も最高の年にすることができました🐴✨\n\n　／\n🗣️ ありがとうございました!!!🌸(大声)\n　＼\n\nどうぞ良いお年をお迎えください🎍\n#櫻坂46_26to27",
+      "likes": 2982,
+      "rts": 1036,
+      "replies": 22,
+      "views": 24494,
+      "time": "2026-12-31T06:00:02Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2137696426654363906",
+      "url": "https://x.com/parallel_1231/status/2137696426654363906",
+      "handle": "parallel_1231",
+      "text": "#ファムFA\n\\ダーリン!豚骨でいいー?/",
+      "likes": 88943,
+      "rts": 11508,
+      "replies": 108,
+      "views": 1857353,
+      "time": "2026-12-28T23:45:19Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138514912456605764",
+      "url": "https://x.com/reissuerecords/status/2138514912456605764",
+      "handle": "reissuerecords",
+      "text": "━━━━━━━━\n米津玄師「orion」\n━━━━━━━━\n『3月のライオン』エンディングテーマ\n「orion」のMusic Videoが2億回再生を突破しました✨\n\nたくさんご覧いただき、ありがとうございます\n\nhttps://www.youtube.com/watch?v=lzAyrgSqeeE&feature=youtu.be\n\n#米津玄師 #orion",
+      "likes": 3132,
+      "rts": 691,
+      "replies": 106,
+      "views": 24503,
+      "time": "2026-12-31T05:57:41Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138510090223386960",
+      "url": "https://x.com/kazamairohach/status/2138510090223386960",
+      "handle": "kazamairohach",
+      "text": "控え室でクッキー配ってるわＹ‼️",
+      "likes": 3505,
+      "rts": 534,
+      "replies": 192,
+      "views": 36266,
+      "time": "2026-12-31T05:38:31Z",
+      "query": "エンタメ"
+    }
+  ]
+}
