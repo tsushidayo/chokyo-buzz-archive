@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T13:11:06.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2138584664927506562",
+      "url": "https://x.com/BfmOtp/status/2138584664927506562",
+      "handle": "BfmOtp",
+      "text": "堺雅人のアイドル完全に古美門研介ww\n\nキレキレやん。\n#NHK紅白 \n#紅白歌合戦",
+      "likes": 119309,
+      "rts": 10416,
+      "replies": 113,
+      "views": 4314785,
+      "time": "2026-12-31T10:34:51Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138609893229945307",
+      "url": "https://x.com/hakuikoyori/status/2138609893229945307",
+      "handle": "hakuikoyori",
+      "text": "芸能界の筋肉自慢集まるのアツいwwwwwwwwwwwwww\n心くん今筋肉なの！？？？？？\n#NHK紅白",
+      "likes": 2243,
+      "rts": 200,
+      "replies": 56,
+      "views": 66452,
+      "time": "2026-12-31T12:15:06Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138609085436268989",
+      "url": "https://x.com/sorehatigauy/status/2138609085436268989",
+      "handle": "sorehatigauy",
+      "text": "『コーヒが飲めません』\n\nデビュー曲最高wwwwwwwwwwwww\n\n#MILK大晦日も元気に行くぞ #MILK",
+      "likes": 35604,
+      "rts": 2425,
+      "replies": 7,
+      "views": 438672,
+      "time": "2026-12-31T12:11:54Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138584955571822815",
+      "url": "https://x.com/NA_NANA0501/status/2138584955571822815",
+      "handle": "NA_NANA0501",
+      "text": "これは大晦日の別班任務をする堺雅人\n\n #NHK紅白  #アイドル",
+      "likes": 31660,
+      "rts": 3030,
+      "replies": 4,
+      "views": 426223,
+      "time": "2026-12-31T10:36:01Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2138601146839437674",
+      "url": "https://x.com/BfmOtp/status/2138601146839437674",
+      "handle": "BfmOtp",
+      "text": "シンクロニシティ\n堺雅人さん(古美門研介)アングルver\n\nもう堺雅人が優勝でいいだろ。\n#NHK紅白\n#紅白歌合戦",
+      "likes": 30506,
+      "rts": 2418,
+      "replies": 21,
+      "views": 850841,
+      "time": "2026-12-31T11:40:21Z",
+      "query": "エンタメ"
+    }
+  ]
+}
