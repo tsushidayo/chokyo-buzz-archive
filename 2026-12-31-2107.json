@@ -1,0 +1,88 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "年越し",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2026-12-31T12:07:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138606286052942029",
+      "url": "https://x.com/nhk_kouhaku/status/2138606286052942029",
+      "handle": "nhk_kouhaku",
+      "text": "🔴 第77回 #NHK紅白 ⚪️\n\n⏭後半 トップバッターは…\n\n⚪️ #EBiDAN ／ Yes！東京 ～全10組 大集合SP～\n\n#紅白歌合戦 を好きなところから見られる👀\nチャプターリストはこちらから👇\nhttps://www.nhk.or.jp/kouhaku/chapterlist77/?cid=khhk-x-jikkyo-panelp-chapterlist-261231-25\n\n紅白だけの特別バージョン🦐💃",
+      "likes": 12366,
+      "rts": 3568,
+      "replies": 7,
+      "views": 113474,
+      "time": "2026-12-31T12:00:46Z",
+      "query": "年越し"
+    },
+    {
+      "id": "2138606219699089601",
+      "url": "https://x.com/sixfonia_info/status/2138606219699089601",
+      "handle": "sixfonia_info",
+      "text": "◆年越しのお知らせ◆\n\nま も な く 開 始 い た し ま す 。\n\n【 https://www.youtube.com/live/UumOZ40BsHY 】\n\n#シクフォニ",
+      "likes": 1453,
+      "rts": 637,
+      "replies": 81,
+      "views": 16883,
+      "time": "2026-12-31T12:00:30Z",
+      "query": "年越し"
+    },
+    {
+      "id": "2138606388905672722",
+      "url": "https://x.com/mazzel_official/status/2138606388905672722",
+      "handle": "mazzel_official",
+      "text": "[ TV📺 ] #MAZZEL_Media\n\n本日12/31(水) 23:45-29:00\nTBS「CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027」\n@TBSCDTV \n\n#MAZZEL 生出演\n\nhttps://www.tbs.co.jp/cdtv_livelive/\n\n#CDTVライブライブ",
+      "likes": 2324,
+      "rts": 318,
+      "replies": 2,
+      "views": 23788,
+      "time": "2026-12-31T12:01:11Z",
+      "query": "年越し"
+    },
+    {
+      "id": "2138606134722469914",
+      "url": "https://x.com/hapidanbui/status/2138606134722469914",
+      "handle": "hapidanbui",
+      "text": "みんな「いっしょに年越ししよ〜♪ 今年もみんなと過ごせて楽しかった！来年もたくさん思い出つくろうね〜！」",
+      "likes": 2182,
+      "rts": 502,
+      "replies": 18,
+      "views": 21063,
+      "time": "2026-12-31T12:00:10Z",
+      "query": "年越し"
+    },
+    {
+      "id": "2138606390851559595",
+      "url": "https://x.com/KO1KEYZofficial/status/2138606390851559595",
+      "handle": "KO1KEYZofficial",
+      "text": "[🎥]\n\n[EP.8] KO1! KO1! KO1KEYZ\n2026年を振り返ろう！\n🔗https://www.youtube.com/watch?v=4LnrF6vIhw4&feature=youtu.be\n\n2026年ラスト #KO1KO1KO1KEYZ 🤟⸝⋆\n\n9月の配信開始から\n初めてのバラエティやロケなど\nさまざまなことにチャレンジした12人🔑\n\n2027年も皆さんの“木曜日”が\nちょっぴり特別なものになるように\n12人の笑顔をお届けします💌･:*+\n\n来年もお楽しみに！\n\n🍀⚾️🏃‍♂️🌟⚽️🐉🥔⚡️🍎🍰🎀🚀\n\n#KO1KEYZ\n#コイキーズ #코이키즈",
+      "likes": 1203,
+      "rts": 278,
+      "replies": 3,
+      "views": 25916,
+      "time": "2026-12-31T12:01:11Z",
+      "query": "年越し"
+    },
+    {
+      "id": "2138606122961682816",
+      "url": "https://x.com/LArc_official/status/2138606122961682816",
+      "handle": "LArc_official",
+      "text": "🔴⚪️まもなく「第77回 NHK紅白歌合戦」に出場🔴⚪️\n\n#ラルク は 「35周年スペシャル メドレー」を披露します✨💓\n\n📺👀💨\n\n#LArcenCiel\n#L35\n#35thLAnniversary\n#紅白歌合戦",
+      "likes": 2286,
+      "rts": 1019,
+      "replies": 30,
+      "views": 22871,
+      "time": "2026-12-31T12:00:07Z",
+      "query": "年越し"
+    }
+  ]
+}
