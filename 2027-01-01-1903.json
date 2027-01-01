@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": ["ニュース"],
+  "period": "28d",
+  "collectedAt": "2027-01-01T10:03:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138727336396968014",
+      "url": "https://x.com/Yomiuri_Online/status/2138727336396968014",
+      "handle": "Yomiuri_Online",
+      "text": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も\nhttps://www.yomiuri.co.jp/national/incident/20261231-GYT1T00288/\n#ニュース",
+      "likes": 12496,
+      "rts": 6734,
+      "replies": 493,
+      "views": 2397907,
+      "time": "2026-12-31T20:01:47Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2137914826953474073",
+      "url": "https://x.com/Peace_Sounds_/status/2137914826953474073",
+      "handle": "Peace_Sounds_",
+      "text": "久米宏氏『日本の民間放送は原則として戦後全て生まれました日本の民間放送は戦争を知りません国民を戦争に向かってミスリードしたという過去が民間放送にはありません。これからもそういうことがないことを祈っております』膨張していく防衛予算に今こそ民放放送がブレーキを #ニュースステーション",
+      "likes": 9749,
+      "rts": 4178,
+      "replies": 41,
+      "views": 130291,
+      "time": "2026-12-29T14:13:09Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138600888650633241",
+      "url": "https://x.com/satsukikatayama/status/2138600888650633241",
+      "handle": "satsukikatayama",
+      "text": "年末のビッグニュース！おめでとうございます！",
+      "likes": 33565,
+      "rts": 4154,
+      "replies": 797,
+      "views": 597341,
+      "time": "2026-12-31T11:39:19Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2136319777140613499",
+      "url": "https://x.com/nhk_news/status/2136319777140613499",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\nマイナポータル　個人情報漏えいの可能性　不正アクセスでマイナンバー含む約３０万人分(13:34)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 11736,
+      "rts": 8671,
+      "replies": 620,
+      "views": 8679920,
+      "time": "2026-12-25T04:35:00Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138431635943227903",
+      "url": "https://x.com/AGStmcuf6456/status/2138431635943227903",
+      "handle": "AGStmcuf6456",
+      "text": "大晦日にあってほしくないこと\n\n地震。紅白が止まるような緊急ニュース。",
+      "likes": 8593,
+      "rts": 310,
+      "replies": 29,
+      "views": 290547,
+      "time": "2026-12-31T00:26:46Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2138856911491752180",
+      "url": "https://x.com/bbcnewsjapan/status/2138856911491752180",
+      "handle": "bbcnewsjapan",
+      "text": "BBCニュース  - 花火、ドローン、鐘の音……2027年迎えたお祝い\nhttps://www.bbc.com/japanese/articles/cklyy1ez9qg6o",
+      "likes": 190,
+      "rts": 51,
+      "replies": 0,
+      "views": 25926,
+      "time": "2027-01-01T04:36:40Z",
+      "query": "ニュース"
+    }
+  ]
+}
