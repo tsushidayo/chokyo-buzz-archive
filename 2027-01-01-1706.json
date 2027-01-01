@@ -1,0 +1,74 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "アニメ",
+  "genres": ["アニメ"],
+  "period": "28d",
+  "collectedAt": "2027-01-01T08:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2136808542728491288",
+      "url": "https://x.com/Cho_KaguyaHime/status/2136808542728491288",
+      "handle": "Cho_KaguyaHime",
+      "text": "──────✩₊⁺⋆🥞⋆⁺₊✧──────\n\n   『#超かぐやメシ！』アニメ化決定！\n\n─────────────────\n\n映画『超かぐや姫！』スタッフが贈る\n“めでたし”のその先を描く物語🍽️",
+      "likes": 107803,
+      "rts": 33067,
+      "replies": 431,
+      "views": 4864603,
+      "time": "2026-12-26T12:57:11Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2136491134319051249",
+      "url": "https://x.com/toaru_project/status/2136491134319051249",
+      "handle": "toaru_project",
+      "text": "||◤￣￣￣￣￣￣￣￣￣￣￣￣￣\n　　シリーズ累計4,000万部突破\n　『#とある科学の超電磁砲F』\n　　　　　　最新映像解禁⚡️\n＿＿＿＿＿＿＿＿＿＿＿＿＿◢||\n　\nTVアニメ第4期制作進行中！\n脱獄トライアル開始 ——\n　\nhttps://toaru-project.com/\n　\n原作 鎌池和馬＋冬川基\n#超電磁砲 #超電磁砲F #とある",
+      "likes": 45766,
+      "rts": 17533,
+      "replies": 256,
+      "views": 3328826,
+      "time": "2026-12-25T15:55:55Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138832603990155280",
+      "url": "https://x.com/anime_oshinoko/status/2138832603990155280",
+      "handle": "anime_oshinoko",
+      "text": "🌟HAPPY NEW YEAR 2027🌟\n\nTVアニメ【#推しの子】\n\n新年を記念してアイを描いた\nお正月ビジュアル＆\nここだけの新規ボイスを使用した\n特別動画を公開🌟🌸\n#HappyNewYear2027 #HappyNewYear\n\n▼YouTubeはこちら▼",
+      "likes": 11051,
+      "rts": 2040,
+      "replies": 27,
+      "views": 136951,
+      "time": "2027-01-01T03:00:05Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138855084406800526",
+      "url": "https://x.com/nikukaiQ/status/2138855084406800526",
+      "handle": "nikukaiQ",
+      "text": "あけおめことよろですわ\nアニメは１月１１日からですわよ～　#ジャイアントお嬢様",
+      "likes": 2105,
+      "rts": 395,
+      "replies": 25,
+      "views": 17258,
+      "time": "2027-01-01T04:29:24Z",
+      "query": "アニメ"
+    },
+    {
+      "id": "2138833843725414506",
+      "url": "https://x.com/harumonanime/status/2138833843725414506",
+      "handle": "harumonanime",
+      "text": "ˏˋ🌸KAYA MONTHLY COLLECTION👿ˎˊ\n\n「ねぇ、オショーガツって\nなんで『おめでとう』って言いまくるの？」\n\n【Vol.01 2027 JANUARY】\n#天峰桁 （CV：#内山昂輝 ）の\nスペシャルボイスムービー公開✨\n\n#春の嵐とモンスター #春モンアニメ #桁コレ",
+      "likes": 5092,
+      "rts": 1109,
+      "replies": 5,
+      "views": 76340,
+      "time": "2027-01-01T03:05:00Z",
+      "query": "アニメ"
+    }
+  ]
+}
