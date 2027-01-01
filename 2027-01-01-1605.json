@@ -1,0 +1,86 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "新年",
+  "genres": ["新年"],
+  "period": "28d",
+  "collectedAt": "2027-01-01T07:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2138257205166211373",
+      "url": "https://x.com/TBS_awards/status/2138257205166211373",
+      "handle": "TBS_awards",
+      "text": "第68回 輝く！#日本レコード大賞 は\n\n#MrsGREENAPPLE の「Brand New」に決定！\n\nおめでとうございます🥳🏆🎉\n \n#レコ大\n#TBS",
+      "likes": 121377,
+      "rts": 21815,
+      "replies": 4217,
+      "views": 11550009,
+      "time": "2026-12-30T12:53:39Z",
+      "query": "新年"
+    },
+    {
+      "id": "2136808542728491288",
+      "url": "https://x.com/Cho_KaguyaHime/status/2136808542728491288",
+      "handle": "Cho_KaguyaHime",
+      "text": "──────✩₊⁺⋆🥞⋆⁺₊✧──────\n\n   『#超かぐやメシ！』アニメ化決定！\n\n─────────────────\n\n映画『超かぐや姫！』スタッフが贈る\n“めでたし”のその先を描く物語🍽️",
+      "likes": 107796,
+      "rts": 33066,
+      "replies": 431,
+      "views": 4863231,
+      "time": "2026-12-26T12:57:11Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138226792209252801",
+      "url": "https://x.com/fv5b9x/status/2138226792209252801",
+      "handle": "fv5b9x",
+      "text": "たくさん描きました⚡️\n#今年描いた絵を振り返る",
+      "likes": 72869,
+      "rts": 9271,
+      "replies": 100,
+      "views": 1444809,
+      "time": "2026-12-30T10:52:48Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138802385195790811",
+      "url": "https://x.com/starwarsjapan/status/2138802385195790811",
+      "handle": "starwarsjapan",
+      "text": "2027年は\nスター・ウォーズ全米公開5⃣0⃣周年　　\n◥◣銀河新年キャンペーン🚀◢◤\n⠀\nフォロー＆リポストをした方に、\nリプライで《全2𝟟種》年賀状をお届け✨\n⠀\nさらに…𝟟𝟟名様にグッズを🎁\n新年に抱く〈スター・ウォーズへの想い〉を引用リポストすると当選確率🔼\n⠀\n全2𝟟種の年賀状をコンプリートしよう💫\n⠀\nフォースと共に、ありがとう50年。\nそして、新たなる伝説が始まる──\n⠀\n伝説の＜オリジナル版＞\n『スター・ウォーズ』\n2/19(金)劇場公開🎬\n⠀\n劇場最新作\n『スター・ウォーズ／スターファイター』\n5/28(金)劇場公開🎬\n\n『スター・ウォーズ：アソーカ』新シーズン\n1/20(水)ディズニープラスで独占配信！",
+      "likes": 10625,
+      "rts": 16478,
+      "replies": 137,
+      "views": 590142,
+      "time": "2027-01-01T01:00:00Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138802389885104589",
+      "url": "https://x.com/mutenkurasushi/status/2138802389885104589",
+      "handle": "mutenkurasushi",
+      "text": "🎍あけましておめでとうございます🎍\n\n＼2027年 新春運試し／\n⛩くら寿司おみくじ⛩\n\n①@mutenkurasushi をフォロー\n②この投稿をリポスト\n③ https://cam-cloudtools.com/win/?ev=24df65it003oc0wsoo4g84kc44cg800c&g=011e0254\n　↑こちらにアクセスしておみくじに参加しよう！\n\n応募規約はこちら▼\nhttps://www.kurasushi.co.jp/topic/009342.html",
+      "likes": 10805,
+      "rts": 48461,
+      "replies": 82,
+      "views": 1106850,
+      "time": "2027-01-01T01:00:01Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138832619592679657",
+      "url": "https://x.com/TBS_VIVANT/status/2138832619592679657",
+      "handle": "TBS_VIVANT",
+      "text": "🔴━━━━━━━━━━⚫\n　　　映画『VIVANT』\n 　　　 運勢おみくじ\n⚫━━━━━━━━━━🔴\n\n映画のワンシーンで\nおみくじを作りました🐫🎍\n\nタップして今年の運勢を\n占ってみてください✨\n\n結果はぜひコメントへ🐈‍⬛\n\n映画『VIVANT』NOW SHOWING\n#VIVANT #VIVANTep25",
+      "likes": 12565,
+      "rts": 2374,
+      "replies": 401,
+      "views": 575103,
+      "time": "2027-01-01T03:00:08Z",
+      "query": "新年"
+    }
+  ]
+}
