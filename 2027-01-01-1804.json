@@ -1,0 +1,87 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ゲーム",
+  "genres": ["ゲーム"],
+  "period": "28d",
+  "collectedAt": "2027-01-01T09:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 6,
+  "posts": [
+    {
+      "id": "2137745447301079178",
+      "url": "https://x.com/famitsu/status/2137745447301079178",
+      "handle": "famitsu",
+      "text": "\\ 約60万円相当のゲーミングPCが当たる \\
+🎍年末年始プレゼントキャンペーン🎍\n\n🔥AMD Ryzen 7 9800X3D\n🔥NVIDIA GeForce RTX 5070 Ti 搭載\n① @famitsu をフォロー\n② https://www.famitsu.com/article/202612/96489\n③ #2027年遊びたいゲーム とゲームタイトルを書いてこの投稿を引用RP",
+      "likes": 19507,
+      "rts": 14679,
+      "replies": 2963,
+      "views": 2218978,
+      "time": "2026-12-29T03:00:06Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137805828413600239",
+      "url": "https://x.com/boketezizou/status/2137805828413600239",
+      "handle": "boketezizou",
+      "text": "人の性格の悪さが一番自然に出るゲーム\nを教えてください",
+      "likes": 12954,
+      "rts": 479,
+      "replies": 931,
+      "views": 2993219,
+      "time": "2026-12-29T07:00:02Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2138652314177359911",
+      "url": "https://x.com/Pocky_Sweets/status/2138652314177359911",
+      "handle": "Pocky_Sweets",
+      "text": "あけおめ！！！\n\n久しぶりすぎてゲームに誘いづらい友達がいる人、今がチャンスです。\n\n「あけおめ！今日ゲームしない？」\n\n断られたらもう一回年を越してください。",
+      "likes": 10853,
+      "rts": 1129,
+      "replies": 288,
+      "views": 116180,
+      "time": "2026-12-31T15:03:40Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2138821927636816137",
+      "url": "https://x.com/5hanayome_pzl/status/2138821927636816137",
+      "handle": "5hanayome_pzl",
+      "text": "🎉制作決定記念キャンペーン🎉\n新作ゲーム「五等分の花嫁 クインテットメモリアル」の制作決定を記念して、最大10,000円分のAmazonギフトカードが抽選で50名様に当たる🎁\n\n📌応募方法\n1⃣本アカウントをフォロー\n2⃣本投稿をリポスト\n📆応募期間：1/10(日)23:59まで\n\n#五等分の花嫁 #ごとメモ",
+      "likes": 3241,
+      "rts": 7008,
+      "replies": 79,
+      "views": 106819,
+      "time": "2027-01-01T02:17:39Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2137030075950473563",
+      "url": "https://x.com/kskdaze/status/2137030075950473563",
+      "handle": "kskdaze",
+      "text": "えびふりゃーが名古屋を破壊するゲームを作りました🥘\n#ゲーム制作 \n\nゲームはこちらから遊べます👇️\nhttps://kskdazegames.com/games/studio/ebifry-nagoya/?lang=ja",
+      "likes": 6252,
+      "rts": 2095,
+      "replies": 30,
+      "views": 445131,
+      "time": "2026-12-27T03:37:28Z",
+      "query": "ゲーム"
+    },
+    {
+      "id": "2138909962265137305",
+      "url": "https://x.com/toru_2434/status/2138909962265137305",
+      "handle": "toru_2434",
+      "text": "2027年に透にやって欲しいゲーム募",
+      "likes": 1441,
+      "rts": 109,
+      "replies": 215,
+      "views": 41100,
+      "time": "2027-01-01T08:07:28Z",
+      "query": "ゲーム"
+    }
+  ]
+}
