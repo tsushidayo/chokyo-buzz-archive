@@ -1,0 +1,100 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "新年",
+  "genres": [
+    "新年"
+  ],
+  "period": "28d",
+  "collectedAt": "2027-01-01T00:06:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 7,
+  "posts": [
+    {
+      "id": "2138654355989594175",
+      "url": "https://x.com/hinano_tachiba7/status/2138654355989594175",
+      "handle": "hinano_tachiba7",
+      "text": "あけましておめでとうございます🎍\n今年もよろしくおねがいします！！",
+      "likes": 35052,
+      "rts": 2030,
+      "replies": 899,
+      "views": 242124,
+      "time": "2026-12-31T15:11:47Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138787304797819079",
+      "url": "https://x.com/sakurazaka46/status/2138787304797819079",
+      "handle": "sakurazaka46",
+      "text": "あけましておめでとうございます🐑🎍\n\n2027年も一緒にたくさんの思い出を作りましょう!!!\n\n今年も #櫻坂46 を\nよろしくお願いいたします🌸\n\nあけおメェーᏊ՞・‧ʿ・՞Ꮚ\nhttps://sakurazaka46.com/s/s46/",
+      "likes": 2995,
+      "rts": 871,
+      "replies": 22,
+      "views": 25277,
+      "time": "2027-01-01T00:00:04Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138651477816332681",
+      "url": "https://x.com/tanamai78/status/2138651477816332681",
+      "handle": "tanamai78",
+      "text": "あけましておめでとうございます！！\n2027年も『妖怪学校の先生はじめました！』をよろしくお願い致します🎍⛩",
+      "likes": 20707,
+      "rts": 4456,
+      "replies": 178,
+      "views": 115129,
+      "time": "2026-12-31T15:00:21Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138787289404969352",
+      "url": "https://x.com/Equal_LOVE_12/status/2138787289404969352",
+      "handle": "Equal_LOVE_12",
+      "text": "あけましておめでとうございます🎍✨\n\n2027年も＝LOVEの応援を\n　　よろしくお願いいたします🐑 ⁼³₌₃\n\n#イコラブ",
+      "likes": 3934,
+      "rts": 1018,
+      "replies": 42,
+      "views": 25639,
+      "time": "2027-01-01T00:00:01Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138651482752708986",
+      "url": "https://x.com/yamatokotobacat/status/2138651482752708986",
+      "handle": "yamatokotobacat",
+      "text": "【新春開運 招き猫おみくじ】\n\n今日は2027年のはじまり\n2027年は良い年になる🎍\n\nタップして止まったところがそなたの2027年の運勢。大吉で幸先のよいスタートが切れるぞよ。タップで止まらない場合はスクショするとよいぞ。開運  #おみくじ \n\n新年、あけましておめでとうございます🎍",
+      "likes": 4717,
+      "rts": 1338,
+      "replies": 111,
+      "views": 103523,
+      "time": "2026-12-31T15:00:22Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138787680444129578",
+      "url": "https://x.com/AORINGOHUZIN/status/2138787680444129578",
+      "handle": "AORINGOHUZIN",
+      "text": "＼＼＼🌅A HAPPY NEW YEAR🌅／／／\n⁡\nあけましておめでとうございます🎍\n⁡\n本日元旦の朝日新聞 全国版朝刊に、\n新年を記念した特別広告が登場🎹🎙️🎸\n⁡\n今年も、3人でしか届けられない音楽を。\n2027年もミセスをよろしくお願いします🍏\n⁡\n#MrsGREENAPPLE\n#HappyNewYear",
+      "likes": 4065,
+      "rts": 849,
+      "replies": 79,
+      "views": 33854,
+      "time": "2027-01-01T00:01:34Z",
+      "query": "新年"
+    },
+    {
+      "id": "2138787307889061949",
+      "url": "https://x.com/STONE_anime_off/status/2138787307889061949",
+      "handle": "STONE_anime_off",
+      "text": "＼\\ おはよう2027年 /／\nGood Morning New Year!🌅\n\nあけましておめでとうございます🎍\nもしも石の世界で餅つき大会を開いたら…？\n\n今年も「Dr.STONE」をよろしくおねが“石\"ます!!\n\n#DrSTONE",
+      "likes": 1695,
+      "rts": 563,
+      "replies": 1,
+      "views": 10270,
+      "time": "2027-01-01T00:00:05Z",
+      "query": "新年"
+    }
+  ]
+}
