@@ -1,1 +1,74 @@
-PLACEHOLDER
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "ニュース",
+  "genres": ["ニュース"],
+  "period": "28d",
+  "collectedAt": "2027-01-02T00:04:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2139138537731874851",
+      "url": "https://x.com/UN_NERV/status/2139138537731874851",
+      "handle": "UN_NERV",
+      "text": "【NHKニュース速報 08:15】\nアメリカとイスラエルがイランを攻撃\n複数の米メディア",
+      "likes": 3180,
+      "rts": 2253,
+      "replies": 0,
+      "views": 268253,
+      "time": "2027-01-01T23:15:45Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2139138483574972457",
+      "url": "https://x.com/nhk_news/status/2139138483574972457",
+      "handle": "nhk_news",
+      "text": "【NHKニュース速報】\nアメリカとイスラエルがイランを攻撃　複数の米メディア(08:15)\n#nhk_news https://news.web.nhk/newsweb",
+      "likes": 919,
+      "rts": 1135,
+      "replies": 70,
+      "views": 122042,
+      "time": "2027-01-01T23:15:32Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2139139408083476713",
+      "url": "https://x.com/livedoornews/status/2139139408083476713",
+      "handle": "livedoornews",
+      "text": "【速報】\nアメリカとイスラエルがイランを攻撃\n複数の米メディア\n（NHKニュース）",
+      "likes": 556,
+      "rts": 235,
+      "replies": 48,
+      "views": 82766,
+      "time": "2027-01-01T23:19:12Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2139141426080563216",
+      "url": "https://x.com/livedoornews/status/2139141426080563216",
+      "handle": "livedoornews",
+      "text": "【速報】アメリカとイスラエルがイランを攻撃、米報道\nhttps://news.livedoor.com/article/detail/33203885/\n\nニュースサイト「アクシオス」は、アメリカ軍とイスラエル軍がイラン国内の複数の標的に対して攻撃をしたと伝えた。記事はアメリカの当局者の話として、トランプ氏が前日31日の夜に攻撃再開を決断したとしている。",
+      "likes": 247,
+      "rts": 154,
+      "replies": 30,
+      "views": 46418,
+      "time": "2027-01-01T23:27:13Z",
+      "query": "ニュース"
+    },
+    {
+      "id": "2139138863104954746",
+      "url": "https://x.com/nhk_news/status/2139138863104954746",
+      "handle": "nhk_news",
+      "text": "「アメリカとイスラエルがイランを攻撃」 複数の米メディア\nhttps://news.web.nhk/newsweb/na/nd-20270102de00263 #nhk_news",
+      "likes": 578,
+      "rts": 695,
+      "replies": 55,
+      "views": 89020,
+      "time": "2027-01-01T23:17:02Z",
+      "query": "ニュース"
+    }
+  ]
+}
