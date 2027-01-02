@@ -1,0 +1,76 @@
+{
+  "source": "超教科書｜リアルタイムバズポスト",
+  "query": "エンタメ",
+  "genres": [
+    "エンタメ"
+  ],
+  "period": "28d",
+  "collectedAt": "2027-01-02T07:05:00.000Z",
+  "target": 0,
+  "minLikes": 100,
+  "minViews": 10000,
+  "match": "and",
+  "count": 5,
+  "posts": [
+    {
+      "id": "2139255420074016970",
+      "url": "https://x.com/AORINGOHUZIN/status/2139255420074016970",
+      "handle": "AORINGOHUZIN",
+      "text": "／\n緊急募集🍏\n＼\n⁣\nRingo Jam10th を記念した「HILOTO WAKAIオリジナルアクションフィギュア」、みなさんのお手元に届き、たくさん遊んでいただき誠にありがとうございます⚡️\n⁣\n【#うちの若井フィギュア】\nでみなさんのお宅にいる若井フィギュアを見せてください🎸\n⁣\nまた、こちらのハッシュタグをつけていただいたお写真は、Ringo Jamで使用させていただく可能性があります。\n⁣\n#MrsGREENAPPLE\n#RingoJam",
+      "likes": 3100,
+      "rts": 579,
+      "replies": 116,
+      "views": 41354,
+      "time": "2027-01-02T07:00:12Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2139255416945356820",
+      "url": "https://x.com/nijisanji_app/status/2139255416945356820",
+      "handle": "nijisanji_app",
+      "text": "／\nにじさんじ 8th Anniversary LIVE \n「CONCERTO」[Blu-ray] Day1から\n「にじさんじスペシャルメドレー(Day1)」の映像を公開!!\n＼\n\n▼映像はこちら\nhttps://www.youtube.com/watch?v=WSVOUjtTqac&feature=youtu.be\n\nBlu-rayは2027年3月24日(水)発売✨\n好評予約受付中！\n\n▼収録内容・封入特典ビジュアル等の詳細はこちら\nhttps://t.co/SAcjXc7rin\n\n▼#にじストア でのご予約はこちら\nhttps://t.co/CTw93q8cLg\n\n#CONCERTO_BD #にじフェス2026",
+      "likes": 2728,
+      "rts": 819,
+      "replies": 1,
+      "views": 65951,
+      "time": "2027-01-02T07:00:11Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2139248349232443776",
+      "url": "https://x.com/nogizaka46/status/2139248349232443776",
+      "handle": "nogizaka46",
+      "text": "【ニュース更新】 【のぎ動画】ひとりでできるもん セカンド #10 森平麗心 配信開始！ \nhttps://www.nogizaka46.com/s/n46/news/detail/102554?ima=3202\n#乃木坂46",
+      "likes": 1795,
+      "rts": 258,
+      "replies": 7,
+      "views": 52537,
+      "time": "2027-01-02T06:32:06Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2139238344106356817",
+      "url": "https://x.com/Sarapikasmile/status/2139238344106356817",
+      "handle": "Sarapikasmile",
+      "text": "キャーキャーぎゃー❣️❣️❣️❣️❣️\n\n綾瀬はるかさん💖ジェシーさん\nご結婚おめでとうございます😭😭😭😭😭\n\n友達とコメダ珈琲に来ていて\nニュースを見てコーラを吹き出しました！\n\nぁぁああぁあああ嬉しすぎる‼️‼️\n\n本当におめでとうございます🥹❣️❣️❣️",
+      "likes": 981,
+      "rts": 79,
+      "replies": 12,
+      "views": 37792,
+      "time": "2027-01-02T05:52:21Z",
+      "query": "エンタメ"
+    },
+    {
+      "id": "2139253472520470985",
+      "url": "https://x.com/dkomusubi_games/status/2139253472520470985",
+      "handle": "dkomusubi_games",
+      "text": "【19時よりプレミア公開】\n\n編集担当で実の弟「やさしいゾウ」と対談2027 https://www.youtube.com/watch?si=DFPuxStOlbBGXhpF&v=JoZkl18_S9g&feature=youtu.be\n\n新年一発目はやさゾウとの対談動画から！\n対戦よろしくお願いします",
+      "likes": 1208,
+      "rts": 170,
+      "replies": 6,
+      "views": 25950,
+      "time": "2027-01-02T06:52:27Z",
+      "query": "エンタメ"
+    }
+  ]
+}
